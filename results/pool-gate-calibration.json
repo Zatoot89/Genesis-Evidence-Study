@@ -1,0 +1,187 @@
+{
+  "scope": "sacrificial archived geometry and injected defects; not a model trial",
+  "source": "models/architecture/r02b-basin-subset.obj",
+  "cases": [
+    {
+      "id": "archived-intact",
+      "expected_pass": true,
+      "observed_pass": true,
+      "test_pass": true,
+      "failed_checks": []
+    },
+    {
+      "id": "missing-face",
+      "expected_pass": false,
+      "observed_pass": false,
+      "test_pass": true,
+      "failed_checks": [
+        "closed",
+        "consistent",
+        "volume_match"
+      ]
+    },
+    {
+      "id": "reversed-face",
+      "expected_pass": false,
+      "observed_pass": false,
+      "test_pass": true,
+      "failed_checks": [
+        "consistent",
+        "positive",
+        "volume_match"
+      ]
+    },
+    {
+      "id": "duplicated-face",
+      "expected_pass": false,
+      "observed_pass": false,
+      "test_pass": true,
+      "failed_checks": [
+        "closed",
+        "consistent",
+        "volume_match"
+      ]
+    },
+    {
+      "id": "degenerate-face",
+      "expected_pass": false,
+      "observed_pass": false,
+      "test_pass": true,
+      "failed_checks": [
+        "closed",
+        "consistent",
+        "nondegenerate",
+        "volume_match"
+      ]
+    },
+    {
+      "id": "shifted-vertex",
+      "expected_pass": false,
+      "observed_pass": false,
+      "test_pass": true,
+      "failed_checks": [
+        "volume_match"
+      ]
+    },
+    {
+      "id": "missing-step",
+      "expected_pass": false,
+      "observed_pass": false,
+      "test_pass": true,
+      "failed_checks": [
+        "named_solids"
+      ]
+    },
+    {
+      "id": "invalid-index",
+      "expected_pass": false,
+      "observed_pass": false,
+      "test_pass": true,
+      "failed_checks": [
+        "parse"
+      ],
+      "error": "bad index"
+    },
+    {
+      "id": "nonfinite-coordinate",
+      "expected_pass": false,
+      "observed_pass": false,
+      "test_pass": true,
+      "failed_checks": [
+        "parse"
+      ],
+      "error": "bad vertex"
+    },
+    {
+      "id": "global-scale-error",
+      "expected_pass": false,
+      "observed_pass": false,
+      "test_pass": true,
+      "failed_checks": [
+        "bounds_match",
+        "volume_match"
+      ]
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "original_details": {
+    "pool_basin_floor": {
+      "faces": 12,
+      "volume": 17.2568,
+      "closed": true,
+      "consistent": true,
+      "connected": true,
+      "nondegenerate": true,
+      "positive": true,
+      "bounds_match": true,
+      "volume_match": true
+    },
+    "pool_basin_wall": {
+      "faces": 32,
+      "volume": 14.852112,
+      "closed": true,
+      "consistent": true,
+      "connected": true,
+      "nondegenerate": true,
+      "positive": true,
+      "bounds_match": true,
+      "volume_match": true
+    },
+    "pool_entry_step_0": {
+      "faces": 12,
+      "volume": 1.34964,
+      "closed": true,
+      "consistent": true,
+      "connected": true,
+      "nondegenerate": true,
+      "positive": true,
+      "bounds_match": true,
+      "volume_match": true
+    },
+    "pool_entry_step_1": {
+      "faces": 12,
+      "volume": 1.079712,
+      "closed": true,
+      "consistent": true,
+      "connected": true,
+      "nondegenerate": true,
+      "positive": true,
+      "bounds_match": true,
+      "volume_match": true
+    },
+    "pool_entry_step_2": {
+      "faces": 12,
+      "volume": 0.809784,
+      "closed": true,
+      "consistent": true,
+      "connected": true,
+      "nondegenerate": true,
+      "positive": true,
+      "bounds_match": true,
+      "volume_match": true
+    },
+    "pool_entry_step_3": {
+      "faces": 12,
+      "volume": 0.539856,
+      "closed": true,
+      "consistent": true,
+      "connected": true,
+      "nondegenerate": true,
+      "positive": true,
+      "bounds_match": true,
+      "volume_match": true
+    },
+    "pool_entry_step_4": {
+      "faces": 12,
+      "volume": 0.269928,
+      "closed": true,
+      "consistent": true,
+      "connected": true,
+      "nondegenerate": true,
+      "positive": true,
+      "bounds_match": true,
+      "volume_match": true
+    }
+  }
+}
