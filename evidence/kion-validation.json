@@ -1,0 +1,36 @@
+{
+  "result": "PASS",
+  "vertices_main_skin": 16502,
+  "triangles_main_skin": 33000,
+  "triangles_glb": 84120,
+  "main_skin_components": 1,
+  "main_skin_nonmanifold_edges": 0,
+  "max_blender_ankle_target_error_m": 3.03925246810483e-07,
+  "godot_import_and_pose_sample": {
+    "clip_seconds": 2.04166674613953,
+    "clips": [
+      "Lion_Walk_In_Place"
+    ],
+    "end_vs_start": {
+      "max_rotation_radians": 0.000690533954184502,
+      "max_translation": 0.0
+    },
+    "engine": "4.7.2-stable (official)",
+    "motion_observed": true,
+    "pass": true,
+    "sampled_peak_delta": {
+      "max_rotation_radians": 0.627881824970245,
+      "max_translation": 0.0
+    },
+    "sha256": "288a4264a36081e40c92e6c248ca06d041e1e4e5026633feba2b53e0a946225b",
+    "skeletons": 1,
+    "skinned_meshes": 114
+  },
+  "missing_clip_control": "rejected",
+  "not_tested": [
+    "world-space planted-foot contact",
+    "rendered in-game view",
+    "intersections throughout the gait",
+    "automatic unannotated drawing reconstruction"
+  ]
+}

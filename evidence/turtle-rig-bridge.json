@@ -1,0 +1,59 @@
+{
+  "source_sha256": "ea4c99feec102d0cae3429f56782bc2ff9456b75152344432f1f84ac23042a0f",
+  "mesh_count": 21,
+  "triangles": 116980,
+  "weights": {
+    "arm1": {
+      "vertices": 10712,
+      "blended": 8524,
+      "sum_error": 1.1920928955078125e-07,
+      "min_weight": 0.0,
+      "max_joint": 2
+    },
+    "arm0": {
+      "vertices": 13900,
+      "blended": 11633,
+      "sum_error": 1.1920928955078125e-07,
+      "min_weight": 0.0,
+      "max_joint": 2
+    }
+  },
+  "clips": {
+    "idle": {
+      "keyframes": 33,
+      "preview_frames": 9,
+      "rest_error": 5.725790686028631e-08,
+      "loop_error": 1.1102230246251565e-16,
+      "peak_displacement": 0.08294816425550611,
+      "max_stretch": 1.0844426815198511,
+      "max_frame_p99_stretch": 1.0630474503960028,
+      "min_edge_ratio": 0.9166942214475354
+    },
+    "wave": {
+      "keyframes": 33,
+      "preview_frames": 9,
+      "rest_error": 5.725790686028631e-08,
+      "loop_error": 0.0,
+      "peak_displacement": 0.31440466276122647,
+      "max_stretch": 1.213943375891139,
+      "max_frame_p99_stretch": 1.1618832607673821,
+      "min_edge_ratio": 0.6429859491806624
+    }
+  },
+  "checks": {
+    "mesh_names": true,
+    "topology": true,
+    "rest_vertices": true,
+    "watertight": true,
+    "two_skins": true,
+    "weights": true,
+    "baseline_exact": true,
+    "rest_loop": true,
+    "bounded_motion": true,
+    "tracks": true
+  },
+  "passed": 10,
+  "total": 10,
+  "elapsed_seconds": 6.746235017999993,
+  "scope": "Standalone bridge on R4; R12 archive unavailable. CPU evaluation of exported glTF tracks, not external game engine playback. Arm pivots manually specified. No collision tests."
+}

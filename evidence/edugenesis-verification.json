@@ -1,0 +1,569 @@
+{
+  "scope": "known fixtures, not blind acceptance",
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "dependencies": {
+      "Pillow": "12.3.0",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "CairoSVG": "2.8.2",
+      "reportlab": "4.4.9",
+      "PyMuPDF": "1.26.7"
+    }
+  },
+  "scenes": [
+    {
+      "id": "anatomy",
+      "expected_supported": false,
+      "status": "rejected",
+      "reason": "unsupported visual kind: anatomical_heart"
+    },
+    {
+      "id": "balanced_forces",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "bar_chart",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "climate_chart",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "displacement_18",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "displacement_24",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "emotion_pair",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "food_chain",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "fraction_zero",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        860
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "historical_map",
+      "expected_supported": false,
+      "status": "rejected",
+      "reason": "unsupported visual kind: historical_geographic_map"
+    },
+    {
+      "id": "history_intervals",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "history_timeline",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "kg_count",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "light_reflection",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "map_grid",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "map_scale",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "molecular_3d",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "negative_fractions",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "parallel_circuit",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "particle_model",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "probability_tree",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "quadratic_samples",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "ratio_tiles",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "rectangle_perimeter",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "source_comparison",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "story_arc",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "three_gestures",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "trig_ratio",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "vector_sum",
+      "expected_supported": true,
+      "status": "rendered",
+      "seconds": null,
+      "deterministic": true,
+      "expected_match": true,
+      "dimensions": [
+        2400,
+        1520
+      ],
+      "evidence": "saved output matched frozen archive; within-run repeat not checkpointed"
+    },
+    {
+      "id": "world_map",
+      "expected_supported": false,
+      "status": "rejected",
+      "reason": "unsupported visual kind: geographic_map"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "baseline_english",
+      "status": "machine_checks_passed_review_required",
+      "seconds": null,
+      "questions": 8,
+      "checks": 104,
+      "failures": [],
+      "warnings": [],
+      "pending": [
+        "Independent academic review",
+        "Curriculum alignment review",
+        "Visual legibility and figure cropping review",
+        "No machine-checkable academic assertions supplied"
+      ],
+      "student_pages": 2,
+      "teacher_pages": 1
+    },
+    {
+      "id": "baseline_geography",
+      "status": "machine_checks_passed_review_required",
+      "seconds": null,
+      "questions": 6,
+      "checks": 94,
+      "failures": [],
+      "warnings": [],
+      "pending": [
+        "Independent academic review",
+        "Curriculum alignment review",
+        "Visual legibility and figure cropping review",
+        "No machine-checkable academic assertions supplied"
+      ],
+      "student_pages": 2,
+      "teacher_pages": 1
+    },
+    {
+      "id": "baseline_history",
+      "status": "machine_checks_passed_review_required",
+      "seconds": null,
+      "questions": 6,
+      "checks": 94,
+      "failures": [],
+      "warnings": [],
+      "pending": [
+        "Independent academic review",
+        "Curriculum alignment review",
+        "Visual legibility and figure cropping review",
+        "No machine-checkable academic assertions supplied"
+      ],
+      "student_pages": 2,
+      "teacher_pages": 1
+    },
+    {
+      "id": "baseline_math",
+      "status": "machine_checks_passed_review_required",
+      "seconds": null,
+      "questions": 8,
+      "checks": 109,
+      "failures": [],
+      "warnings": [],
+      "pending": [
+        "Independent academic review",
+        "Curriculum alignment review",
+        "Visual legibility and figure cropping review",
+        "No machine-checkable academic assertions supplied"
+      ],
+      "student_pages": 2,
+      "teacher_pages": 1
+    },
+    {
+      "id": "baseline_mathematics",
+      "status": "machine_checks_passed_review_required",
+      "seconds": 0.8109523329999888,
+      "questions": 8,
+      "checks": 107,
+      "failures": [],
+      "warnings": [],
+      "pending": [
+        "Independent academic review",
+        "Curriculum alignment review",
+        "Visual legibility and figure cropping review",
+        "No machine-checkable academic assertions supplied"
+      ],
+      "student_pages": 2,
+      "teacher_pages": 1
+    },
+    {
+      "id": "baseline_science",
+      "status": "machine_checks_passed_review_required",
+      "seconds": 9.390451487999997,
+      "questions": 8,
+      "checks": 105,
+      "failures": [],
+      "warnings": [],
+      "pending": [
+        "Independent academic review",
+        "Curriculum alignment review",
+        "Visual legibility and figure cropping review",
+        "No machine-checkable academic assertions supplied"
+      ],
+      "student_pages": 2,
+      "teacher_pages": 1
+    },
+    {
+      "id": "long_explanation",
+      "status": "machine_checks_passed_review_required",
+      "seconds": 0.6561220060000323,
+      "questions": 8,
+      "checks": 128,
+      "failures": [],
+      "warnings": [
+        {
+          "code": "sparse_page",
+          "detail": "student 3: 27.4% vertical content extent"
+        }
+      ],
+      "pending": [
+        "Independent academic review",
+        "Curriculum alignment review",
+        "Visual legibility and figure cropping review",
+        "No machine-checkable academic assertions supplied"
+      ],
+      "student_pages": 3,
+      "teacher_pages": 1
+    },
+    {
+      "id": "many_questions",
+      "status": "machine_checks_passed_review_required",
+      "seconds": 0.6907283689999986,
+      "questions": 28,
+      "checks": 238,
+      "failures": [],
+      "warnings": [
+        {
+          "code": "sparse_page",
+          "detail": "student 4: 43.3% vertical content extent"
+        }
+      ],
+      "pending": [
+        "Independent academic review",
+        "Curriculum alignment review",
+        "Visual legibility and figure cropping review",
+        "No machine-checkable academic assertions supplied"
+      ],
+      "student_pages": 4,
+      "teacher_pages": 2
+    },
+    {
+      "id": "oversized_question",
+      "status": "machine_checks_passed_review_required",
+      "seconds": 0.688481687000035,
+      "questions": 8,
+      "checks": 114,
+      "failures": [],
+      "warnings": [
+        {
+          "code": "sparse_page",
+          "detail": "student 2: 38.0% vertical content extent"
+        }
+      ],
+      "pending": [
+        "Independent academic review",
+        "Curriculum alignment review",
+        "Visual legibility and figure cropping review",
+        "No machine-checkable academic assertions supplied"
+      ],
+      "student_pages": 3,
+      "teacher_pages": 1
+    }
+  ],
+  "summary": {
+    "rendered": 27,
+    "total": 30,
+    "deterministic": 27,
+    "exact_archived_matches": 27,
+    "max_render_seconds": null,
+    "lesson_passes": 9,
+    "lesson_total": 9,
+    "qa_checks": 1093,
+    "warnings": 3,
+    "standard_warnings": 0
+  },
+  "regression_pass": true
+}

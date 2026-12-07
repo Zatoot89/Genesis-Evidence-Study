@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this report, please cite the repository and the exact commit."
+title: "Genesis Evidence Study"
+type: dataset
+authors:
+  - name: "Genesis Project"
+date-released: 2026-12-07
+repository-code: "https://github.com/Zatoot89/Genesis-Evidence-Study"
+abstract: "A retrospective technical report and evidence dataset on procedural generation, visual reconstruction and validation in the Genesis project."
+keywords:
+  - procedural generation
+  - Python Turtle
+  - 3D modeling
+  - agent evaluation

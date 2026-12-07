@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-24",
+  "comparison_reference_type": "AI-generated portrait proxy, NOT the authentic Leonardo painting",
+  "reference_file": "reference_proxy.png",
+  "reference_sha256": "b4deca5878d71f8a7ad3ebb5ae6f6efd12ed5394995fae6d81aa4704d7539e8a",
+  "normalized_resolution": [
+    480,
+    600
+  ],
+  "baseline": "v15_reproduced.png",
+  "best": "v16_reproduced.png",
+  "baseline_turtle_marks": 24472,
+  "best_turtle_marks": 24955,
+  "improvement_MAE_percent": 24.2074,
+  "baseline_full": {
+    "MAE": 5.67995255,
+    "SSIM": 0.74789783
+  },
+  "best_full": {
+    "MAE": 4.30498148,
+    "SSIM": 0.80307125
+  },
+  "all_results": {
+    "v15_reproduced.png": {
+      "regions": {
+        "full": {
+          "MAE": 5.67995255,
+          "SSIM": 0.74789783
+        },
+        "face": {
+          "MAE": 8.66313481,
+          "SSIM": 0.70709775
+        },
+        "hands": {
+          "MAE": 2.83660974,
+          "SSIM": 0.92263189
+        },
+        "background": {
+          "MAE": 5.96330667,
+          "SSIM": 0.66895392
+        }
+      },
+      "sha256": "f1550a83d4a98864faab35578f1c98006e24b5f5435d4358455d3ed0b860f176",
+      "size": [
+        764,
+        958
+      ]
+    },
+    "fine12.png": {
+      "regions": {
+        "full": {
+          "MAE": 4.3436956,
+          "SSIM": 0.80043359
+        },
+        "face": {
+          "MAE": 5.82139535,
+          "SSIM": 0.78101895
+        },
+        "hands": {
+          "MAE": 2.78766603,
+          "SSIM": 0.92371156
+        },
+        "background": {
+          "MAE": 4.59973333,
+          "SSIM": 0.74115536
+        }
+      },
+      "sha256": "79ea8f36a7a1b66a3a8591428ff9892996fc3b75e37d8450e8a63f853484f8aa",
+      "size": [
+        764,
+        958
+      ]
+    },
+    "qt400tiny.png": {
+      "regions": {
+        "full": {
+          "MAE": 4.3318206,
+          "SSIM": 0.8009132
+        },
+        "face": {
+          "MAE": 5.74628096,
+          "SSIM": 0.7840221
+        },
+        "hands": {
+          "MAE": 2.78766603,
+          "SSIM": 0.92371156
+        },
+        "background": {
+          "MAE": 4.59973333,
+          "SSIM": 0.74115536
+        }
+      },
+      "sha256": "b61ca54df085d86f7977ce587054762fab45ad43ff989f44dd858a2bf50695fd",
+      "size": [
+        764,
+        958
+      ]
+    },
+    "qt_face_lo.png": {
+      "regions": {
+        "full": {
+          "MAE": 4.32359954,
+          "SSIM": 0.80141809
+        },
+        "face": {
+          "MAE": 5.70351295,
+          "SSIM": 0.78650358
+        },
+        "hands": {
+          "MAE": 2.78766603,
+          "SSIM": 0.92371156
+        },
+        "background": {
+          "MAE": 4.59973333,
+          "SSIM": 0.74115536
+        }
+      },
+      "sha256": "76e4a716871ed62e0de021b632499fa3bbdffe113599da07fc717941eef8b0f0",
+      "size": [
+        764,
+        958
+      ]
+    },
+    "v16_reproduced.png": {
+      "regions": {
+        "full": {
+          "MAE": 4.30498148,
+          "SSIM": 0.80307125
+        },
+        "face": {
+          "MAE": 5.75540934,
+          "SSIM": 0.78435986
+        },
+        "hands": {
+          "MAE": 2.78758381,
+          "SSIM": 0.9235336
+        },
+        "background": {
+          "MAE": 4.54998095,
+          "SSIM": 0.74557085
+        }
+      },
+      "sha256": "9bf5976e3eca6023f730bed2cbc3e6e998553ff05e97b677f2a900535e628629",
+      "size": [
+        764,
+        958
+      ]
+    }
+  },
+  "source_reproducibility": "v16_champion.py default options + quadtree_plan_483.json produce pixel-identical v16_reproduced.png"
+}

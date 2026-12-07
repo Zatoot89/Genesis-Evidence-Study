@@ -1,0 +1,37 @@
+# Measuring improvements in the Genesis workflows
+
+## Abstract
+
+This retrospective examines changes to Genesis workflows across procedural geometry, character animation, game layouts, Turtle graphics and educational software. The archived comparisons include a 22.2% decrease in analytic-surface correspondence error at a fixed mesh budget and a 49.7× median paired speedup for a seeded layout generator. Turtle experiments recorded lower reference error, lower editable-vector complexity, and two working annotated-contour-to-animation prototypes. Several technically improved candidates failed broader acceptance. The evidence supports specific engineering claims. A prospective crossed experiment is proposed to estimate whether Genesis improves AI-agent performance.
+
+## Research questions
+
+1. Which changes improved a measurable outcome against a documented baseline?
+2. Which improvements transferred to another asset, representation or runtime?
+3. What additional observations would attribute improvement to the AI model, the Genesis workflow, or their interaction?
+
+## Methods
+
+We purposively selected available first-party project records with a baseline, a validation outcome or an explicit limitation. Source records are listed in the [evidence catalog](../evidence/README.md). The unit of analysis varies by case. A matched benchmark row is a generated layout, an image comparison is a selected render against a fixed reference, and a headless import probe checks an exported artifact. We report the original measurement scope for each. We recomputed descriptive statistics from archived observations and inspected the recorded acceptance decisions. Historical builds and live model runs were outside the retrospective analysis.
+
+For a lower-is-better metric, relative reduction is 100 × (baseline − candidate) / baseline. For game layouts, compute baseline runtime divided by optimized runtime within each row, then take the median of those ratios. R25 RMS is sampled error against a corresponding point on an analytic swept surface. Image MAE is mean absolute error and SSIM is structural similarity. Their scales and crop conditions are source-specific and should be compared within an experiment.
+
+The study design draws on HELM's use of common scenarios and multiple metrics, and on SWE-agent's treatment of the agent interface as an experimental factor. Those works motivate the prospective design. This repository distinguishes recalculation from the source records, execution of a source workflow, and independent reproduction. [Liang et al., 2022](https://arxiv.org/abs/2211.09110) · [Yang et al., 2024](https://arxiv.org/abs/2405.15793) · [ACM SIGSIM artifact evaluation](https://sigsim.acm.org/conf/pads/2022/blog/artifact-evaluation/)
+
+## Results
+
+**Geometry.** R25 moved a fixed budget of longitudinal rings toward higher-curvature areas. The eel metric improved from 0.0018023 to 0.0014017 with 2,048 faces. The same report includes a handle specimen and a fox reference with three closed contours in some sections. This bounds the method's applicability to bodies that a single cross-section loop can describe. Artistic acceptance failed, the settings were chosen on these specimens, and there was no held-out shape assessment. [Method](../evidence/r25-method.md) · [Measurements](../evidence/r25-metrics.json)
+
+**Motion.** RC32 approximately halved measured drift on a proxy with injected slip in its 30 Hz check. The project rejected the candidate overall. RC41's contact correction reduced reported acceleration and jerk in the 15.05 s window. All variants agreed at 14.2 s. These results are diagnostic evidence at the sampled times and retain the source constraints on full-sequence acceptance. [RC32 validation](../evidence/rc32-validation.json) · [RC41 contact](../evidence/rc41-contact.json)
+
+**Procedural game layouts.** Two tile libraries, three grid sizes and five seeds per condition produced 30 paired timings. All paired outputs were flagged identical. The median speedup across the recorded cases was 49.7×. Layout connectivity varied across seeds. Acceptance for a playable level requires its own reachability and runtime measures. [WFC data](../evidence/wfc-benchmark.csv)
+
+**Visual reconstruction and runtime transfer.** The strongest Turtle results cover three separate outcomes: closer reproduction of a 2D reference, more compact editable geometry for one illustration, and a controllable route from annotated contours to animated assets. R4 also showed that front-view similarity can leave side depth effectively unconstrained. The [Turtle case study](turtle.md) documents the comparisons and controls.
+
+**Animal modeling, SDK and education.** The zebra guide transfers reference selection, landmarks, cross-sections and clay-silhouette checks from the elephant workflow. The reported model preference is a human observation without comparable runs. Q40 recorded installation and installed-path smoke checks. EduGenesis used known rendering fixtures and explicitly rejected unsupported anatomy. Learning Studio passed 1,935 tutor and draft domain checks covering 405 lessons and 304 seeds, using local rules and a mock provider. Learning outcomes and live-provider explanation quality require direct measurement. [Zebra guide](../evidence/zebra-guide.md) · [SDK smoke](../evidence/sdk-smoke.json) · [EduGenesis](../evidence/edugenesis-verification.json) · [Learning Studio](../evidence/learning-studio-v60-qa.md)
+
+## Discussion and limits
+
+The most reusable pattern is to expose a representation the agent can inspect, choose a specific outcome to measure, compare against a stable baseline, and preserve failures alongside accepted candidates. A fixed triangle budget supported a meaningful geometry comparison. The R4 depth experiment, by contrast, revealed a variable that the original view could not constrain. Runtime probes caught missing clips in MICA and KION. Each intervention targets a distinct failure mode.
+
+Project selection favored recoverable records. Some candidates were tuned and scored on the same references. Pixels, frames and benchmark timing rows cannot substitute for independent subjects or blinded judgments. Runtime and compatibility reports depend on the recorded environment. The examples provide no defensible estimate of an Astra–Terra effect or statistical significance across Turtle tasks. The [prospective model protocol](../protocol/README.md) specifies what to collect next. The [calculated results](../results/summary.md) are descriptive and can be regenerated locally.

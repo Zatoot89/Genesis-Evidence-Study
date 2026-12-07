@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "base_export": {
+    "sha256": "47a253599fa3b7f7d7e62f6f3366dabce2d7c9ba4c6f99b6b02a42cda563dc23",
+    "exported_meshes": 97,
+    "exported_triangle_count": 27900,
+    "head_width_m": 0.7599999904632568
+  },
+  "widened_outline_export": {
+    "sha256": "fe9623c5404cdcffdebeaf13339219fa02dd2802fa9526d3012c2333d45d91d9",
+    "exported_meshes": 97,
+    "exported_triangle_count": 27900,
+    "head_width_m": 0.8799999952316284
+  },
+  "geometry": {
+    "artist_inputs": {
+      "front_contours": 85,
+      "declared_pivots": 15,
+      "inferred_rear_parts": 12
+    },
+    "evaluated_polygons": {
+      "triangles": 27900,
+      "vertices": 14144,
+      "nonmanifold_components": []
+    },
+    "glb_sha256": "47a253599fa3b7f7d7e62f6f3366dabce2d7c9ba4c6f99b6b02a42cda563dc23"
+  },
+  "godot_runtime": {
+    "clip_seconds": 2.04166674613953,
+    "clips": [
+      "Greeting_Wave"
+    ],
+    "end_vs_start": {
+      "max_rotation_radians": 0.0,
+      "max_translation": 0.0
+    },
+    "engine": "4.7.2-stable (official)",
+    "motion_observed": true,
+    "pass": true,
+    "sampled_peak_delta": {
+      "max_rotation_radians": 1.18682372570038,
+      "max_translation": 0.0
+    },
+    "sha256": "47a253599fa3b7f7d7e62f6f3366dabce2d7c9ba4c6f99b6b02a42cda563dc23",
+    "skeletons": 1,
+    "skinned_meshes": 97
+  },
+  "missing_clip_control": "rejected as expected",
+  "scope": "Mechanical contour input with authored depth roles and pivots; not automatic arbitrary drawing reconstruction, soft-body skinning, or runtime visual certification."
+}

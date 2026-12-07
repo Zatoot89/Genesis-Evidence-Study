@@ -1,0 +1,311 @@
+{
+  "release": "RC32",
+  "status": "research benchmark accepted; quadruped motion candidate rejected; no production promotion",
+  "sdk_tests": 125,
+  "dragon_tests": 8,
+  "new_tests": 4,
+  "inherited_files": 761,
+  "unchanged_files": 759,
+  "intentionally_updated": [
+    "leonardo-genesis/CHANGELOG.md",
+    "leonardo-genesis/skill/leonardo-genesis/SKILL.md"
+  ],
+  "dragon_assets": {
+    "dragon_v14.glb": {
+      "sha256": "ef3bd5263d17e49ad61bade2c840d6ed6cd248b3f9a8a1abb441da796db6cc3b",
+      "animations": 19
+    },
+    "dragon_v15.glb": {
+      "sha256": "09229c2977626e48c0b2ab00461505c460ad020543f55af04112f64b7c1ea087",
+      "animations": 20
+    }
+  },
+  "dragon_rc31_recheck": {
+    "summary": {
+      "baseline": {
+        "peak": 87.43830725051933,
+        "rms": 6.159457506674725,
+        "peak_time": 12.241666666666665
+      },
+      "candidate": {
+        "peak": 87.43830725051933,
+        "rms": 6.140684539142331,
+        "peak_time": 12.241666666666665
+      },
+      "added": {
+        "peak": 5.909239523744207,
+        "rms": 0.257007607969908,
+        "peak_time": 12.533333333333333
+      }
+    },
+    "all_rows_exact": true,
+    "comparison_pixels_exact": true
+  },
+  "quadruped": {
+    "metrics": {
+      "30": {
+        "frames": 97,
+        "vertices": 3726,
+        "triangles": 7360,
+        "baseline_drift": 0.6399040475786753,
+        "candidate_drift": 0.31994194404669374,
+        "baseline_windows": [
+          [
+            0.07999556575431732,
+            0.07999556575431721
+          ],
+          [
+            0.011571694748188976,
+            0.07999556575431743,
+            0.06840371152084068
+          ],
+          [
+            0.07999556575431727,
+            0.07999556575431727
+          ],
+          [
+            0.060286515953638986,
+            0.0799754062690296,
+            0.019688890315390478
+          ]
+        ],
+        "candidate_windows": [
+          [
+            0.07999556575431732,
+            0.0
+          ],
+          [
+            0.011571694748188976,
+            0.0,
+            0.06840371152084068
+          ],
+          [
+            0.0,
+            0.07999556575431727
+          ],
+          [
+            0.060286515953638986,
+            0.0,
+            0.019688890315390478
+          ]
+        ],
+        "failed_ik": 0,
+        "attempts": 189,
+        "min_clearance_baseline": 0.0,
+        "min_clearance_candidate": 0.0,
+        "max_displacement": 0.08183842013521442,
+        "max_bone_error": 4.440892098500626e-16,
+        "mesh_acceleration_baseline": {
+          "peak": 13.76871990192958,
+          "rms": 3.0554325265483566
+        },
+        "mesh_acceleration_candidate": {
+          "peak": 14.167817849743939,
+          "rms": 3.177894501222159
+        },
+        "reduction": 0.500015751959504,
+        "gates": {
+          "improvement": true,
+          "individual": true,
+          "ik": true,
+          "penetration": true,
+          "bones": true,
+          "displacement": true,
+          "boundaries": true,
+          "peak_acceleration": false,
+          "rms_acceleration": false
+        },
+        "accepted": false
+      },
+      "60": {
+        "frames": 193,
+        "vertices": 3726,
+        "triangles": 7360,
+        "baseline_drift": 0.6399920988466181,
+        "candidate_drift": 0.32028790043596345,
+        "baseline_windows": [
+          [
+            0.0799999790042536,
+            0.0799999790042536
+          ],
+          [
+            0.011576107998125251,
+            0.0799999790042536,
+            0.06842129327699142
+          ],
+          [
+            0.07999997900425371,
+            0.07999997900425372
+          ],
+          [
+            0.06029092920357526,
+            0.07999740127511668,
+            0.019706472071541276
+          ]
+        ],
+        "candidate_windows": [
+          [
+            0.0799999790042536,
+            4.300868008688674e-05
+          ],
+          [
+            0.011576107998125251,
+            3.577163294432584e-05,
+            0.0684445759475345
+          ],
+          [
+            4.3008680088552076e-05,
+            0.07999997900425372
+          ],
+          [
+            0.06029092920357526,
+            0.000124791410426206,
+            0.01972974887467517
+          ]
+        ],
+        "failed_ik": 0,
+        "attempts": 382,
+        "min_clearance_baseline": 0.0,
+        "min_clearance_candidate": 0.0,
+        "max_displacement": 0.08183842013521442,
+        "max_bone_error": 4.440892098500626e-16,
+        "mesh_acceleration_baseline": {
+          "peak": 13.96749733218839,
+          "rms": 3.1233083077594137
+        },
+        "mesh_acceleration_candidate": {
+          "peak": 14.809672122639276,
+          "rms": 3.2452082432587708
+        },
+        "reduction": 0.4995439771628738,
+        "gates": {
+          "improvement": true,
+          "individual": false,
+          "ik": true,
+          "penetration": true,
+          "bones": true,
+          "displacement": true,
+          "boundaries": true,
+          "peak_acceleration": false,
+          "rms_acceleration": false
+        },
+        "accepted": false
+      }
+    },
+    "plans": [
+      {
+        "leg": 0,
+        "selected": [
+          48,
+          82
+        ],
+        "baseline": 0.15999113150863453,
+        "predicted": 0.07999556575431732,
+        "chosen": {
+          "anchor": [
+            0.96,
+            -0.31
+          ],
+          "scale": 1.0,
+          "added_acceleration": 1.8174992539381791,
+          "end_shift": 0.07999556575431721
+        },
+        "tried": 140,
+        "eligible": 140,
+        "recovery": [
+          33,
+          96
+        ]
+      },
+      {
+        "leg": 1,
+        "selected": [
+          24,
+          58
+        ],
+        "baseline": 0.1599709720233471,
+        "predicted": 0.07997540626902966,
+        "chosen": {
+          "anchor": [
+            0.96,
+            0.31
+          ],
+          "scale": 1.0,
+          "added_acceleration": 1.58606320574977,
+          "end_shift": 0.07999556575431743
+        },
+        "tried": 140,
+        "eligible": 140,
+        "recovery": [
+          9,
+          73
+        ]
+      },
+      {
+        "leg": 2,
+        "selected": [
+          12,
+          46
+        ],
+        "baseline": 0.15999113150863453,
+        "predicted": 0.07999556575431727,
+        "chosen": {
+          "anchor": [
+            -0.48,
+            -0.31
+          ],
+          "scale": 1.0,
+          "added_acceleration": 1.8174992539381916,
+          "end_shift": 0.07999556575431727
+        },
+        "tried": 140,
+        "eligible": 140,
+        "recovery": [
+          0,
+          60
+        ]
+      },
+      {
+        "leg": 3,
+        "selected": [
+          37,
+          70
+        ],
+        "baseline": 0.15995081253805907,
+        "predicted": 0.07997540626902946,
+        "chosen": {
+          "anchor": [
+            -0.47997984051471215,
+            0.31
+          ],
+          "scale": 1.0,
+          "added_acceleration": 1.5856635058718995,
+          "end_shift": 0.0799754062690296
+        },
+        "tried": 136,
+        "eligible": 136,
+        "recovery": [
+          21,
+          85
+        ]
+      }
+    ]
+  },
+  "preview_frames": 33,
+  "limitations": [
+    "historical lion rig not recovered; independently generated rigid-segment proxy only",
+    "known authored contact labels and intentionally injected slip, not natural lion motion",
+    "static pose GLBs; not a skinned or animated GLB export",
+    "30/60 Hz sample checks, not continuous collision safety",
+    "mesh motion gates use provisional baseline nonincrease; no cross-character production acceptance",
+    "one candidate only; no automatic integration or Codex run"
+  ],
+  "warnings": [
+    "VTK display connection warning; offscreen rendering succeeded",
+    "VTK SetCells deprecation warning"
+  ],
+  "production_default": "RC3",
+  "production_correction_fallback": "RC12",
+  "strongest_dragon_research_candidate": "RC30/RC31",
+  "costs": "no external paid costs or remote modifications"
+}

@@ -1,0 +1,138 @@
+[
+  {
+    "center": 15.05,
+    "hz": 120,
+    "baseline": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "max_lowest_z": 0.0034784656018018723,
+      "acceleration": 330.36920749221434,
+      "jerk": 42928.82736903589
+    },
+    "walk_only": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -0.0005616995686311341,
+      "max_lowest_z": 0.0035250798427458457,
+      "acceleration": 136.07504809124964,
+      "jerk": 10178.417682211677
+    },
+    "contact": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "max_lowest_z": 0.0034784656018018723,
+      "acceleration": 134.97102523504137,
+      "jerk": 10542.371294842114
+    },
+    "max_lift": 0.0005616977059859848,
+    "max_pose_delta": 0.011379431827544586,
+    "fire_exact": null
+  },
+  {
+    "center": 14.2,
+    "hz": 120,
+    "baseline": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "max_lowest_z": 0.0016899984329938889,
+      "acceleration": 168.80947200937564,
+      "jerk": 21241.537185160323
+    },
+    "walk_only": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "max_lowest_z": 0.0016899984329938889,
+      "acceleration": 168.80947200937564,
+      "jerk": 21241.537185160323
+    },
+    "contact": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "max_lowest_z": 0.0016899984329938889,
+      "acceleration": 168.80947200937564,
+      "jerk": 21241.537185160323
+    },
+    "max_lift": 0.0,
+    "max_pose_delta": 0.0,
+    "fire_exact": null
+  },
+  {
+    "center": 14.44,
+    "hz": 120,
+    "baseline": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "max_lowest_z": -1.862645149230957e-09,
+      "acceleration": 75.40830146733944,
+      "jerk": 9048.996176080733
+    },
+    "walk_only": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -1.5894904763572026e-07,
+      "max_lowest_z": 1.1581624681164526e-07,
+      "acceleration": 59.52803780270885,
+      "jerk": 7247.62021563706
+    },
+    "contact": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "max_lowest_z": -1.862645149230957e-09,
+      "acceleration": 59.528351749287694,
+      "jerk": 7247.578785196685
+    },
+    "max_lift": 1.570864024864893e-07,
+    "max_pose_delta": 0.002541647774912049,
+    "fire_exact": null
+  },
+  {
+    "center": 15.96,
+    "hz": 120,
+    "baseline": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -0.00016900982312107645,
+      "max_lowest_z": -1.862645149230957e-09,
+      "acceleration": 152.12331610565923,
+      "jerk": 17880.054322298525
+    },
+    "walk_only": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -0.00021650174076948183,
+      "max_lowest_z": 1.424551740458746e-08,
+      "acceleration": 146.81127521451205,
+      "jerk": 17024.417994236563
+    },
+    "contact": {
+      "frames": 25,
+      "vertices": 129238,
+      "finite": true,
+      "min_z": -0.00016900982312107645,
+      "max_lowest_z": -1.862645149230957e-09,
+      "acceleration": 146.17561942677443,
+      "jerk": 16948.71031205331
+    },
+    "max_lift": 8.297395282566566e-05,
+    "max_pose_delta": 0.001609922161960666,
+    "fire_exact": null
+  }
+]

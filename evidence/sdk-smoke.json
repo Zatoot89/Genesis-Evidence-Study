@@ -1,0 +1,119 @@
+{
+  "scope": "Packaging and local installed-copy smoke checks only, not independent Codex, visual, WebGL, or formal acceptance.",
+  "checks": [
+    {
+      "check": "Install skill in fresh custom folder",
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "Installed skill files to /tmp/genesis-q40-smoke-kxgcrxtz/skills/leonardo-genesis\nInstall dependencies in your Python environment separately; then invoke $leonardo-genesis in Codex.\n",
+      "stderr": ""
+    },
+    {
+      "check": "Refuse overwrite of existing installation",
+      "status": "PASS",
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "usage: install_skill.py [-h] [--dest DEST]\ninstall_skill.py: error: Destination already exists; preserve it and choose a new path\n"
+    },
+    {
+      "check": "Installed dependency and route path diagnostics",
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "{\n  \"release\": \"V3.0-Q40-RC\",\n  \"python\": \"3.13.5\",\n  \"dependencies\": {\n    \"numpy\": \"2.3.5\",\n    \"scipy\": \"1.17.0\",\n    \"Pillow\": \"12.3.0\",\n    \"trimesh\": \"4.11.1\",\n    \"scikit-image\": \"0.26.0\",\n    \"CairoSVG\": \"2.8.2\",\n    \"numba\": \"0.65.1\"\n  },\n  \"node\": \"/opt/nvm/versions/node/v22.16.0/bin/node\",\n  \"source_paths\": {\n    \"villa\": true,\n    \"sports-car\": true,\n    \"lion\": true,\n    \"watch\": true,\n    \"furniture\": true,\n    \"burj\": true,\n    \"pavilion\": true,\n    \"tree\": true,\n    \"compass\": true,\n    \"planet\": true,\n    \"dragon\": true,\n    \"castle\": true,\n    \"terrain\": true\n  },\n  \"missing_dependencies\": [],\n  \"note\": \"Package metadata and path check only; native imports, browsers and rendering are not validated.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "Installed capability catalog",
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "[\n  {\n    \"id\": \"villa\",\n    \"aliases\": [\n      \"villa\",\n      \"residence\",\n      \"real estate\",\n      \"courtyard residence\",\n      \"interactive architecture\"\n    ],\n    \"formats\": [\n      \"html\",\n      \"png\"\n    ],\n    \"source\": \"modules/web-q38\",\n    \"adapter\": \"web\",\n    \"baseline\": \"modules/web-q38/previews/overview.png\",\n    \"limitations\": \"Fixed Q38 scene, not a new floorplan; software preview, WebGL unverified.\",\n    \"evidence\": \"examples/q39/villa/report.json\",\n    \"execution_status\": \"Q39 preview executed (specific formats only)\"\n  },\n  {\n    \"id\": \"sports-car\",\n    \"aliases\": [\n      \"sports car\",\n      \"car\",\n      \"automotive\",\n      \"coupe\",\n      \"vehicle\"\n    ],\n    \"formats\": [\n      \"png\",\n      \"glb\"\n    ],\n    \"source\": \"modules/quality/auto_q37.py\",\n    \"adapter\": \"car\",\n    \"baseline\": \"examples/quality-auto-q37/hero.png\",\n    \"limitations\": \"Stylized fixed coupe; opaque glazing; analytic studio reflections.\",\n    \"evidence\": \"examples/q39/car/report.json\",\n    \"execution_status\": \"Q39 preview executed (specific formats only)\"\n  },\n  {\n    \"id\": \"lion\",\n    \"aliases\": [\n      \"lion\",\n      \"big cat\"\n    ],\n    \"formats\": [\n      \"png\",\n      \"gif\"\n    ],\n    \"source\": \"modules/quality/lion_q36r5.py\",\n    \"adapter\": \"lion\",\n    \"baseline\": \"examples/quality-lion-q36r5/hero.png\",\n    \"limitations\": \"Stylized fixed adult male lion; 12-frame gait; not a rigged GLB.\",\n    \"evidence\": \"examples/q39/lion/report.json\",\n    \"execution_status\": \"Q39 preview executed (specific formats only)\"\n  },\n  {\n    \"id\": \"watch\",\n    \"aliases\": [\n      \"watch\",\n      \"wristwatch\",\n      \"timepiece\"\n    ],\n    \"formats\": [\n      \"png\",\n      \"glb\"\n    ],\n    \"source\": \"modules/quality/watch_q19.py\",\n    \"adapter\": \"watch\",\n    \"baseline\": \"examples/quality-watch-q19/hero.png\",\n    \"limitations\": \"Fixed watch design; approximate crystal optics; viewer compatibility unverified.\",\n    \"evidence\": null,\n    \"execution_status\": \"registered; Q39 execution not run\"\n  },\n  {\n    \"id\": \"furniture\",\n    \"aliases\": [\n      \"furniture\",\n      \"chair\",\n      \"sofa\",\n      \"furniture collection\"\n    ],\n    \"formats\": [\n      \"png\",\n      \"glb\"\n    ],\n    \"source\": \"modules/quality/furniture_q33.py\",\n    \"adapter\": \"furniture\",\n    \"baseline\": \"examples/quality-furniture-q33/hero.png\",\n    \"limitations\": \"Fixed collection, not individually configurable; native square render.\",\n    \"evidence\": null,\n    \"execution_status\": \"registered; Q39 execution not run\"\n  },\n  {\n    \"id\": \"burj\",\n    \"aliases\": [\n      \"burj khalifa\",\n      \"burj\",\n      \"skyscraper\",\n      \"high rise\"\n    ],\n    \"formats\": [\n      \"png\"\n    ],\n    \"source\": \"modules/quality/burj_q35.py\",\n    \"adapter\": \"burj\",\n    \"baseline\": \"examples/quality-burj-q35/hero.png\",\n    \"limitations\": \"Fixed analytic architectural study; no mesh export.\",\n    \"evidence\": null,\n    \"execution_status\": \"registered; Q39 execution not run\"\n  },\n  {\n    \"id\": \"pavilion\",\n    \"aliases\": [\n      \"pavilion\",\n      \"garden pavilion\"\n    ],\n    \"formats\": [\n      \"png\"\n    ],\n    \"source\": \"modules/quality/pavilion_q34r6.py\",\n    \"adapter\": \"pavilion\",\n    \"baseline\": \"examples/quality-pavilion-q34r6/detail.png\",\n    \"limitations\": \"Fixed scene; sampled irradiance approximation; expensive startup.\",\n    \"evidence\": null,\n    \"execution_status\": \"registered; Q39 execution not run\"\n  },\n  {\n    \"id\": \"tree\",\n    \"aliases\": [\n      \"tree\",\n      \"botanical tree\"\n    ],\n    \"formats\": [\n      \"png\",\n      \"glb\"\n    ],\n    \"source\": \"modules/quality/tree_q26.py\",\n    \"adapter\": \"tree\",\n    \"baseline\": \"examples/quality-tree-q26/hero.png\",\n    \"limitations\": \"Fixed botanical species approximation; native resolution.\",\n    \"evidence\": null,\n    \"execution_status\": \"registered; Q39 execution not run\"\n  },\n  {\n    \"id\": \"compass\",\n    \"aliases\": [\n      \"compass\",\n      \"compass rose\"\n    ],\n    \"formats\": [\n      \"png\",\n      \"svg\"\n    ],\n    \"source\": \"modules/vector/illustration.py\",\n    \"adapter\": \"compass\",\n    \"baseline\": \"examples/compass/sprite.png\",\n    \"limitations\": \"Fixed semantic vector design; dimensions and seed forwarded.\",\n    \"evidence\": \"examples/q39/compass/report.json\",\n    \"execution_status\": \"Q39 preview executed (specific formats only)\"\n  },\n  {\n    \"id\": \"planet\",\n    \"aliases\": [\n      \"planet\",\n      \"ringed planet\",\n      \"saturn\"\n    ],\n    \"formats\": [\n      \"png\"\n    ],\n    \"source\": \"modules/geometry/scripts/generate.py\",\n    \"adapter\": \"planet\",\n    \"baseline\": null,\n    \"limitations\": \"Existing geometry preset, not the missing Q01 patch; dimensions and seed forwarded.\",\n    \"evidence\": \"examples/q39/planet/report.json\",\n    \"execution_status\": \"Q39 preview executed (specific formats only)\"\n  },\n  {\n    \"id\": \"dragon\",\n    \"aliases\": [\n      \"dragon\"\n    ],\n    \"formats\": [\n      \"png\",\n      \"glb\",\n      \"gif\"\n    ],\n    \"source\": \"modules/geometry/scripts/generate.py\",\n    \"adapter\": \"dragon\",\n    \"baseline\": null,\n    \"limitations\": \"Fixed dragon preset; native resolution; 12 frames if GIF requested.\",\n    \"evidence\": null,\n    \"execution_status\": \"registered; Q39 execution not run\"\n  },\n  {\n    \"id\": \"castle\",\n    \"aliases\": [\n      \"castle\",\n      \"fortress\"\n    ],\n    \"formats\": [\n      \"png\",\n      \"glb\"\n    ],\n    \"source\": \"modules/geometry/scripts/generate.py\",\n    \"adapter\": \"castle\",\n    \"baseline\": null,\n    \"limitations\": \"Fixed castle preset; native settings; output names discovered after generation.\",\n    \"evidence\": null,\n    \"execution_status\": \"registered; Q39 execution not run\"\n  },\n  {\n    \"id\": \"terrain\",\n    \"aliases\": [\n      \"terrain\",\n      \"landscape\",\n      \"mountain terrain\"\n    ],\n    \"formats\": [\n      \"png\",\n      \"glb\"\n    ],\n    \"source\": \"modules/geometry/scripts/generate.py\",\n    \"adapter\": \"terrain\",\n    \"baseline\": null,\n    \"limitations\": \"Fixed terrain generator; seed forwarded; native resolution.\",\n    \"evidence\": null,\n    \"execution_status\": \"registered; Q39 execution not run\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "check": "Reject unsupported lion GLB",
+      "status": "PASS",
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "usage: genesis_v3.py [-h] {catalog,review,plan,generate} ...\ngenesis_v3.py: error: lion does not support: ['glb']\n"
+    },
+    {
+      "check": "Reject ambiguous brief",
+      "status": "PASS",
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "usage: genesis_v3.py [-h] {catalog,review,plan,generate} ...\ngenesis_v3.py: error: No unique preset; choose --preset. Candidates: sports-car, lion\n"
+    },
+    {
+      "check": "Fresh compass SVG and PNG from installed copy",
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"generated\",\n  \"plan\": {\n    \"engine\": \"Q39\",\n    \"brief\": \"\",\n    \"preset\": \"compass\",\n    \"matched\": [\n      \"explicit preset\"\n    ],\n    \"formats\": [\n      \"svg\",\n      \"png\"\n    ],\n    \"quality\": \"preview\",\n    \"seed\": 42,\n    \"source\": \"modules/vector/illustration.py\",\n    \"baseline\": \"examples/compass/sprite.png\",\n    \"limitations\": \"Fixed semantic vector design; dimensions and seed forwarded.\",\n    \"scope\": \"Preset execution only. Free-text custom geometry, colors, references and composition are not applied automatically. Agent must adapt source for custom briefs.\",\n    \"quality_note\": \"Preview is lower resolution where supported; native-size routes may ignore quality. Seed applies only to compass, planet and terrain.\"\n  },\n  \"seconds\": 1.025,\n  \"artifacts\": [\n    {\n      \"path\": \"parts.json\",\n      \"bytes\": 87,\n      \"sha256\": \"c8f91aaa061e19149bcf07d6cde9ec0e8fb528aded745b60e426ab97f2de3346\"\n    },\n    {\n      \"path\": \"semantic.png\",\n      \"bytes\": 21940,\n      \"sha256\": \"fbfb58ed8e4c6c6751777bd750fb894113683d775e655ce4a2a7ac42c02926e4\",\n      \"width\": 480,\n      \"height\": 480,\n      \"frames\": 1\n    },\n    {\n      \"path\": \"semantic.svg\",\n      \"bytes\": 42395,\n      \"sha256\": \"1b1048c640b8d95ea8338a9318013f4a5b3a5b1fa3ec03fd83cb7dca1947c682\"\n    },\n    {\n      \"path\": \"sprite.png\",\n      \"bytes\": 92645,\n      \"sha256\": \"e7d75f98aa5ecb41fb5b0e513d9c493eba59a9516f131a180f66120b16be6d0f\",\n      \"width\": 480,\n      \"height\": 480,\n      \"frames\": 1\n    },\n    {\n      \"path\": \"sprite.svg\",\n      \"bytes\": 45923,\n      \"sha256\": \"6571d9042054a60fe5eb6120efb3a769a176e17bfda469f421e2e04f45597c8d\"\n    }\n  ],\n  \"error\": null,\n  \"visual_acceptance\": \"unreviewed; artifact presence and basic file checks only\",\n  \"next_action\": \"Inspect the render against baseline and brief; retain both candidates. Modify specialist source if necessary; do not equate file checks with visual quality.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "Verify generated compass manifest",
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"verified\",\n  \"checked\": 5,\n  \"errors\": [],\n  \"scope\": \"Manifest and byte integrity only; not semantic, physical or visual acceptance.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "Create baseline comparison sheet",
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"review-ready\",\n  \"sheet\": \"/tmp/genesis-q40-smoke-kxgcrxtz/review/comparison.png\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "Reject nonempty output directory",
+      "status": "PASS",
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "usage: genesis_v3.py [-h] {catalog,review,plan,generate} ...\ngenesis_v3.py: error: Output must be a fresh empty directory\n"
+    },
+    {
+      "check": "Detect modified artifact bytes",
+      "status": "PASS",
+      "exit_code": 1,
+      "stdout": "{\n  \"status\": \"failed\",\n  \"checked\": 5,\n  \"errors\": [\n    \"Changed bytes: parts.json\"\n  ],\n  \"scope\": \"Manifest and byte integrity only; not semantic, physical or visual acceptance.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "Verify historical Q39 car",
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"verified\",\n  \"checked\": 2,\n  \"errors\": [],\n  \"scope\": \"Manifest and byte integrity only; not semantic, physical or visual acceptance.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "Verify historical Q39 compass",
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"verified\",\n  \"checked\": 5,\n  \"errors\": [],\n  \"scope\": \"Manifest and byte integrity only; not semantic, physical or visual acceptance.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "Verify historical Q39 lion",
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"verified\",\n  \"checked\": 1,\n  \"errors\": [],\n  \"scope\": \"Manifest and byte integrity only; not semantic, physical or visual acceptance.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "Verify historical Q39 planet",
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"verified\",\n  \"checked\": 2,\n  \"errors\": [],\n  \"scope\": \"Manifest and byte integrity only; not semantic, physical or visual acceptance.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "check": "Verify historical Q39 villa",
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"verified\",\n  \"checked\": 14,\n  \"errors\": [],\n  \"scope\": \"Manifest and byte integrity only; not semantic, physical or visual acceptance.\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "passed": 16,
+  "failed": 0
+}

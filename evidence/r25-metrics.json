@@ -1,0 +1,276 @@
+{
+  "eel": {
+    "baseline": {
+      "adaptive": 0,
+      "p05": 0.0995365046320584,
+      "minimum": 0.02418854434948493,
+      "faces": 2048,
+      "watertight": true,
+      "winding": true,
+      "positive_volume": true,
+      "rms": 0.001802300778741123,
+      "p95": 0.003899735166989789,
+      "maximum": 0.006646565165754919,
+      "sample_count": 82751
+    },
+    "candidate": {
+      "adaptive": 0.75,
+      "p05": 0.10934900457206578,
+      "minimum": 0.03507201908545811,
+      "faces": 2048,
+      "watertight": true,
+      "winding": true,
+      "positive_volume": true,
+      "rms": 0.001401694093198475,
+      "p95": 0.002361760630398879,
+      "maximum": 0.003564051218994111,
+      "sample_count": 82751
+    },
+    "all": [
+      {
+        "adaptive": 0,
+        "p05": 0.0995365046320584,
+        "minimum": 0.02418854434948493,
+        "faces": 2048,
+        "watertight": true,
+        "winding": true,
+        "positive_volume": true,
+        "rms": 0.001802300778741123,
+        "p95": 0.003899735166989789,
+        "maximum": 0.006646565165754919,
+        "sample_count": 82751
+      },
+      {
+        "adaptive": 0.25,
+        "p05": 0.10269233488965714,
+        "minimum": 0.027799688079340218,
+        "faces": 2048,
+        "watertight": true,
+        "winding": true,
+        "positive_volume": true,
+        "rms": 0.0015757111718157338,
+        "p95": 0.003121871907841138,
+        "maximum": 0.005039084043190317,
+        "sample_count": 82751
+      },
+      {
+        "adaptive": 0.5,
+        "p05": 0.10584843570283525,
+        "minimum": 0.03143222772685811,
+        "faces": 2048,
+        "watertight": true,
+        "winding": true,
+        "positive_volume": true,
+        "rms": 0.0014617194303671785,
+        "p95": 0.002657557585460664,
+        "maximum": 0.004455200495862573,
+        "sample_count": 82751
+      },
+      {
+        "adaptive": 0.75,
+        "p05": 0.10934900457206578,
+        "minimum": 0.03507201908545811,
+        "faces": 2048,
+        "watertight": true,
+        "winding": true,
+        "positive_volume": true,
+        "rms": 0.001401694093198475,
+        "p95": 0.002361760630398879,
+        "maximum": 0.003564051218994111,
+        "sample_count": 82751
+      },
+      {
+        "adaptive": 1,
+        "p05": 0.11356983551806756,
+        "minimum": 0.03871137698839524,
+        "faces": 2048,
+        "watertight": true,
+        "winding": true,
+        "positive_volume": true,
+        "rms": 0.0014074172311163845,
+        "p95": 0.0022603673929164113,
+        "maximum": 0.0032052776539110506,
+        "sample_count": 82751
+      }
+    ],
+    "local_pass": true
+  },
+  "handle": {
+    "baseline": {
+      "adaptive": 0,
+      "p05": 0.44420059692031666,
+      "minimum": 0.32796018630440527,
+      "faces": 2048,
+      "watertight": true,
+      "winding": true,
+      "positive_volume": true,
+      "rms": 0.00195391282856852,
+      "p95": 0.0045644095907238415,
+      "maximum": 0.009603831677238212,
+      "sample_count": 82751
+    },
+    "candidate": {
+      "adaptive": 0.5,
+      "p05": 0.4536013958883062,
+      "minimum": 0.33153597892560993,
+      "faces": 2048,
+      "watertight": true,
+      "winding": true,
+      "positive_volume": true,
+      "rms": 0.0013312040980190609,
+      "p95": 0.0026879454680902503,
+      "maximum": 0.00429797084718672,
+      "sample_count": 82751
+    },
+    "all": [
+      {
+        "adaptive": 0,
+        "p05": 0.44420059692031666,
+        "minimum": 0.32796018630440527,
+        "faces": 2048,
+        "watertight": true,
+        "winding": true,
+        "positive_volume": true,
+        "rms": 0.00195391282856852,
+        "p95": 0.0045644095907238415,
+        "maximum": 0.009603831677238212,
+        "sample_count": 82751
+      },
+      {
+        "adaptive": 0.25,
+        "p05": 0.47455960798803737,
+        "minimum": 0.33153597892560993,
+        "faces": 2048,
+        "watertight": true,
+        "winding": true,
+        "positive_volume": true,
+        "rms": 0.0015471975840757753,
+        "p95": 0.003402928243100878,
+        "maximum": 0.00636573772730197,
+        "sample_count": 82751
+      },
+      {
+        "adaptive": 0.5,
+        "p05": 0.4536013958883062,
+        "minimum": 0.33153597892560993,
+        "faces": 2048,
+        "watertight": true,
+        "winding": true,
+        "positive_volume": true,
+        "rms": 0.0013312040980190609,
+        "p95": 0.0026879454680902503,
+        "maximum": 0.00429797084718672,
+        "sample_count": 82751
+      },
+      {
+        "adaptive": 0.75,
+        "p05": 0.3879174352579464,
+        "minimum": 0.33153597892560993,
+        "faces": 2048,
+        "watertight": true,
+        "winding": true,
+        "positive_volume": true,
+        "rms": 0.0012417063116343782,
+        "p95": 0.0022854242220331587,
+        "maximum": 0.004055503074797379,
+        "sample_count": 82751
+      },
+      {
+        "adaptive": 1,
+        "p05": 0.33153597892561126,
+        "minimum": 0.2767784663120914,
+        "faces": 2048,
+        "watertight": true,
+        "winding": true,
+        "positive_volume": true,
+        "rms": 0.0012502273386569966,
+        "p95": 0.002132255447853406,
+        "maximum": 0.003919013870065406,
+        "sample_count": 82751
+      }
+    ],
+    "local_pass": true
+  },
+  "fox_reference": {
+    "faces": 576,
+    "axis": 2,
+    "sections": [
+      {
+        "fraction": 0.08,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.14,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.2,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.26,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.32,
+        "closed_loops": 3,
+        "curves": 3
+      },
+      {
+        "fraction": 0.38000000000000006,
+        "closed_loops": 3,
+        "curves": 3
+      },
+      {
+        "fraction": 0.44000000000000006,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.5,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.56,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.62,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.68,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.74,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.8,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.86,
+        "closed_loops": 1,
+        "curves": 1
+      },
+      {
+        "fraction": 0.92,
+        "closed_loops": 1,
+        "curves": 1
+      }
+    ],
+    "source": "inherited R14 artist model; static scene; diagnostic only"
+  }
+}
