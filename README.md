@@ -6,11 +6,12 @@ A retrospective study of how measured feedback, procedural tools, and reusable w
 
 | Finding | Recorded result | Scope |
 |---|---|---|
-| Dragon animation | **20 clips** in the verified asset. V20 camera margin violations fell from **6 to 0** across 333 samples. | Original dragon preset and sampled checks. |
-| Adaptive 3D geometry | Eel RMS correspondence error fell **22.2%** at **2,048 faces** | Two authored test shapes, with the best setting selected from a sweep. Artistic acceptance failed. |
+| Dragon animation | **20 clips** in the verified asset. V20 camera margin violations fell from **6 to 0** across 333 samples. | The wider framing increased RMS camera and zoom acceleration against the interpolated V19 track. |
+| Adaptive 3D geometry | RMS correspondence error fell **22.2%** for the eel and **31.9%** for the handle at **2,048 faces each** | Two authored test shapes, with the best setting selected from a sweep. Artistic acceptance failed. |
 | Procedural game layouts | **49.7× median paired speedup** across 30 recorded cases, with all 30 outputs reported identical | Runtime and output parity on the recorded cases. |
 | Quadruped motion | The 30 Hz proxy test recorded about **50% less drift** | The candidate failed overall acceptance. |
 | Turtle portrait | **24.2% lower full-image error** and SSIM **0.7479 → 0.8031** | One AI-generated portrait proxy. |
+| Editable Turtle illustration | On one character, the gradient renderer used **32.8% fewer rectangles** with **15.2% lower masked image error**. | The hard-edged shield showed no improvement. |
 | Turtle-to-3D | A contour edit widened MICA's exported head **0.76 → 0.88 m**. MICA and KION both passed their recorded Godot import and clip probes. | Two annotated designs with dedicated builders. |
 | Educational software | **1,935 tutor and draft domain checks** passed | Local rules and mocked provider behavior. |
 
