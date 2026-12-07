@@ -1,0 +1,30 @@
+# Genesis Evidence Study
+
+A retrospective study of how measured feedback, procedural tools, and reusable workflows changed outputs across Genesis. The cases span 3D geometry, animation, procedural game layouts, Turtle graphics and educational software.
+
+**Status:** Retrospective technical report with archived measurements and an unexecuted AI-agent evaluation protocol.
+
+| Finding | Recorded result | Scope |
+|---|---|---|
+| Adaptive 3D geometry | Eel RMS correspondence error fell **22.2%** at **2,048 faces** | Two authored test shapes, with the best setting selected from a sweep. Artistic acceptance failed. |
+| Procedural game layouts | **49.7× median paired speedup** across 30 recorded cases, with all 30 outputs reported identical | Runtime and output parity on the recorded cases. |
+| Quadruped motion | The 30 Hz proxy test recorded about **50% less drift** | The candidate failed overall acceptance. |
+| Turtle portrait | **24.2% lower full-image error** and SSIM **0.7479 → 0.8031** | One AI-generated portrait proxy. |
+| Turtle-to-3D | A contour edit widened MICA's exported head **0.76 → 0.88 m**. MICA and KION both passed their recorded Godot import and clip probes. | Two annotated designs with dedicated builders. |
+| Educational software | **1,935 tutor and draft domain checks** passed | Local rules and mocked provider behavior. |
+
+Read the [academic report](docs/study.md), the [Turtle case study](docs/turtle.md), and the [results table](results/summary.md). The [evidence catalog](evidence/README.md) maps each claim to its source. The [model evaluation protocol](protocol/README.md) specifies a 48-run exploratory comparison of Astra and Terra with and without Genesis.
+
+## Recalculate the results
+
+From the repository root with Python 3.10 or newer:
+
+```sh
+python scripts/analyze.py --check
+```
+
+The script recomputes descriptive statistics from the included records and checks them against the published table. The original Blender, Godot, Turtle and educational workflows require their respective source archives and environments. The archives and large binary assets sit outside this research repository.
+
+## Cite
+
+Use [CITATION.cff](CITATION.cff) or cite this repository at the commit you reviewed. The [original retrospective](docs/retrospective-v1.md) is preserved with repository-local source pointers.
