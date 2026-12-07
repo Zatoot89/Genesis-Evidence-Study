@@ -2,7 +2,7 @@
 
 A retrospective study of how measured feedback, procedural tools, and reusable workflows changed outputs across Genesis. The cases span 3D geometry, animation, procedural game layouts, Turtle graphics and educational software.
 
-**Status:** Retrospective technical report with archived measurements and an unexecuted AI-agent evaluation protocol.
+**Status:** Retrospective technical report with archived measurements and a calibrated evaluation harness and an unexecuted live AI-agent protocol.
 
 | Finding | Recorded result | Scope |
 |---|---|---|
@@ -17,7 +17,13 @@ A retrospective study of how measured feedback, procedural tools, and reusable w
 | Architecture optics | Pool ROI median luminance **0.12313 → 0.04022 → 0.14681** | Fixed-geometry R06; regression and refinement, not a quality score. |
 | Educational software | **1,935 tutor and draft domain checks** passed | Local rules and mocked provider behavior. |
 
-Read the [academic report](docs/study.md), the [Turtle case study](docs/turtle.md), and the [results table](results/summary.md). The [evidence catalog](evidence/README.md) maps each claim to its source. The [model evaluation protocol](protocol/README.md) specifies a 48-run exploratory comparison of Astra and Terra with and without Genesis.
+Read the [academic report](docs/study.md), the [Turtle case study](docs/turtle.md), and the [results table](results/summary.md). The [evidence catalog](evidence/README.md) maps each claim to its source. The [model evaluation protocol](protocol/README.md) specifies a 60-run exploratory comparison of two verified model configurations with and without Genesis.
+
+## Phase 2 — controlled model evaluation
+
+![Planned crossed model evaluation and executed calibration](figures/model-benchmark-design.svg)
+
+[Phase 2 calibration report](results/phase2-calibration.md) · [60-run protocol](protocol/benchmark-v2.md). The archived pool was accepted and all nine deliberate mesh defects were rejected; the scheduling/scoring harness passed 14/14 synthetic checks. **0/60 actual model trials executed.**
 
 ## Architecture research recovered
 

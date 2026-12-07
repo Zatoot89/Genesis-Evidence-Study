@@ -1,5 +1,11 @@
 # Prospective model evaluation
 
+**Current protocol: [v2 — 60 planned trials](benchmark-v2.md).** The original 48-run protocol is preserved below for traceability; no model trials were run under it. Architecture was added before live data collection.
+
+---
+
+# Prospective model evaluation
+
 **Status: proposed, no trials recorded.** Compare Astra and Terra with Genesis enabled and disabled. The treatment supplies a frozen Genesis skill and indexed project experience. Give both arms the same general execution tools, model-independent libraries and assets. This tests the workflow-and-experience bundle. A later ablation can isolate the value of retrieved examples from the workflow instructions.
 
 ## Design

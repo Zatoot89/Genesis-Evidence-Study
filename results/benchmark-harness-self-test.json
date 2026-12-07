@@ -1,0 +1,65 @@
+{
+  "scope": "synthetic software tests only; not AI-agent observations",
+  "planned_runs": 60,
+  "checks": [
+    {
+      "name": "60-run schedule",
+      "pass": true
+    },
+    {
+      "name": "15 blocks of four arms",
+      "pass": true
+    },
+    {
+      "name": "balanced cells",
+      "pass": true
+    },
+    {
+      "name": "deterministic seed",
+      "pass": true
+    },
+    {
+      "name": "different seed changes schedule",
+      "pass": true
+    },
+    {
+      "name": "timeout counts as failure",
+      "pass": true
+    },
+    {
+      "name": "missing row remains pending",
+      "pass": true
+    },
+    {
+      "name": "reject duplicate row",
+      "pass": true
+    },
+    {
+      "name": "reject unknown ID",
+      "pass": true
+    },
+    {
+      "name": "reject invalid artifact evidence",
+      "pass": true
+    },
+    {
+      "name": "review rejection blocks acceptance",
+      "pass": true
+    },
+    {
+      "name": "retain valid first snapshot despite later timeout",
+      "pass": true
+    },
+    {
+      "name": "synthetic delta arithmetic",
+      "pass": true
+    },
+    {
+      "name": "no records means no effect estimate",
+      "pass": true
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "actual_model_trials": 0
+}
