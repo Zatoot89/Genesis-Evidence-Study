@@ -1,0 +1,641 @@
+{
+  "baseline_glb_sha256": "ef3bd5263d17e49ad61bade2c840d6ed6cd248b3f9a8a1abb441da796db6cc3b",
+  "mesh_vertices": 129238,
+  "triangles": 246136,
+  "membrane_vertices": 8600,
+  "fixed_anchors": 872,
+  "membrane_edges": 24528,
+  "clips": {
+    "Idle_PartialFold": {
+      "before_p95": 0.16641344449426845,
+      "after_p95": 0.15013127146665026,
+      "relative_reduction_pct": 9.784169228093216,
+      "max_membrane_shift": 0.0195620295019465,
+      "anchor_error": 0.0,
+      "min_z": -1.862645149230957e-09,
+      "samples": 13
+    },
+    "Walk_PartialFold": {
+      "before_p95": 0.16641344462812416,
+      "after_p95": 0.15013127450050545,
+      "relative_reduction_pct": 9.7841674775759,
+      "max_membrane_shift": 0.019562027926895476,
+      "anchor_error": 0.0,
+      "min_z": -0.00020265975869129815,
+      "samples": 13
+    },
+    "Fly_RayFlex": {
+      "before_p95": 0.09513769138696093,
+      "after_p95": 0.0894143547372679,
+      "relative_reduction_pct": 6.015845629902937,
+      "max_membrane_shift": 0.042846841906066344,
+      "anchor_error": 0.0,
+      "min_z": 0.9899194187824092,
+      "samples": 13
+    }
+  },
+  "landing": [
+    {
+      "t": 0.0,
+      "compression": 0.0,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 0.0,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.01,
+      "compression": 0.022830043615066648,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 1.1102230246251565e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.02,
+      "compression": 0.040088650248133045,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.03,
+      "compression": 0.05278412998008638,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.04,
+      "compression": 0.06175852996149994,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.05,
+      "compression": 0.06771540757342119,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 1.1102230246251565e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.06,
+      "compression": 0.07124257106020639,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 1.1102230246251565e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.07,
+      "compression": 0.07283078842556549,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.08,
+      "compression": 0.07288925485529231,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 4.440892098500626e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.09,
+      "compression": 0.07175844321235422,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.1,
+      "compression": 0.06972083186220351,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.11,
+      "compression": 0.067009901755287,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 4.440892098500626e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.12,
+      "compression": 0.0638177143783854,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.13,
+      "compression": 0.0603013191732107,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 4.440892098500626e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.14,
+      "compression": 0.056588189578815506,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 1.1102230246251565e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.15,
+      "compression": 0.0527808480376172,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.16,
+      "compression": 0.04896080979214486,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.17,
+      "compression": 0.045191951266917066,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.18,
+      "compression": 0.041523389847229294,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.19,
+      "compression": 0.03799194681599745,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.2,
+      "compression": 0.034624253219135176,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.21,
+      "compression": 0.03143854882084759,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.22,
+      "compression": 0.028446216556243013,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.23,
+      "compression": 0.025653088582213244,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.24,
+      "compression": 0.023060554853737033,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.25,
+      "compression": 0.020666500868822896,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 5.551115123125783e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.26,
+      "compression": 0.018466097644274006,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.27,
+      "compression": 0.016452463962502474,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.28,
+      "compression": 0.014617218356098246,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.29,
+      "compression": 0.012950936086569647,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.3,
+      "compression": 0.011443524460862012,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.31,
+      "compression": 0.010084528162979185,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.32,
+      "compression": 0.008863374818574417,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.33,
+      "compression": 0.007769569726553301,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 4.440892098500626e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.34,
+      "compression": 0.006792847558786178,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.35000000000000003,
+      "compression": 0.005923287827069045,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.36,
+      "compression": 0.00515140002928167,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 1.1102230246251565e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.37,
+      "compression": 0.004468183600834856,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.38,
+      "compression": 0.0038651671016635305,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.39,
+      "compression": 0.0033344304535255806,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 1.1102230246251565e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.4,
+      "compression": 0.0028686134987956015,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 4.440892098500626e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.41000000000000003,
+      "compression": 0.002460913672886969,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.42,
+      "compression": 0.0021050751612947086,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.43,
+      "compression": 0.0017953715430931779,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.44,
+      "compression": 0.001526583600179466,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.45,
+      "compression": 0.0012939736907476693,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.46,
+      "compression": 0.0010932578419657348,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.47000000000000003,
+      "compression": 0.0009205765065497151,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.48,
+      "compression": 0.0007724647471906005,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.49,
+      "compression": 0.0006458224582148246,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.5,
+      "compression": 0.0005378851023850486,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 1.1102230246251565e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.51,
+      "compression": 0.00044619532959034274,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.52,
+      "compression": 0.00036857575081764493,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 4.440892098500626e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.53,
+      "compression": 0.00030310306296933264,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.54,
+      "compression": 0.00024808365575527193,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 4.440892098500626e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.55,
+      "compression": 0.0002020307792156571,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 4.440892098500626e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.56,
+      "compression": 0.00016364330779454223,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.5700000000000001,
+      "compression": 0.00013178610283659558,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.58,
+      "compression": 0.0001054719486413052,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 5.551115123125783e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.59,
+      "compression": 8.384501665233612e-05,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.6,
+      "compression": 6.616579699618915e-05,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 1.1102230246251565e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.61,
+      "compression": 5.1797425550393696e-05,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 1.1102230246251565e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.62,
+      "compression": 4.019332726712621e-05,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.63,
+      "compression": 3.088609195448856e-05,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 4.440892098500626e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.64,
+      "compression": 2.3477496566697015e-05,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.65,
+      "compression": 1.7629587798510322e-05,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.66,
+      "compression": 1.3056740012042792e-05,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.67,
+      "compression": 9.518605902290979e-06,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.68,
+      "compression": 6.813880542757446e-06,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.6900000000000001,
+      "compression": 4.774803304222218e-06,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.7000000000000001,
+      "compression": 3.2623264094163972e-06,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.71,
+      "compression": 2.16188341154074e-06,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 3.3306690738754696e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.72,
+      "compression": 1.3796955338621395e-06,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 1.1102230246251565e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.73,
+      "compression": 8.395584759563855e-07,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 1.1102230246251565e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.74,
+      "compression": 4.800568971883737e-07,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.75,
+      "compression": 2.5215826633844537e-07,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.76,
+      "compression": 1.1714207043108255e-07,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.77,
+      "compression": 4.482447175059431e-08,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.78,
+      "compression": 1.2042366515654538e-08,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 5.551115123125783e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.79,
+      "compression": 1.364417591028419e-09,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 2.220446049250313e-16,
+      "minimum_z": -1.862645149230957e-09
+    },
+    {
+      "t": 0.8,
+      "compression": 0.0,
+      "foot_transform_error": 0.0,
+      "leg_length_error": 0.0,
+      "minimum_z": -1.862645149230957e-09
+    }
+  ],
+  "checks": {
+    "all_19_original_clips_retained": true,
+    "membrane_strain_improves_each_clip": true,
+    "membrane_anchors_fixed": true,
+    "membrane_displacement_bounded": true,
+    "finite_metrics": true,
+    "landing_feet_transforms_fixed": true,
+    "landing_leg_lengths_preserved": true,
+    "landing_returns_to_baseline": true,
+    "landing_sampled_floor_clearance": true,
+    "scene_finite": true,
+    "scene_sampled_floor_clearance": true,
+    "baked_landing_roundtrip": true,
+    "original_animation_json_identical": true,
+    "original_binary_prefix_identical": true,
+    "geometry_and_weights_identical": true
+  },
+  "limits": [
+    "Quasi-static edge projection, not time-integrated cloth or XPBD.",
+    "Landing impulse authored on an idle pose, not measured from impact velocity.",
+    "Fixed foot transforms do not establish full skin contact.",
+    "No full collision or aerodynamic simulation.",
+    "Runtime correction is not baked into GLB."
+  ],
+  "scene": {
+    "samples": 66,
+    "min_z": -1.862645149230957e-09,
+    "all_finite": true
+  },
+  "export": {
+    "clips": 20,
+    "new_clip": "Landing_DampedSettle",
+    "keyframes": 49,
+    "max_matrix_roundtrip_error": 1.1789246682006316e-07
+  }
+}

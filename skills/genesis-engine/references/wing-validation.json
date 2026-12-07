@@ -1,0 +1,266 @@
+{
+  "checks": {
+    "vertex_positions_exact": true,
+    "triangle_indices_exact": true,
+    "legacy_pose_error_under_1e-5": true,
+    "normalized_weights": true,
+    "joint_indices_valid": true,
+    "all_legacy_clips_preserved": true,
+    "three_new_clips": true,
+    "all_new_clips_finite": true,
+    "scene_finite": true,
+    "scene_sampled_floor_clearance": true,
+    "ray_control_envelope_continuous": true,
+    "new_loop_endpoints_match": true
+  },
+  "vertices": 129238,
+  "triangles": 246136,
+  "joints": 35,
+  "clips": 19,
+  "reweighted_vertices": 21608,
+  "legacy_pose_samples": 48,
+  "max_legacy_pose_error": 1.833646665616584e-07,
+  "candidate_results": [
+    {
+      "clip": "Idle",
+      "fold_deg": 0,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.05489583606608001,
+      "mean_span": 7.874524790382907,
+      "span_reduction_pct": 0.0,
+      "min_z": -1.862645149230957e-09
+    },
+    {
+      "clip": "Idle",
+      "fold_deg": 4,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.07027978211337967,
+      "mean_span": 7.366342691390874,
+      "span_reduction_pct": 6.453495449181535,
+      "min_z": -1.862645149230957e-09
+    },
+    {
+      "clip": "Idle",
+      "fold_deg": 8,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.09304829484358565,
+      "mean_span": 6.843331260310524,
+      "span_reduction_pct": 13.09531124127986,
+      "min_z": -1.862645149230957e-09
+    },
+    {
+      "clip": "Idle",
+      "fold_deg": 12,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.11348256715266514,
+      "mean_span": 6.3080385562611605,
+      "span_reduction_pct": 19.89308911738882,
+      "min_z": -1.862645149230957e-09
+    },
+    {
+      "clip": "Idle",
+      "fold_deg": 16,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.13334553693482853,
+      "mean_span": 5.76307247148947,
+      "span_reduction_pct": 26.81371098700631,
+      "min_z": -1.862645149230957e-09
+    },
+    {
+      "clip": "Idle",
+      "fold_deg": 20,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.1507737486162287,
+      "mean_span": 5.2253739780734305,
+      "span_reduction_pct": 33.64204041296387,
+      "min_z": -1.862645149230957e-09
+    },
+    {
+      "clip": "Idle",
+      "fold_deg": 24,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.16641344123689794,
+      "mean_span": 4.849124183138764,
+      "span_reduction_pct": 38.42010391457576,
+      "min_z": -1.862645149230957e-09
+    },
+    {
+      "clip": "Idle",
+      "fold_deg": 28,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.17964013369249482,
+      "mean_span": 4.749165083410327,
+      "span_reduction_pct": 39.68950241657193,
+      "min_z": -1.862645149230957e-09
+    },
+    {
+      "clip": "Walk",
+      "fold_deg": 0,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.05474544842437147,
+      "mean_span": 7.842692982405935,
+      "span_reduction_pct": 0.0,
+      "min_z": -0.00020265975869129815
+    },
+    {
+      "clip": "Walk",
+      "fold_deg": 4,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.06995966205010123,
+      "mean_span": 7.332531115274292,
+      "span_reduction_pct": 6.504932276147047,
+      "min_z": -0.00020265975869129815
+    },
+    {
+      "clip": "Walk",
+      "fold_deg": 8,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.09301849338248715,
+      "mean_span": 6.807482144167043,
+      "span_reduction_pct": 13.199685880363454,
+      "min_z": -0.00020265975869129815
+    },
+    {
+      "clip": "Walk",
+      "fold_deg": 12,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.11319433664671306,
+      "mean_span": 6.270104054893682,
+      "span_reduction_pct": 20.051644646043798,
+      "min_z": -0.00020265975869129815
+    },
+    {
+      "clip": "Walk",
+      "fold_deg": 16,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.13339766961657062,
+      "mean_span": 5.723038865522739,
+      "span_reduction_pct": 27.0271209345867,
+      "min_z": -0.00020265975869129815
+    },
+    {
+      "clip": "Walk",
+      "fold_deg": 20,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.1507736765255217,
+      "mean_span": 5.183782405147252,
+      "span_reduction_pct": 33.90303028849407,
+      "min_z": -0.00020265975869129815
+    },
+    {
+      "clip": "Walk",
+      "fold_deg": 24,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.16641346212498775,
+      "mean_span": 4.789265214598538,
+      "span_reduction_pct": 38.933409412524064,
+      "min_z": -0.00020265975869129815
+    },
+    {
+      "clip": "Walk",
+      "fold_deg": 28,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.17964013837443463,
+      "mean_span": 4.689589739179953,
+      "span_reduction_pct": 40.20434371585833,
+      "min_z": -0.00020265975869129815
+    },
+    {
+      "clip": "Fly",
+      "fold_deg": 0,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.06002936773875625,
+      "mean_span": 7.452493877294855,
+      "span_reduction_pct": 0.0,
+      "min_z": 0.9899194187824092
+    },
+    {
+      "clip": "Fly",
+      "fold_deg": 0,
+      "flex_deg": 2,
+      "membrane_strain_p95": 0.05974562736825881,
+      "mean_span": 7.453335796185663,
+      "span_reduction_pct": -0.011297143005695176,
+      "min_z": 0.9899194177434176
+    },
+    {
+      "clip": "Fly",
+      "fold_deg": 0,
+      "flex_deg": 4,
+      "membrane_strain_p95": 0.061202720853699676,
+      "mean_span": 7.453851466194402,
+      "span_reduction_pct": -0.018216571820128813,
+      "min_z": 0.9899194167044247
+    },
+    {
+      "clip": "Fly",
+      "fold_deg": 0,
+      "flex_deg": 6,
+      "membrane_strain_p95": 0.07104367480684039,
+      "mean_span": 7.454091229340717,
+      "span_reduction_pct": -0.02143379212600216,
+      "min_z": 0.9899194156654332
+    },
+    {
+      "clip": "Fly",
+      "fold_deg": 0,
+      "flex_deg": 8,
+      "membrane_strain_p95": 0.0825746817674654,
+      "mean_span": 7.453784937703428,
+      "span_reduction_pct": -0.017323870771734917,
+      "min_z": 0.9899194146264416
+    },
+    {
+      "clip": "Fly",
+      "fold_deg": 0,
+      "flex_deg": 10,
+      "membrane_strain_p95": 0.09513779853696734,
+      "mean_span": 7.453115983674707,
+      "span_reduction_pct": -0.00834762684942536,
+      "min_z": 0.9899194135874496
+    }
+  ],
+  "selected": {
+    "Idle": {
+      "clip": "Idle",
+      "fold_deg": 24,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.16641344123689794,
+      "mean_span": 4.849124183138764,
+      "span_reduction_pct": 38.42010391457576,
+      "min_z": -1.862645149230957e-09
+    },
+    "Walk": {
+      "clip": "Walk",
+      "fold_deg": 24,
+      "flex_deg": 0,
+      "membrane_strain_p95": 0.16641346212498775,
+      "mean_span": 4.789265214598538,
+      "span_reduction_pct": 38.933409412524064,
+      "min_z": -0.00020265975869129815
+    },
+    "Fly": {
+      "clip": "Fly",
+      "fold_deg": 0,
+      "flex_deg": 10,
+      "membrane_strain_p95": 0.09513779853696734,
+      "mean_span": 7.453115983674707,
+      "span_reduction_pct": -0.00834762684942536,
+      "min_z": 0.9899194135874496
+    }
+  },
+  "limits": [
+    "Partial inward sweep, not complete anatomical wing folding.",
+    "Wing ray roots rotate at the wrist; no distal finger phalanges or elastic membrane solver.",
+    "Strain test is sampled, not collision detection.",
+    "No muscle or spine changes in this milestone."
+  ],
+  "scene_samples": 84,
+  "scene_min_z": -2.2003450970975447e-09,
+  "scene_control_max_boundary_jump_deg": 6.021849685566849e-13,
+  "new_loop_matrix_errors": {
+    "Idle_PartialFold": 0.0,
+    "Walk_PartialFold": 0.0,
+    "Fly_RayFlex": 1.3079863681042525e-07
+  }
+}

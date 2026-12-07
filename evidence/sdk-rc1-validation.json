@@ -1,0 +1,150 @@
+{
+  "release": "1.0.0rc1",
+  "status": "TECHNICAL_PASS_LIMITED_SCOPE",
+  "runtime": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "trimesh": "4.11.1",
+    "pillow": "12.3.0",
+    "vtk": "9.6.2"
+  },
+  "preserved_v20_entries": 81,
+  "changed_v20_entries": [],
+  "dragon_integrity": {
+    "sha256": "09229c2977626e48c0b2ab00461505c460ad020543f55af04112f64b7c1ea087",
+    "clips": 20,
+    "valid": true
+  },
+  "sdk_tests_passed": 9,
+  "v20_orchestration_tests_passed": 8,
+  "building_examples": {
+    "building_demo": {
+      "status": "TECHNICAL_PASS",
+      "sha256": "df04393057b5fbe9bfe2c7dbd27bad07e4320a2e53b551a6d7681fcb92c546fa",
+      "selected_metrics": {
+        "checks": {
+          "finite": true,
+          "watertight_components": true,
+          "window_count": true,
+          "ground_clearance": true,
+          "height": true,
+          "footprint": true,
+          "positive_component_volume": true
+        },
+        "accepted": true,
+        "vertices": 704,
+        "triangles": 1056,
+        "windows": 80,
+        "components": 88,
+        "bounds": [
+          [
+            -6.275,
+            -4.775,
+            0.0
+          ],
+          [
+            6.275,
+            4.775,
+            16.63
+          ]
+        ]
+      },
+      "export_checks": {
+        "glb_triangle_count": true,
+        "glb_bounds": true,
+        "glb_finite": true,
+        "repeatable_bytes": true,
+        "preview_nonblank": true
+      }
+    },
+    "building_final": {
+      "status": "TECHNICAL_PASS",
+      "sha256": "df04393057b5fbe9bfe2c7dbd27bad07e4320a2e53b551a6d7681fcb92c546fa",
+      "selected_metrics": {
+        "checks": {
+          "finite": true,
+          "watertight_components": true,
+          "window_count": true,
+          "ground_clearance": true,
+          "height": true,
+          "footprint": true,
+          "positive_component_volume": true
+        },
+        "accepted": true,
+        "vertices": 704,
+        "triangles": 1056,
+        "windows": 80,
+        "components": 88,
+        "bounds": [
+          [
+            -6.275,
+            -4.775,
+            0.0
+          ],
+          [
+            6.275,
+            4.775,
+            16.63
+          ]
+        ]
+      },
+      "export_checks": {
+        "glb_triangle_count": true,
+        "glb_bounds": true,
+        "glb_finite": true,
+        "repeatable_bytes": true,
+        "preview_nonblank": true
+      }
+    },
+    "building_variant": {
+      "status": "TECHNICAL_PASS",
+      "sha256": "53a24b705ffb9cea9c710e882c756f15416925fcd33e66c500e77f7c734174df",
+      "selected_metrics": {
+        "checks": {
+          "finite": true,
+          "watertight_components": true,
+          "window_count": true,
+          "ground_clearance": true,
+          "height": true,
+          "footprint": true,
+          "positive_component_volume": true
+        },
+        "accepted": true,
+        "vertices": 1624,
+        "triangles": 2436,
+        "windows": 192,
+        "components": 203,
+        "bounds": [
+          [
+            -9.275,
+            -7.275,
+            0.0
+          ],
+          [
+            9.275,
+            7.275,
+            28.63
+          ]
+        ]
+      },
+      "export_checks": {
+        "glb_triangle_count": true,
+        "glb_bounds": true,
+        "glb_finite": true,
+        "repeatable_bytes": true,
+        "preview_nonblank": true
+      }
+    }
+  },
+  "building_reproduction_identical_glb": true,
+  "full_dragon_rerender_this_release": false,
+  "codex_discovery_tested": false,
+  "native_windows_tested": false,
+  "limitations": [
+    "Only two registered workflows.",
+    "Original V20 render and camera reports inherited, not rerendered for SDK.",
+    "Static exterior quality prototype.",
+    "No verified project-specific integrations."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "lesson": "science/s1",
+  "heading": "Look closely | From cells to a whole tree",
+  "dimensions": [
+    1000,
+    1000
+  ],
+  "generated_sha256": "b9523e41ac70df94f960b4fad34d73606a006cb859e782bd6ce440a1ef0bbe11",
+  "authoring_sha256": "b9523e41ac70df94f960b4fad34d73606a006cb859e782bd6ce440a1ef0bbe11",
+  "embedded_sha256": "b9523e41ac70df94f960b4fad34d73606a006cb859e782bd6ce440a1ef0bbe11",
+  "bytes": 688203,
+  "swapped_valid_png_rejected": true,
+  "exact_bytes_equal": true
+}

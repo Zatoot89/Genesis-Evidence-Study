@@ -32,6 +32,8 @@ def summary() -> str:
     mica = load_json("mica-validation.json")
     kion = load_json("kion-validation.json")
     bridge = load_json("turtle-rig-bridge.json")
+    dragon_v15 = load_json("dragon/v15-validation.json")
+    dragon_v20 = load_json("dragon/v20-validation.json")
     with (EVIDENCE / "wfc-benchmark.csv").open(newline="", encoding="utf-8") as source:
         layouts = list(csv.DictReader(source))
 
@@ -47,6 +49,12 @@ def summary() -> str:
             f"| {label} | {baseline:{format_spec}} | {candidate:{format_spec}} | {interpretation} |"
         )
 
+    for clip, measurements in dragon_v15["clips"].items():
+        add_comparison(f"Dragon V15 membrane strain p95 ({clip})",
+                       measurements["before_p95"], measurements["after_p95"], ".5f")
+    add_comparison(f"Dragon camera margin violations ({dragon_v20['samples']} samples)",
+                   dragon_v20["prior_v19_interpolated"]["unsafe_frames"],
+                   dragon_v20["selected_metrics"]["unsafe_frames"], "d", "V19 track to V20")
     for specimen in ("eel", "handle"):
         experiment = geometry[specimen]
         base, candidate = experiment["baseline"], experiment["candidate"]

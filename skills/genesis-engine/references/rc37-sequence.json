@@ -1,0 +1,904 @@
+{
+  "scope": "V20 original dragon timeline and camera, opt-in RC36 shading, 5Hz plus transition samples, 12 matched controls; no motion edits",
+  "gates": {
+    "frame_count": true,
+    "stage_order": true,
+    "finite": true,
+    "ground_clearance": true,
+    "matched_count": true,
+    "all_matched": true
+  },
+  "accepted": true,
+  "frames": 84,
+  "rows": [
+    {
+      "time": 0.0,
+      "stage": "01 / ANTICIPATION",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "9562dd15f15da2899347161a5e8d381c5f070b849130767357c56ecfd5c6ee71",
+      "metrics": {
+        "foreground_pixels": 23974,
+        "baseline_nearwhite": 0.0059647951947943605,
+        "candidate_nearwhite": 0.003795778760323684,
+        "changed_foreground": 0.2194460665721198,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    },
+    {
+      "time": 0.2,
+      "stage": "01 / ANTICIPATION",
+      "finite": true,
+      "min_z": 0.0008766774369125714,
+      "fire_particles": 0,
+      "geometry_sha256": "6560512f8120fc9daf471ada6e7c9995ec89697461eb615d54407417e45a68e5"
+    },
+    {
+      "time": 0.4,
+      "stage": "01 / ANTICIPATION",
+      "finite": true,
+      "min_z": 0.0026300367589647093,
+      "fire_particles": 0,
+      "geometry_sha256": "a529a8a6a3ce152b0eb1a3ec34439595b3939e0dd976582b561bbb3f52ab775f"
+    },
+    {
+      "time": 0.6000000000000001,
+      "stage": "01 / ANTICIPATION",
+      "finite": true,
+      "min_z": 0.00350671678336692,
+      "fire_particles": 0,
+      "geometry_sha256": "5bacafa38fcc68238a71accd5d073c67568627b5d073c98b740bcabeb79c6490",
+      "metrics": {
+        "foreground_pixels": 23452,
+        "baseline_nearwhite": 0.005244755244755245,
+        "candidate_nearwhite": 0.0035817840695889476,
+        "changed_foreground": 0.19772300869861845,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    },
+    {
+      "time": 0.8,
+      "stage": "01 / ANTICIPATION",
+      "finite": true,
+      "min_z": 0.0026300367589647024,
+      "fire_particles": 0,
+      "geometry_sha256": "e163b597eb129a474c70505fea90d76715b15245743044624c83dbe4afc7fc9c"
+    },
+    {
+      "time": 1.0,
+      "stage": "01 / ANTICIPATION",
+      "finite": true,
+      "min_z": 0.0008766774369125714,
+      "fire_particles": 0,
+      "geometry_sha256": "471449b629c84b93c1d93a6d6ec14382cdea9386a1a8df501a2ef25488a768ad"
+    },
+    {
+      "time": 1.2000000000000002,
+      "stage": "02 / TAKEOFF",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "10b212356475131ba5e15d44486670880a86824587fb716f599b2bcdecbcc009",
+      "metrics": {
+        "foreground_pixels": 22533,
+        "baseline_nearwhite": 0.00594683353304043,
+        "candidate_nearwhite": 0.004304797408245684,
+        "changed_foreground": 0.17316824213375936,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    },
+    {
+      "time": 1.4000000000000001,
+      "stage": "02 / TAKEOFF",
+      "finite": true,
+      "min_z": 0.025729238785909575,
+      "fire_particles": 0,
+      "geometry_sha256": "2d0fbbb9e4719692d8b680d2b25b713a48c25fddb23949bd7ec22a8d7e863c68"
+    },
+    {
+      "time": 1.6,
+      "stage": "02 / TAKEOFF",
+      "finite": true,
+      "min_z": 0.26673614603569185,
+      "fire_particles": 0,
+      "geometry_sha256": "a3d1a2070ff3a705680abba346387c3e00f559ae8cd613c495201ee48b4df2af"
+    },
+    {
+      "time": 1.8,
+      "stage": "02 / TAKEOFF",
+      "finite": true,
+      "min_z": 0.7794587159500151,
+      "fire_particles": 0,
+      "geometry_sha256": "7b86d4ff4b905e17db6ea34c47fc8756a42cffdeaa66441e77dd20515f03bbef"
+    },
+    {
+      "time": 2.0,
+      "stage": "02 / TAKEOFF",
+      "finite": true,
+      "min_z": 1.502149706197716,
+      "fire_particles": 0,
+      "geometry_sha256": "a0b602fc4c9a2eb2fe70b5731d0c527fabb2a9b1acd75fdd8088bf6b9d8a6b67"
+    },
+    {
+      "time": 2.2,
+      "stage": "02 / TAKEOFF",
+      "finite": true,
+      "min_z": 2.3245582664316236,
+      "fire_particles": 0,
+      "geometry_sha256": "658444c415330767fa8624a24d364f46b5bb0b41a619faed7d656bcc681e2c28"
+    },
+    {
+      "time": 2.4000000000000004,
+      "stage": "02 / TAKEOFF",
+      "finite": true,
+      "min_z": 3.1332549476280764,
+      "fire_particles": 0,
+      "geometry_sha256": "b2ce4d776fcaaf8012a922c53da6490aec97fd3c9a84938e3ed1c54c5ace0cef"
+    },
+    {
+      "time": 2.6,
+      "stage": "02 / TAKEOFF",
+      "finite": true,
+      "min_z": 3.8227279544678474,
+      "fire_particles": 0,
+      "geometry_sha256": "94d3831b9449a3920b65861086b27531b02c6cc224f9559790761bbe49dedbcb"
+    },
+    {
+      "time": 2.8000000000000003,
+      "stage": "02 / TAKEOFF",
+      "finite": true,
+      "min_z": 4.302504907164762,
+      "fire_particles": 0,
+      "geometry_sha256": "7712f8e46363bf34a90a971276e9a7f16db5a3116f2ceec40288884faf27d36f",
+      "metrics": {
+        "foreground_pixels": 19790,
+        "baseline_nearwhite": 0.004699343102577059,
+        "candidate_nearwhite": 0.0031328954017180396,
+        "changed_foreground": 0.24724608388074784,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    },
+    {
+      "time": 3.0,
+      "stage": "02 / TAKEOFF",
+      "finite": true,
+      "min_z": 4.526503465537484,
+      "fire_particles": 0,
+      "geometry_sha256": "f3d66006b71a6ae0f9e9c4bf48f2a607312b0e6228d77529d1ce47e7be7aeaf9"
+    },
+    {
+      "time": 3.2,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.544381332285235,
+      "fire_particles": 0,
+      "geometry_sha256": "a39a3242258e6d9167dbc07a64209d8bfc7be2819ece5a3faab45f2934e917c7",
+      "metrics": {
+        "foreground_pixels": 19482,
+        "baseline_nearwhite": 0.004670978338979571,
+        "candidate_nearwhite": 0.0030284365054922494,
+        "changed_foreground": 0.2544913253259419,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    },
+    {
+      "time": 3.4000000000000004,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.66102138029782,
+      "fire_particles": 0,
+      "geometry_sha256": "9d241742a6afc9d061357b06396f6487f0a2b727166ba8f01623da85d93fc163"
+    },
+    {
+      "time": 3.6,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.586155190623874,
+      "fire_particles": 0,
+      "geometry_sha256": "ea9ec7e07432c0f7662047efbb510c6dbbb062fe7c9c812b3289893012f0c346"
+    },
+    {
+      "time": 3.8000000000000003,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 3.7211291635359656,
+      "fire_particles": 0,
+      "geometry_sha256": "a4d7427526da4d4bca00045fb75121a09f1e6d7ba9cc3050b70f0e8c9fa32c89"
+    },
+    {
+      "time": 4.0,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 3.7453886677579495,
+      "fire_particles": 0,
+      "geometry_sha256": "3010f1e63e7d8f17ca9c057dd80d4f0fe05f4728270351f28160a695ae448086"
+    },
+    {
+      "time": 4.2,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.155446466588987,
+      "fire_particles": 0,
+      "geometry_sha256": "0dfe1bf6d7a672d4026b4e1d5b03bb1eaed623c920c2ce0fb10171012f7c80d4"
+    },
+    {
+      "time": 4.4,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.298630520395325,
+      "fire_particles": 0,
+      "geometry_sha256": "6abd155baa1dc1240f12950589f049e08e08348f5cc50301d9851ad07c426425"
+    },
+    {
+      "time": 4.6000000000000005,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.51781883886715,
+      "fire_particles": 0,
+      "geometry_sha256": "004d34ca53f462c85e5adc085964b5f58591db963e9a5fa5368e53cb966c7d38"
+    },
+    {
+      "time": 4.800000000000001,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.6514056882345765,
+      "fire_particles": 0,
+      "geometry_sha256": "e0d4437dfdc8ddf0a5585d3dc4f4392bdf218afc3e78df83d0942aab0f4bda2a"
+    },
+    {
+      "time": 5.0,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.591033189926437,
+      "fire_particles": 0,
+      "geometry_sha256": "4d50a16072788a52d8c04d294d3db9385570cf019d290e9ed20b6e96847c26a4"
+    },
+    {
+      "time": 5.2,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 3.551782150274305,
+      "fire_particles": 0,
+      "geometry_sha256": "6ca549970ef7d4b3d99c25cf98a4cfeee1fc7105c19bf00cf263aa6781ee08af"
+    },
+    {
+      "time": 5.4,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 3.51103377955238,
+      "fire_particles": 0,
+      "geometry_sha256": "09ebeeed9d0e37521e0cb99b8fa7a7242352053d975175eb89f27df21782ae97"
+    },
+    {
+      "time": 5.6000000000000005,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.034455800006735,
+      "fire_particles": 0,
+      "geometry_sha256": "ad47b6f03ca6250fd216ca4aa7288f17a94edde2c93a1b06f0fb68ed4b73f566",
+      "metrics": {
+        "foreground_pixels": 11758,
+        "baseline_nearwhite": 0.0060384419118897775,
+        "candidate_nearwhite": 0.004082326926348018,
+        "changed_foreground": 0.24434427623745536,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    },
+    {
+      "time": 5.800000000000001,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.198263065366356,
+      "fire_particles": 0,
+      "geometry_sha256": "abda6edfc3404a873b8f6ccef3a131561b6259fcb18058a5560ad79c6c0568bc"
+    },
+    {
+      "time": 6.0,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.497531567934142,
+      "fire_particles": 0,
+      "geometry_sha256": "009349346503784bfaa2512f4533bf3cda121d315b3809bdf7d21675179b7e54"
+    },
+    {
+      "time": 6.2,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.718307715045847,
+      "fire_particles": 0,
+      "geometry_sha256": "d3fbe8113ab0f5969b99fcdf06f9764bd1e115c05d4902f2c2e522b0ad8eec7e"
+    },
+    {
+      "time": 6.4,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.689290247179039,
+      "fire_particles": 0,
+      "geometry_sha256": "48a9418484e3d9e71d4d99efe77d6aaa8ab053ebd7959705bda59a57a3875296"
+    },
+    {
+      "time": 6.6000000000000005,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 3.757635525581784,
+      "fire_particles": 351,
+      "geometry_sha256": "9d866dbd1c44f52e459c3272b3c0beaaa0df9d53f3e406f13bc0f94f6a48cc15"
+    },
+    {
+      "time": 6.800000000000001,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 3.6885803424174943,
+      "fire_particles": 840,
+      "geometry_sha256": "b89c9a59339d38c0df89d53c12b0f8b3cc91043e270d92b7334bcec8b48f5a9c"
+    },
+    {
+      "time": 7.0,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.033744390918576,
+      "fire_particles": 1226,
+      "geometry_sha256": "e418688a0f4da7504f35866cba6b207700cbbedfec9d72af341a225f03053792"
+    },
+    {
+      "time": 7.2,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.202695624607584,
+      "fire_particles": 1441,
+      "geometry_sha256": "a54dc4e0207202736756a5f37364eccbcc518ada6f93f74769c04afaf57a63c7",
+      "metrics": {
+        "foreground_pixels": 12012,
+        "baseline_nearwhite": 0.020646020646020648,
+        "candidate_nearwhite": 0.020229770229770228,
+        "changed_foreground": 0.20263070263070262,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    },
+    {
+      "time": 7.4,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.497531567934142,
+      "fire_particles": 1459,
+      "geometry_sha256": "96634b56678e29ff0e10b39b62b33e79f5d1cec6536d425edd28b03848dfdfed"
+    },
+    {
+      "time": 7.6000000000000005,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.683056496230521,
+      "fire_particles": 1510,
+      "geometry_sha256": "105d796d0e8ee58754ea3583078f834a8facf6256b8023b3285a0d1c788e80ab"
+    },
+    {
+      "time": 7.800000000000001,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.617085139998716,
+      "fire_particles": 1313,
+      "geometry_sha256": "9feb576592ffe0a8e80396d9237d65aa23b8489b62956755680cb50a7a272f8e"
+    },
+    {
+      "time": 8.0,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 3.5422128560601234,
+      "fire_particles": 837,
+      "geometry_sha256": "c8d6800db695a3e371ae2aea874ba2434933de94801569b5f7b5e1a17080d0ff"
+    },
+    {
+      "time": 8.200000000000001,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 3.533001352949233,
+      "fire_particles": 402,
+      "geometry_sha256": "17894b5383083a257b3383b91a20e829ebb6505393fe302c451963d3a4bb0eb5"
+    },
+    {
+      "time": 8.4,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.085329134969367,
+      "fire_particles": 109,
+      "geometry_sha256": "11ea463ec883db99e2f6b244adc705de7b89ce82d9205aca1704f669223b8612"
+    },
+    {
+      "time": 8.6,
+      "stage": "04 / FIRE BREATH",
+      "finite": true,
+      "min_z": 4.266299078136849,
+      "fire_particles": 26,
+      "geometry_sha256": "10781e651c2cc40c327d50226aaf9f2e47ff2126377e4370c74a43ac5316ccf2"
+    },
+    {
+      "time": 8.8,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.51781883886715,
+      "fire_particles": 8,
+      "geometry_sha256": "7cb685c2dcccf24f5c2e47b3253e9bdb41f8f5c3515393ffa9e4c2d8603706e4",
+      "metrics": {
+        "foreground_pixels": 10008,
+        "baseline_nearwhite": 0.00429656274980016,
+        "candidate_nearwhite": 0.002997601918465228,
+        "changed_foreground": 0.23860911270983212,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    },
+    {
+      "time": 9.0,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.655917661676626,
+      "fire_particles": 0,
+      "geometry_sha256": "f4394e410dc22c9f76956904aca4c9676ae9d7f23d2b4a0b7581768b1766bd1f"
+    },
+    {
+      "time": 9.200000000000001,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.585232957156036,
+      "fire_particles": 0,
+      "geometry_sha256": "8922621454a43b6a9bc77e51045eb9e9d2b90f5d7786c6886cd154b0d540c6f2"
+    },
+    {
+      "time": 9.4,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 3.706735195262005,
+      "fire_particles": 0,
+      "geometry_sha256": "794b5a5ff7ae7842beb4f8a207b2c2bd7f4a19940eefc309b2a8d840e70c4a5b"
+    },
+    {
+      "time": 9.600000000000001,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 3.7632794840702406,
+      "fire_particles": 0,
+      "geometry_sha256": "c62a9078c20988dcd57cf7c0f052ed04ddac9d3a981d60c313b5bc4a6fb14357"
+    },
+    {
+      "time": 9.8,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.17549888821258,
+      "fire_particles": 0,
+      "geometry_sha256": "9665019229d87575defe31f4bbcc7d7fc7d77f701cb342ae8fe3ff85b19f7cb9"
+    },
+    {
+      "time": 10.0,
+      "stage": "03 / POWERED FLIGHT",
+      "finite": true,
+      "min_z": 4.329965710948199,
+      "fire_particles": 0,
+      "geometry_sha256": "2a7ae8c1e57bc8a5c405dc90a9b3a4ef14e9abc5397eb483e5938a7c7d327f50"
+    },
+    {
+      "time": 10.200000000000001,
+      "stage": "05 / LANDING",
+      "finite": true,
+      "min_z": 4.544381332285235,
+      "fire_particles": 0,
+      "geometry_sha256": "acb86849f57f74da5953630d060b3e49943fd951a42549c096be5daf6cc39739",
+      "metrics": {
+        "foreground_pixels": 19444,
+        "baseline_nearwhite": 0.004371528492079819,
+        "candidate_nearwhite": 0.0030857848179386958,
+        "changed_foreground": 0.26023451964616334,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    },
+    {
+      "time": 10.4,
+      "stage": "05 / LANDING",
+      "finite": true,
+      "min_z": 4.513376777652494,
+      "fire_particles": 0,
+      "geometry_sha256": "15eeec29272ac0c7f339ae5b5c558ac554e46bacdd62462d9139e1bc735c6789"
+    },
+    {
+      "time": 10.600000000000001,
+      "stage": "05 / LANDING",
+      "finite": true,
+      "min_z": 4.276518600138903,
+      "fire_particles": 0,
+      "geometry_sha256": "f0876ab42f0b0ff61ba8d8f7ca4960368da96d25da2ced11a94261428c856f21"
+    },
+    {
+      "time": 10.8,
+      "stage": "05 / LANDING",
+      "finite": true,
+      "min_z": 3.798089715265169,
+      "fire_particles": 0,
+      "geometry_sha256": "1368af840426c867b490eeb7590c8d941e09b2e13213bb6c4cb1d6005acff6f3"
+    },
+    {
+      "time": 11.0,
+      "stage": "05 / LANDING",
+      "finite": true,
+      "min_z": 3.119448639362908,
+      "fire_particles": 0,
+      "geometry_sha256": "8070d9f9c6d23228325fbe2bd6614b6761b905ceb93aeaabb230991861aa3338"
+    },
+    {
+      "time": 11.200000000000001,
+      "stage": "05 / LANDING",
+      "finite": true,
+      "min_z": 2.326162281922107,
+      "fire_particles": 0,
+      "geometry_sha256": "cde4c2f6134d02e9fe0a32cae1c497e2bb4934b87e2e431e11d31dcd24731b68"
+    },
+    {
+      "time": 11.4,
+      "stage": "05 / LANDING",
+      "finite": true,
+      "min_z": 1.5197739773432122,
+      "fire_particles": 0,
+      "geometry_sha256": "c95d3c36bef552f416d0a27cadc767174f6ea0cdb9834b624bbdce490dc15cef"
+    },
+    {
+      "time": 11.600000000000001,
+      "stage": "05 / LANDING",
+      "finite": true,
+      "min_z": 0.8072273943295801,
+      "fire_particles": 0,
+      "geometry_sha256": "2a6198dfa3d676b5c7b889694aa80ec18a0127aac533ad91bcd9e4049c14ff4d"
+    },
+    {
+      "time": 11.8,
+      "stage": "05 / LANDING",
+      "finite": true,
+      "min_z": 0.29343749131466634,
+      "fire_particles": 0,
+      "geometry_sha256": "7b41471ec7a64d1538cda4cb2f041a708a67a3ae2ad8db71cf0136fa90cf122a"
+    },
+    {
+      "time": 12.0,
+      "stage": "05 / LANDING",
+      "finite": true,
+      "min_z": 0.034899971899943656,
+      "fire_particles": 0,
+      "geometry_sha256": "1da7451f02c57f0a75d1cd6d1ddb42ca0506e3f631122c9b0ccea838b515d8ef"
+    },
+    {
+      "time": 12.200000000000001,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "b6c01da4c38f7b716d9288e4618cedf0738176785b095096db765615223b1caa",
+      "metrics": {
+        "foreground_pixels": 22392,
+        "baseline_nearwhite": 0.006296891747052519,
+        "candidate_nearwhite": 0.003974633797784923,
+        "changed_foreground": 0.17559842801000358,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    },
+    {
+      "time": 12.4,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645152700404e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "52581543b39151828e471b51134f69de98a6145c537b2c0fd6842fd36da78b9d"
+    },
+    {
+      "time": 12.600000000000001,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "41ad7aec99cbf6c42a7889bf73b25471dd091724db8a637c6edf4ca926ab7223"
+    },
+    {
+      "time": 12.8,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "a08bb96e99963ba84542f094133773f17d44641a67429508b98f7a7e50a05824"
+    },
+    {
+      "time": 13.0,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "6b291a6b43d1632cff22630eb0319868330730a6be4550aaba1f12054f9d8a91"
+    },
+    {
+      "time": 13.200000000000001,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": 0.0015567224472761154,
+      "fire_particles": 0,
+      "geometry_sha256": "eee1db0075d7367f22df649e2697aa9663c68ac06fcc8eb7485c98c162dff920"
+    },
+    {
+      "time": 13.4,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "2799efebe5a3824137dcc5529c59b9084e137a241768af2cbef2b3e3d6faf2df"
+    },
+    {
+      "time": 13.600000000000001,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "bff1e42e5f328be33ca5c8427e1417b1f7af27894b4e62be09994c3d6b8124bd"
+    },
+    {
+      "time": 13.8,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "5f4c79778ee030bd75d68a30fd4dd7af2d03dac9209a1caad481c6adab9601c2"
+    },
+    {
+      "time": 14.0,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "e71be33914aa261aeb498eadb253ebd1216323b15ab29dcd7c11f52d96f19dce",
+      "metrics": {
+        "foreground_pixels": 23027,
+        "baseline_nearwhite": 0.005254701003170191,
+        "candidate_nearwhite": 0.00325704607634516,
+        "changed_foreground": 0.22634298866547967,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    },
+    {
+      "time": 14.200000000000001,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": 0.0015567224472761224,
+      "fire_particles": 0,
+      "geometry_sha256": "224094c09c1238f18c1498db82a8ceeaa3878efcb1a0ddc28beea154c96f352c"
+    },
+    {
+      "time": 14.4,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "e5c2a80da94289d076d81eed1ab574d5555bf37703808cc10204bb7ce7e2b2b5"
+    },
+    {
+      "time": 14.600000000000001,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "bf3314bcbc5cac702fcc2a4668ca056891b3568f635107b43d35929fbb81f06e"
+    },
+    {
+      "time": 14.8,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "78659a12049f33ddac22b36ef4b06eb115ab72496a9557ee49a165aab8e86c48"
+    },
+    {
+      "time": 15.0,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "d63ae50926ac4c3a3ac0bf77e1beb7e9380b22e0b9e091319e710156b3662f21"
+    },
+    {
+      "time": 15.200000000000001,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": 0.0015567224472761154,
+      "fire_particles": 0,
+      "geometry_sha256": "3947d749546edc50e3d89622c834c70755b0fd4153d952544a63327af8f9d561"
+    },
+    {
+      "time": 15.4,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "8a5fe64292f6b406e9b6172e4c27e8893067843d0f074b67b013dfb1380dd9c2"
+    },
+    {
+      "time": 15.600000000000001,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "4035d9319453d83a90e75c309761f5766dd4bc2107f1b22c15fbf2115f53dbc2"
+    },
+    {
+      "time": 15.8,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "16e80322b38ba2e991b9d6fb07728ab313b572fe09ae1c16f43daf9237b09cc0"
+    },
+    {
+      "time": 16.0,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "13b02efb9d9deb77255ac2e1a4633a796b92037a9eff6af053e38d4a7a1d5639"
+    },
+    {
+      "time": 16.2,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": 0.0015567224472761154,
+      "fire_particles": 0,
+      "geometry_sha256": "fb22bf559530fe77f73e1cc184d59beae8f47ee274d2dac13407d93c1a646a64"
+    },
+    {
+      "time": 16.400000000000002,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "579d3fb882e2f99740be461757d42b920697cae09efa587bf4bb124d88fd46ba"
+    },
+    {
+      "time": 16.6,
+      "stage": "06 / THE ADVANCE",
+      "finite": true,
+      "min_z": -1.862645149230957e-09,
+      "fire_particles": 0,
+      "geometry_sha256": "4184ff9fa1bfb7e46ec4be53cde6a95b036d3ebaa59f4e0e8eb6f5a998d8a426",
+      "metrics": {
+        "foreground_pixels": 23588,
+        "baseline_nearwhite": 0.004832965914871969,
+        "candidate_nearwhite": 0.0032643717144310667,
+        "changed_foreground": 0.2041716126844158,
+        "changed_background": 0.0
+      },
+      "gates": {
+        "clipping_nonincrease": true,
+        "background_stable": true,
+        "material_visible": true,
+        "geometry_identical": true,
+        "camera_identical": true,
+        "scene_identical": true
+      }
+    }
+  ],
+  "elapsed_seconds": 27.448774099349976,
+  "limitations": [
+    "5Hz inspection preview; not production frame rate",
+    "No new physics or camera solution",
+    "Only selected frames have matched control renders",
+    "No film-quality claim"
+  ],
+  "release": "RC37",
+  "status": "OPT_IN_SAMPLED_PASS",
+  "baseline_archive_sha256": "85a1690b71d38d0e485eee6e59715ec347797f581ee3da768d08b151436df319",
+  "inherited_files": 838,
+  "unchanged_inherited_files": 836,
+  "changed_inherited_files": [
+    "leonardo-genesis/CHANGELOG.md",
+    "leonardo-genesis/skill/leonardo-genesis/SKILL.md"
+  ],
+  "dragon_sha256": {
+    "leonardo-genesis/benchmarks/dragon/Genesis_V16/dragon_v14.glb": "ef3bd5263d17e49ad61bade2c840d6ed6cd248b3f9a8a1abb441da796db6cc3b",
+    "leonardo-genesis/benchmarks/dragon/Genesis_V16/dragon_v15.glb": "09229c2977626e48c0b2ab00461505c460ad020543f55af04112f64b7c1ea087"
+  },
+  "sdk_tests": 154,
+  "dragon_tests": 8,
+  "dragon_subtests": 4,
+  "matched_gates_passed": 72,
+  "promotion": "opt-in only; unchanged default",
+  "open_blockers": [
+    "RC35 physical acceleration acceptance",
+    "full-rate temporal material validation",
+    "independent subjective visual quality assessment",
+    "generalization and autonomous correction not verified"
+  ],
+  "execution_notes": [
+    "Initial calls rejected due to unsupported streaming and parameter; retried non-streaming successfully",
+    "VTK X server warning; render completed",
+    "Sparse 27-frame trial preserved; dense 84-frame trial selected",
+    "Only 12 matched frames; not a transition continuity physics test"
+  ]
+}

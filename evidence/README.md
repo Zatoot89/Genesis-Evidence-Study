@@ -22,3 +22,17 @@ The repository contains study records and source notes. Archive paths below iden
 A recorded PASS applies to the stated test. Artistic review, runtime appearance and live-model behavior have their own acceptance criteria. R12.2's archived notes are available here. Its underlying per-run table was outside the recovered evidence set.
 
 The two project figures in [the Turtle case study](../docs/turtle.md) are byte-for-byte copies of `Genesis_MICA_Turtle_Robot.zip → out/MICA_From_Turtle_To_3D.png` and `Genesis_KION_Turtle_Lion.zip → out/KION_Turtle_To_3D.png`.
+
+## Expanded project records
+
+| Case | Included evidence |
+|---|---|
+| Dragon V14–V20 animation and cinematic | [V14 validation](dragon/v14-validation.json), [V15 method](dragon/v15-method.md), [V15 validation](dragon/v15-validation.json), [V19 validation](dragon/v19-validation.json), [V20 method](dragon/v20-method.md), [V20 validation](dragon/v20-validation.json) |
+| Q67 product rendering | [Archived expedition metrics](q67-materials.json) |
+| Universal SDK RC1 | [Archived runtime and building validation](sdk-rc1-validation.json) |
+| EduGenesis R75 | [Release validation summary](edugenesis-r75-release.md) |
+| Genesis skill, game and native publication | [Bundled skill evidence ledger](../skills/genesis-engine/references/experience.md) |
+
+The new visual exhibits come from the Genesis dragon V15 and V20 research packages, the Q67 expedition, the SDK RC1 building example, the EduGenesis R75 balanced-forces fixture, and the elephant and zebra modeling experiments. WebP exhibits were re-encoded from the project visuals with file metadata dropped. The dragon GLB is reconstructed byte-for-byte and verified against its source digest.
+
+This public selection uses project-created scenes, synthetic fixtures, and summarized measurements. Transcripts, account-specific source URLs, school records and unreviewed archive dumps fall outside the evidence set.

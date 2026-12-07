@@ -1,0 +1,947 @@
+{
+  "version": "V20",
+  "prompt": "Create a cinematic of the original dragon taking off, flying, breathing fire, landing and walking",
+  "plan": {
+    "subject": "original_dragon",
+    "workflow": "full_cinematic",
+    "stages": [
+      "anticipation",
+      "takeoff",
+      "flight",
+      "fire",
+      "landing",
+      "walk"
+    ],
+    "sample_hz": 20,
+    "preview_hz": 5,
+    "max_search_candidates": 24
+  },
+  "status": "TECHNICAL_PASS",
+  "checks": {
+    "original_asset_hash": true,
+    "original_clips": true,
+    "finite_geometry": true,
+    "sampled_ground_clearance": true,
+    "membrane_diagnostic_limit": true,
+    "all_six_stages": true,
+    "safe_selected": true,
+    "matched_renders": true,
+    "preview_frame_count": true
+  },
+  "asset_sha256": "09229c2977626e48c0b2ab00461505c460ad020543f55af04112f64b7c1ea087",
+  "clips": 20,
+  "samples": 333,
+  "baseline_v18": {
+    "finite": true,
+    "minimum_margin_px": 41.862745098039184,
+    "minimum_margins_lrtb_px": [
+      77.6910849029376,
+      77.69108490293752,
+      41.8627450980392,
+      41.862745098039184
+    ],
+    "unsafe_frames": 0,
+    "camera_acceleration_rms": 72.92625462044906,
+    "camera_acceleration_max": 621.2119104510653,
+    "zoom_acceleration_rms": 49.87639649450542,
+    "mean_scale": 4.338416305699974,
+    "max_scale": 6.082925687695537
+  },
+  "prior_v19_interpolated": {
+    "finite": true,
+    "minimum_margin_px": 23.053738952019017,
+    "minimum_margins_lrtb_px": [
+      76.60648120926334,
+      78.24930574772577,
+      23.053738952019017,
+      41.881148339897024
+    ],
+    "unsafe_frames": 6,
+    "camera_acceleration_rms": 43.28643660075248,
+    "camera_acceleration_max": 479.87818953018467,
+    "zoom_acceleration_rms": 28.504242590818677,
+    "mean_scale": 4.3387783168460174,
+    "max_scale": 6.018444102822417
+  },
+  "selected_metrics": {
+    "finite": true,
+    "minimum_margin_px": 40.00009499990499,
+    "minimum_margins_lrtb_px": [
+      75.21800135179939,
+      78.24935429797898,
+      40.00009499990499,
+      41.86098519310232
+    ],
+    "unsafe_frames": 0,
+    "camera_acceleration_rms": 48.599635963477525,
+    "camera_acceleration_max": 412.8576367893789,
+    "zoom_acceleration_rms": 48.888480358107294,
+    "mean_scale": 4.34179212267098,
+    "max_scale": 6.11745326106156
+  },
+  "selected_candidate": "dense_optimized",
+  "trials": [
+    {
+      "name": "V19_interpolated",
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 23.053738952019017,
+        "minimum_margins_lrtb_px": [
+          76.60648120926334,
+          78.24930574772577,
+          23.053738952019017,
+          41.881148339897024
+        ],
+        "unsafe_frames": 6,
+        "camera_acceleration_rms": 43.28643660075248,
+        "camera_acceleration_max": 479.87818953018467,
+        "zoom_acceleration_rms": 28.504242590818677,
+        "mean_scale": 4.3387783168460174,
+        "max_scale": 6.018444102822417
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": false,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": true,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.1,
+      "blend": 0.1,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          76.98449548380418,
+          78.24328007302924,
+          40.00009499990499,
+          41.86224412969371
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 65.94928284111478,
+        "camera_acceleration_max": 561.6745417032488,
+        "zoom_acceleration_rms": 45.24062040860509,
+        "mean_scale": 4.338465182542312,
+        "max_scale": 6.048426305472925
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": true,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": true
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.1,
+      "blend": 0.2,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          76.27790135974081,
+          78.24570976300913,
+          40.00009499990499,
+          41.861741675352334
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 58.989769049161765,
+        "camera_acceleration_max": 502.1421561454997,
+        "zoom_acceleration_rms": 44.66889905599342,
+        "mean_scale": 4.3392425921358,
+        "max_scale": 6.033717023428582
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": true,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": true
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.1,
+      "blend": 0.35,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          75.21800135179939,
+          78.24935429797898,
+          40.00009499990499,
+          41.86098519310232
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 48.599635963477525,
+        "camera_acceleration_max": 412.8576367893789,
+        "zoom_acceleration_rms": 48.888480358107294,
+        "mean_scale": 4.34179212267098,
+        "max_scale": 6.11745326106156
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": true,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": true
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.1,
+      "blend": 0.5,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.000094999904974,
+        "minimum_margins_lrtb_px": [
+          74.15809075750141,
+          78.25299883294875,
+          40.000094999904974,
+          41.86022532993938
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 38.31111579781486,
+        "camera_acceleration_max": 323.6024010089939,
+        "zoom_acceleration_rms": 53.76315043679373,
+        "mean_scale": 4.3444083513708405,
+        "max_scale": 6.237088575876315
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.1,
+      "blend": 0.75,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          72.39154957467036,
+          78.25907305789849,
+          40.00009499990499,
+          41.90862895063046
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 21.783360885130993,
+        "camera_acceleration_max": 175.03046047076418,
+        "zoom_acceleration_rms": 62.46631663509227,
+        "mean_scale": 4.348926508265444,
+        "max_scale": 6.436480767234243
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.1,
+      "blend": 1.0,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          70.62497898411843,
+          78.26514728284823,
+          40.00009499990499,
+          41.923599679007765
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 10.130935174667592,
+        "camera_acceleration_max": 63.933501517924626,
+        "zoom_acceleration_rms": 71.10129371262896,
+        "mean_scale": 4.353563768784926,
+        "max_scale": 6.6358729585921665
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.2,
+      "blend": 0.1,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          77.13360539828619,
+          78.2483142859491,
+          40.00009499990499,
+          41.783274458561124
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 65.70332117291973,
+        "camera_acceleration_max": 559.0862017619293,
+        "zoom_acceleration_rms": 46.51003725651855,
+        "mean_scale": 4.3387533787975086,
+        "max_scale": 6.040409574333028
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": true,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": true
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.2,
+      "blend": 0.2,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          76.57760396837648,
+          78.25577818884875,
+          40.00009499990499,
+          41.917467173193884
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 58.48494346747342,
+        "camera_acceleration_max": 496.9611321191265,
+        "zoom_acceleration_rms": 50.85050987225469,
+        "mean_scale": 4.341153023462506,
+        "max_scale": 6.117160550017795
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.2,
+      "blend": 0.35,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.000094999904974,
+        "minimum_margins_lrtb_px": [
+          75.74636038028984,
+          78.26697404319847,
+          40.000094999904974,
+          42.14422383859677
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 47.6704458704444,
+        "camera_acceleration_max": 403.7753711175497,
+        "zoom_acceleration_rms": 57.261169027026206,
+        "mean_scale": 4.345848842288014,
+        "max_scale": 6.262570051140319
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.2,
+      "blend": 0.5,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          74.91840957649447,
+          78.27816989754803,
+          40.00009499990499,
+          42.26430303167686
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 36.88389356422924,
+        "camera_acceleration_max": 310.5935921427171,
+        "zoom_acceleration_rms": 63.27320223612885,
+        "mean_scale": 4.3508542497433025,
+        "max_scale": 6.444398275988829
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.2,
+      "blend": 0.75,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.000094999904974,
+        "minimum_margins_lrtb_px": [
+          73.54575590274894,
+          78.2968296547975,
+          40.000094999904974,
+          42.463700703175604
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 19.097397502198515,
+        "camera_acceleration_max": 155.31894289788957,
+        "zoom_acceleration_rms": 72.91464672317983,
+        "mean_scale": 4.359349383601371,
+        "max_scale": 6.747445317403009
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": false
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.2,
+      "blend": 1.0,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          72.18210522084291,
+          78.31548941204687,
+          40.00009499990499,
+          40.813330503680874
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 4.946167441500208,
+        "camera_acceleration_max": 17.817051087628087,
+        "zoom_acceleration_rms": 82.74071094849074,
+        "mean_scale": 4.3678445174594405,
+        "max_scale": 7.05049235881719
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": false
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.35,
+      "blend": 0.1,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          76.78566796244328,
+          78.25376290286312,
+          40.00009499990499,
+          41.5206120663737
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 65.65590840116248,
+        "camera_acceleration_max": 558.9616565480662,
+        "zoom_acceleration_rms": 49.15742409066594,
+        "mean_scale": 4.339574754002227,
+        "max_scale": 6.085763946108724
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": true,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": true
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.35,
+      "blend": 0.2,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          75.88268514983898,
+          78.2666754226768,
+          40.00009499990499,
+          41.174262727310676
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 58.38694430527742,
+        "camera_acceleration_max": 496.71154066985065,
+        "zoom_acceleration_rms": 53.499766266166965,
+        "mean_scale": 4.344046557246247,
+        "max_scale": 6.20786929356919
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.35,
+      "blend": 0.35,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          74.53275349168715,
+          78.28604420239742,
+          40.00009499990499,
+          41.59341754444826
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 47.48747801398077,
+        "camera_acceleration_max": 403.3367654462743,
+        "zoom_acceleration_rms": 59.227548339914264,
+        "mean_scale": 4.351845150172303,
+        "max_scale": 6.39219547044758
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.35,
+      "blend": 0.5,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          73.1882437147705,
+          78.30541298211818,
+          40.00009499990499,
+          41.4782982726511
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 36.596580593651304,
+        "camera_acceleration_max": 309.9628527733268,
+        "zoom_acceleration_rms": 65.45722551312336,
+        "mean_scale": 4.359884745926341,
+        "max_scale": 6.629577446427773
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.35,
+      "blend": 0.75,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          70.95935428839383,
+          78.33209497567992,
+          40.00009499990499,
+          41.09856381723354
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 18.50525856071231,
+        "camera_acceleration_max": 154.34583362930232,
+        "zoom_acceleration_rms": 76.1738935093584,
+        "mean_scale": 4.373461744027926,
+        "max_scale": 7.02521407306143
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": false
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.35,
+      "blend": 1.0,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          68.74528587893084,
+          78.3467445159674,
+          40.00009499990499,
+          40.00009499990499
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 2.704138881507053,
+        "camera_acceleration_max": 5.167841935449921,
+        "zoom_acceleration_rms": 86.31711481602301,
+        "mean_scale": 4.387860949603287,
+        "max_scale": 7.420850699695086
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": false
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.5,
+      "blend": 0.1,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          76.03081726652502,
+          78.26740369950218,
+          40.00009499990499,
+          41.59473657562732
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 65.64364631194857,
+        "camera_acceleration_max": 559.0453480000967,
+        "zoom_acceleration_rms": 50.314695932470244,
+        "mean_scale": 4.340300224950165,
+        "max_scale": 6.108670169327178
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.5,
+      "blend": 0.2,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          74.3701440054416,
+          78.29395701595499,
+          40.00009499990499,
+          41.5037618471368
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 58.36161189909668,
+        "camera_acceleration_max": 496.8788000947187,
+        "zoom_acceleration_rms": 54.51890255626568,
+        "mean_scale": 4.346205072564716,
+        "max_scale": 6.253681740006101
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.5,
+      "blend": 0.35,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          71.87837324232933,
+          78.33378699063431,
+          40.00009499990499,
+          42.02758303844632
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 47.440214439125526,
+        "camera_acceleration_max": 403.6290202115814,
+        "zoom_acceleration_rms": 61.75067263900323,
+        "mean_scale": 4.355871481510575,
+        "max_scale": 6.471199096024481
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.5,
+      "blend": 0.5,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          69.38568898713143,
+          78.37361696531354,
+          40.00009499990499,
+          42.0982974000578
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 36.52238485482973,
+        "camera_acceleration_max": 310.37933105314363,
+        "zoom_acceleration_rms": 69.03317758414319,
+        "mean_scale": 4.365868156029449,
+        "max_scale": 6.726880155121473
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": false
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.5,
+      "blend": 0.75,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          65.22918388127437,
+          78.42040322407709,
+          40.00009499990499,
+          41.41958834923726
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 18.351233803095752,
+        "camera_acceleration_max": 154.9638289043751,
+        "zoom_acceleration_rms": 81.48442000912303,
+        "mean_scale": 4.38259414557819,
+        "max_scale": 7.1711681361019775
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": false
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_search",
+      "sigma_seconds": 0.5,
+      "blend": 1.0,
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          61.070137573298126,
+          78.46448884716372,
+          40.00009499990499,
+          40.00009499990499
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 1.7390894962464278,
+        "camera_acceleration_max": 3.4993398881362276,
+        "zoom_acceleration_rms": 92.32992501474212,
+        "mean_scale": 4.40193426089023,
+        "max_scale": 7.615456117082482
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": false,
+        "mean_scale_budget": true,
+        "peak_scale_budget": false
+      },
+      "accepted": false
+    },
+    {
+      "name": "dense_optimized",
+      "metrics": {
+        "finite": true,
+        "minimum_margin_px": 40.00009499990499,
+        "minimum_margins_lrtb_px": [
+          75.21800135179939,
+          78.24935429797898,
+          40.00009499990499,
+          41.86098519310232
+        ],
+        "unsafe_frames": 0,
+        "camera_acceleration_rms": 48.599635963477525,
+        "camera_acceleration_max": 412.8576367893789,
+        "zoom_acceleration_rms": 48.888480358107294,
+        "mean_scale": 4.34179212267098,
+        "max_scale": 6.11745326106156
+      },
+      "gates": {
+        "finite": true,
+        "safe_all_samples": true,
+        "rms_acceleration_improves": true,
+        "peak_acceleration_no_regression": true,
+        "zoom_acceleration_no_regression": true,
+        "mean_scale_budget": true,
+        "peak_scale_budget": true
+      },
+      "accepted": true
+    }
+  ],
+  "diagnostics": {
+    "minimum_mesh_z": -1.862645152700404e-09,
+    "max_membrane_p95": 0.1560215921861675
+  },
+  "preview_frames": 84,
+  "preview_hz": 5,
+  "matched_render_frames": 12,
+  "limitations": [
+    "Only original dragon preset registered; no general asset generation, external research or LLM in runtime.",
+    "20 Hz discrete samples; continuous safety not proven.",
+    "5 fps GIF is an inspection preview.",
+    "Membrane limit 0.20 is provisional.",
+    "Visual judgment remains human/agent review."
+  ],
+  "elapsed_seconds": 106.66,
+  "audit": {
+    "inherited_files": 61,
+    "unchanged_files": 60,
+    "changed": [
+      "SKILL.md"
+    ],
+    "legacy_skill_preserved": true,
+    "v19_replay_scene_pixel_max_error": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "all_preview_frames_decoded": true,
+    "unit_tests": 8,
+    "inherited_checks": {
+      "16": {
+        "finite": true,
+        "nonfacial_joints_unchanged": true,
+        "facial_attachment_distances_preserved": true,
+        "blink_bounded": true,
+        "five_blinks": true,
+        "gaze_bounded": true,
+        "ground_no_regression_idle": true,
+        "fire_morph_priority": true
+      },
+      "17": {
+        "origin_continuity": true,
+        "finite": true,
+        "deterministic": true,
+        "positive_radius": true,
+        "smoke_expansion": true,
+        "smoke_buoyancy": true,
+        "flame_cooling": true,
+        "spark_gravity": true,
+        "light_decay": true,
+        "smoke_not_emissive": true,
+        "empty_light": true,
+        "matched_render_geometry_metrics": true,
+        "original_glb_hash": true
+      }
+    }
+  }
+}

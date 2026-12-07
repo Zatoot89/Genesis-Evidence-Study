@@ -1,0 +1,14 @@
+interface:
+  display_name: Genesis Engine
+  short_description: Build and verify Genesis models, games, and lessons
+  default_prompt: Use $genesis-engine to build an asset, run it in the target experience,
+    and show the verification evidence.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

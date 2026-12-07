@@ -1,0 +1,28 @@
+{
+  "clip": "Walk",
+  "speed_m_s": 1.0,
+  "cycle_s": 1.1200000047683716,
+  "paws": [
+    {
+      "node": 36,
+      "estimated_stance_intervals": 17,
+      "cumulative_abs_horizontal_travel_m": 0.1413447677560729
+    },
+    {
+      "node": 42,
+      "estimated_stance_intervals": 17,
+      "cumulative_abs_horizontal_travel_m": 0.1413445578346525
+    },
+    {
+      "node": 48,
+      "estimated_stance_intervals": 16,
+      "cumulative_abs_horizontal_travel_m": 0.06290282362395305
+    },
+    {
+      "node": 54,
+      "estimated_stance_intervals": 16,
+      "cumulative_abs_horizontal_travel_m": 0.06290294610975955
+    }
+  ],
+  "scope": "Estimated stance within 2 cm of each foot minimum; sample at keyframes. Speed is a scenario input."
+}

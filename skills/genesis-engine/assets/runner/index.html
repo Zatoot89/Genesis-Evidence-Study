@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Savanna Crossing · Lion Runner</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><div><p class="eyebrow">FIELD GAMES / SAVANNA</p><h1>Savanna Crossing</h1></div><div class="clock"><span>Time left</span><strong id="clock">30.0 s</strong></div></header>
+<p class="lead">Guide the lion across the dry riverbed. Change lanes to avoid the rocks for 30 seconds.</p>
+<div id="track" aria-label="Three-lane riverbed"><div class="lane"></div><div class="lane"></div><div class="lane"></div>
+<div id="animal"><img id="sprite" src="lion-sprite.webp" alt="Walking lion"><canvas hidden id="model" width="260" height="160" aria-label="Walking lion model"></canvas><span hidden id="marker">Lion</span></div></div>
+<section><div><p id="message" role="status">Ready to cross.</p><small id="score">0 rocks cleared</small></div><button id="start">Start crossing</button></section>
+<nav aria-label="Lane controls"><button id="up" aria-label="Move up one lane">↑ Lane up</button><button id="down" aria-label="Move down one lane">↓ Lane down</button></nav>
+<p hidden id="integrity" role="status"></p><footer>Use ↑ / ↓ or W / S to change lanes. Press Space to start and R to restart.</footer>
+</main><script src="engine.js"></script><script src="game.js"></script></body></html>

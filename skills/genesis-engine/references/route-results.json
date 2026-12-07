@@ -1,0 +1,169 @@
+[
+  {
+    "preset": "villa",
+    "formats": [
+      "html",
+      "png"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 3.43,
+    "verified": true,
+    "artifacts": 14
+  },
+  {
+    "preset": "sports-car",
+    "formats": [
+      "png",
+      "glb"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 9.15,
+    "verified": true,
+    "artifacts": 2
+  },
+  {
+    "preset": "watch",
+    "formats": [
+      "png",
+      "glb"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 9.55,
+    "verified": true,
+    "artifacts": 2
+  },
+  {
+    "preset": "burj",
+    "formats": [
+      "png"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 5.07,
+    "verified": true,
+    "artifacts": 1
+  },
+  {
+    "preset": "lion",
+    "formats": [
+      "png",
+      "gif"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 25.49,
+    "verified": true,
+    "artifacts": 2
+  },
+  {
+    "preset": "tree",
+    "formats": [
+      "png",
+      "glb"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 5.9,
+    "verified": true,
+    "artifacts": 2
+  },
+  {
+    "preset": "furniture",
+    "formats": [
+      "png",
+      "glb"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 23.87,
+    "verified": true,
+    "artifacts": 2
+  },
+  {
+    "preset": "compass",
+    "formats": [
+      "png",
+      "svg"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 2.62,
+    "verified": true,
+    "artifacts": 5
+  },
+  {
+    "preset": "planet",
+    "formats": [
+      "png"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 3.41,
+    "verified": true,
+    "artifacts": 2
+  },
+  {
+    "preset": "dragon",
+    "formats": [
+      "png",
+      "glb",
+      "gif"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 7.79,
+    "verified": true,
+    "artifacts": 4
+  },
+  {
+    "preset": "castle",
+    "formats": [
+      "png",
+      "glb"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 18.34,
+    "verified": true,
+    "artifacts": 4
+  },
+  {
+    "preset": "pavilion",
+    "formats": [
+      "png"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 40.25,
+    "verified": true,
+    "artifacts": 1
+  },
+  {
+    "preset": "terrain",
+    "formats": [
+      "png",
+      "glb"
+    ],
+    "returncode": 0,
+    "generation": "generated",
+    "error": null,
+    "seconds": 20.1,
+    "verified": true,
+    "artifacts": 3
+  }
+]

@@ -1,0 +1,9 @@
+# Offline quadruped viewer
+
+Open `index.html` directly in a browser. Select the lion or fox, choose Walk or Idle, and drag the frame slider to pause on one of 25 sampled poses. Drag the canvas to orbit. The mouse wheel zooms. When the canvas has keyboard focus, arrow keys orbit and plus or minus zoom. Gameplay camera selects a wider elevated view. Skeleton draws the animated node hierarchy. Bounds collider draws the current pose’s axis-aligned bounding box.
+
+Both full-body models are original procedural meshes authored in `scripts/model_build.py`. They use the same four-leg articulated hierarchy, with species-specific coat, ears, muzzle, ruff, tail and proportions. The lion’s mane uses twelve separate tapered locks. Geometry, materials and animation come from the generator. Neither model incorporates archive geometry, reference images or generated imagery. Both GLBs include named Walk and Idle clips and can be imported into tools that support glTF node animation.
+
+To reproduce the two GLBs and their offline browser payload, run `python scripts/model_build.py` from the skill directory. The generator uses the Python standard library. The JavaScript payload embeds identical GLB bytes so local browsers can open the viewer without a server.
+
+Load `models.js` followed by `renderer.js` in a game. Parse once using `const lion = GenesisModel.embedded('lion')`. Each frame, call `GenesisModel.draw(ctx, lion, {x, y, scale, time, yaw, pitch, clip: 'Walk'})`. The Canvas 2D context's coordinates define the ground origin. Scale is pixels per model unit, time is seconds, and angles are radians. A zero yaw yields a right-facing profile. The renderer supports the included GLB subset of triangle meshes, base-color materials, packed accessors, rigid node hierarchies and translation, rotation or scale clips. The bounds overlay is an inspection aid. A game supplies its own collision response.

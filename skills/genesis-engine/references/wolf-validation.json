@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "finite": true,
+    "ground": true,
+    "roundtrip_faces": true,
+    "roundtrip_bounds": true,
+    "closed_anatomy_components": true,
+    "four_paws": true
+  },
+  "technical_pass": true,
+  "vertices": 400834,
+  "triangles": 193454,
+  "hair_triangles": 121614,
+  "sha256": "b815248d763eff9a078abfbaf47cd07381cb5d7cc371166b0c40a573055816e0",
+  "limitations": [
+    "static overlapping anatomy components, open hair cards, no rig or animation; visual quality not certified",
+    "new adapter uses RC35 geometry tessellation, renderer and gates; not registered stock workflow"
+  ]
+}

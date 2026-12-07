@@ -6,6 +6,7 @@ A retrospective study of how measured feedback, procedural tools, and reusable w
 
 | Finding | Recorded result | Scope |
 |---|---|---|
+| Dragon animation | **20 clips** in the verified asset. V20 camera margin violations fell from **6 to 0** across 333 samples. | Original dragon preset and sampled checks. |
 | Adaptive 3D geometry | Eel RMS correspondence error fell **22.2%** at **2,048 faces** | Two authored test shapes, with the best setting selected from a sweep. Artistic acceptance failed. |
 | Procedural game layouts | **49.7× median paired speedup** across 30 recorded cases, with all 30 outputs reported identical | Runtime and output parity on the recorded cases. |
 | Quadruped motion | The 30 Hz proxy test recorded about **50% less drift** | The candidate failed overall acceptance. |
@@ -15,6 +16,12 @@ A retrospective study of how measured feedback, procedural tools, and reusable w
 
 Read the [academic report](docs/study.md), the [Turtle case study](docs/turtle.md), and the [results table](results/summary.md). The [evidence catalog](evidence/README.md) maps each claim to its source. The [model evaluation protocol](protocol/README.md) specifies a 48-run exploratory comparison of Astra and Terra with and without Genesis.
 
+## Explore the significant work
+
+- [Genesis Engine skill](skills/genesis-engine/SKILL.md) includes the workflow, reference ledger, scripts, and offline lion and fox assets. Open the [skill guide](docs/skill.md) for executable examples and dependencies.
+- [Dragon case study](docs/dragon.md) includes the animated cinematic preview, exact V15 GLB restoration, and measured wing, landing and camera results.
+- [Project results gallery](docs/gallery.md) connects the verified examples across modeling, animation, games, materials, architecture, Turtle and educational publishing.
+
 ## Recalculate the results
 
 From the repository root with Python 3.10 or newer:
@@ -23,7 +30,7 @@ From the repository root with Python 3.10 or newer:
 python scripts/analyze.py --check
 ```
 
-The script recomputes descriptive statistics from the included records and checks them against the published table. The original Blender, Godot, Turtle and educational workflows require their respective source archives and environments. The archives and large binary assets sit outside this research repository.
+The script recomputes descriptive statistics from the included records and checks them against the published table. The original Blender, Godot, Turtle and educational workflows require their respective source archives and environments. Selected assets and reproducible examples are bundled. The catalog records external source archives for broader engine and benchmark workflows.
 
 ## Cite
 

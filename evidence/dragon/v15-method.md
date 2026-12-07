@@ -1,0 +1,9 @@
+# Leonardo Genesis V15 — Physical animation foundations
+
+This standalone experiment uses the exact V14 dragon as baseline. V15 adds a quasi-static membrane edge constraint projector (fixed ray boundaries, capped displacement, vein correction) to the Python cinematic renderer, and a critically damped, authored landing compression with two-bone IK. The exported V15 GLB adds `Landing_DampedSettle` (0.8 s, 49 keyframes) without altering the original 19 animation definitions or geometry/skin buffers. The membrane correction is runtime only, not baked into the GLB. No new dragon was generated.
+
+## Reproduce
+Python 3, NumPy, SciPy, VTK, Pillow; FFmpeg optional for full video. From this directory: `python validate.py`, `python validate_scene.py`, `python bake_landing.py`, `python preview.py`. For full 6 FPS preview use `python scene.py` (may be slow). The supplied preview is a 19-frame landing excerpt, not a complete scene video. Scene source uses the original V14 GLB with the runtime corrections. `validation.json` contains measured results, not estimates of artistic quality. `v14_validation.json` is prior evidence, not rerun here.
+
+## Limits
+The projector reduces but does not eliminate edge strain; no dynamic cloth integration, collision constraints or material calibration. Wing normals in the scene use skeletal approximation. Landing uses an authored impulse and preserves foot transforms in the correction, not proof of all feet remaining planted in world space during the cinematic. No muscle simulation, calibrated flight, full mesh collision checks or external game engine playback. Full master engine integration and generalized semantic rig adapter remain pending. The cinematic visual appearance remains a stylized prototype, not feature-film quality. All distances are model units.

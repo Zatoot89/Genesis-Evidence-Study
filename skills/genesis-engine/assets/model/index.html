@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Genesis · Quadruped study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eee5cd;background:#202922;font:15px system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:clamp(16px,4vw,46px)}header,footer,.tools{display:flex;gap:14px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}h1{font:clamp(32px,5vw,58px) Georgia,serif;margin:0 0 14px}canvas{display:block;width:100%;height:clamp(300px,54vh,620px);background:#eee2c9;border-radius:8px;touch-action:none;cursor:grab}select,button,input{font:inherit;accent-color:#dcac70}select,button{padding:7px;border-radius:5px;color:inherit;background:#303e32;border:1px solid #78816f}label{display:inline-flex;gap:5px;align-items:center}.tools,footer{padding:14px 0}footer{border-top:1px solid #66715f;font-size:13px}input[type=range]{width:min(36vw,300px)}#readout{font-variant-numeric:tabular-nums}button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #ebae63}
+</style><main><header><h1>Quadruped study</h1><label>Model <select id="species"><option value="lion">Lion</option><option value="fox">Fox</option></select></label></header>
+<canvas id="view" tabindex="0" aria-label="Animated model. Drag or use arrow keys to orbit. Use the scroll wheel or plus and minus keys to zoom."></canvas>
+<div class="tools"><label>Animation <select id="clip"><option>Walk</option><option>Idle</option></select></label><button id="play">Pause</button><label>Frame <input id="frame" type="range" min="0" max="24" value="0"></label><output id="readout">0 / 24</output></div>
+<footer><label><input type="checkbox" id="ground" checked>Ground</label><label><input type="checkbox" id="skeleton">Skeleton</label><label><input type="checkbox" id="collider">Bounds collider</label><button id="gameCam">Gameplay camera</button><button id="reset">Reset view</button><a id="download" href="lion.glb" download style="color:#edd09b">Download GLB</a></footer><small>Drag to orbit · Scroll to zoom · Scrub to inspect a pose</small></main>
+<script src="models.js"></script><script src="renderer.js"></script><script>
+'use strict';
+const el=id=>document.getElementById(id), cv=el('view'), ctx=cv.getContext('2d');
+let model=GenesisModel.embedded('lion'), time=0,last=0,yaw=.44,pitch=.16,zoom=1,playing=true,moving=null;
+function run(on){playing=on;el('play').textContent=on?'Pause':'Play';}
+el('species').onchange=e=>{model=GenesisModel.embedded(e.target.value);el('download').href=e.target.value+'.glb';time=0;};
+el('clip').onchange=()=>{time=0;};
+el('play').onclick=()=>run(!playing);
+el('frame').oninput=e=>{run(false);time=Number(e.target.value)/24*model.clips[el('clip').value].duration;};
+el('gameCam').onclick=()=>{yaw=-.46;pitch=.42;zoom=.72;};
+el('reset').onclick=()=>{yaw=.44;pitch=.16;zoom=1;};
+cv.onpointerdown=e=>{moving=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId);};
+cv.onpointermove=e=>{if(moving){yaw+=(e.clientX-moving[0])*.011;pitch=Math.max(-.45,Math.min(1.3,pitch+(e.clientY-moving[1])*.008));moving=[e.clientX,e.clientY];}};
+cv.onpointerup=cv.onpointercancel=()=>{moving=null;};
+function changeZoom(v){zoom=Math.max(.42,Math.min(2.5,zoom*v));}
+cv.onwheel=e=>{e.preventDefault();changeZoom(Math.exp(-e.deltaY*.001));};
+cv.onkeydown=e=>{if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','=','-'].includes(e.key)){e.preventDefault();if(e.key==='ArrowLeft')yaw-=.12;if(e.key==='ArrowRight')yaw+=.12;if(e.key==='ArrowUp')pitch=Math.min(1.3,pitch+.1);if(e.key==='ArrowDown')pitch=Math.max(-.45,pitch-.1);if('+=-'.includes(e.key))changeZoom(e.key==='-'?.9:1.1);}};
+function render(now){
+  const w=cv.clientWidth,h=cv.clientHeight,d=Math.min(devicePixelRatio||1,2);
+  if(cv.width!==Math.round(w*d)||cv.height!==Math.round(h*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d);}
+  ctx.setTransform(d,0,0,d,0,0);ctx.fillStyle='#eee2c9';ctx.fillRect(0,0,w,h);
+  const scale=Math.min(w/4.8,h/2.65)*zoom,x=w*.53,y=h*.79;
+  if(el('ground').checked){
+    const project=(a,c)=>[x+scale*(Math.cos(yaw)*a-Math.sin(yaw)*c),y+scale*Math.sin(pitch)*(Math.sin(yaw)*a+Math.cos(yaw)*c)];
+    ctx.strokeStyle='rgba(102,89,61,.17)';ctx.lineWidth=1;
+    for(let i=-12;i<=12;i++)for(const dir of [0,1]){
+      const a=dir?project(i,-12):project(-12,i),b=dir?project(i,12):project(12,i);
+      ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.stroke();
+    }
+    ctx.save(); ctx.translate(x,y);ctx.scale(scale,scale);ctx.transform(Math.cos(yaw),Math.sin(pitch)*Math.sin(yaw),-Math.sin(yaw),Math.sin(pitch)*Math.cos(yaw),0,0);ctx.fillStyle='rgba(88,67,39,.16)';ctx.beginPath();ctx.ellipse(-.08,0,1.28,.4,0,0,Math.PI*2);ctx.fill();ctx.restore();
+  }
+  const clip=el('clip').value, dur=model.clips[clip].duration;
+  if(playing){time=(time+Math.min((now-last)/1000,.08))%dur;el('frame').value=Math.round(time/dur*24);}
+  last=now;el('readout').value=el('frame').value+' / 24';
+  GenesisModel.draw(ctx,model,{x,y,scale,time,clip,yaw,pitch,skeleton:el('skeleton').checked,collider:el('collider').checked});
+  requestAnimationFrame(render);
+}
+requestAnimationFrame(render);
+</script></html>
