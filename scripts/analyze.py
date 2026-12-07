@@ -71,11 +71,11 @@ def summary() -> str:
     add_comparison("V16 portrait full-image SSIM", portrait["baseline_full"]["SSIM"],
                    portrait["best_full"]["SSIM"], ".4f", "Higher similarity to proxy")
     add_comparison("V16 portrait mark count", portrait["baseline_turtle_marks"],
-                   portrait["best_turtle_marks"], ",d", "483 additional marks")
+                   portrait["best_turtle_marks"], ",d", f"{portrait['best_turtle_marks'] - portrait['baseline_turtle_marks']:,} additional marks")
     add_comparison("R4 foreground MAE", r4["baseline"]["foreground_MAE"],
                    r4["candidate"]["foreground_MAE"], ".4f")
     add_comparison("R4 triangle count", r4["baseline"]["triangles"],
-                   r4["candidate"]["triangles"], ",d", "10,532 additional triangles")
+                   r4["candidate"]["triangles"], ",d", f"{r4['candidate']['triangles'] - r4['baseline']['triangles']:,} additional triangles")
     add_comparison("MICA exported head width, m", mica["base_export"]["head_width_m"],
                    mica["widened_outline_export"]["head_width_m"], ".2f", "Width perturbation")
 
