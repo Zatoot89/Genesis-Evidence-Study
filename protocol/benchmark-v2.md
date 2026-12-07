@@ -64,3 +64,7 @@ Report counts and first/final acceptance rates by model, workflow and task. Risk
 - [Benchmark scheduler and scorer self-test](../results/benchmark-harness-self-test.json): synthetic records test scheduling, missing data, timeout treatment and aggregation. No actual model observations.
 
 The original 48-run plan remains preserved in the previous Git revision. No prospective model trials have been executed; no private fixture, live model configuration, budget or human review has yet been locked.
+
+## Phase 3 preparation update
+
+Five proposed fresh task cards and private preliminary machine evaluators are prepared. See [Phase 3 methodology](phase3-private-fixtures.md). Synthetic calibration passed 15/15; operator freeze, independent runtime and visual checks, and all 60 live trials remain pending.

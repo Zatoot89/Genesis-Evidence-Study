@@ -43,3 +43,7 @@ Project selection favored recoverable records. Some candidates were tuned and sc
 ## Prospective evaluation calibration (Phase 2)
 
 The planned crossed design was expanded from four to five tasks (60 planned runs) before live observations, adding architecture with pool construction and day/night lighting. A sacrificial archived pool subset passed the implemented geometry checks and nine injected defects were correctly rejected. The randomized scheduler and scorer passed 14/14 synthetic tests. These are software-calibration observations, not independent artistic or model comparisons. No actual model trials have been executed. [Protocol](../protocol/benchmark-v2.md) · [Calibration report](../results/phase2-calibration.md).
+
+## Phase 3 fixture calibration
+
+Five proposed fresh task contracts and preliminary artifact gates were prepared separately from the public study. Each was calibrated against a machine-positive synthetic sample, an injected fault and missing source: 15/15 classifications matched expectations. Actual model trials and full technical acceptance remain zero. The private pack is not published to avoid exposing evaluation details; its digest and limitations are recorded in the [Phase 3 methodology](../protocol/phase3-private-fixtures.md) and [calibration record](../results/phase3-fixture-calibration.json).

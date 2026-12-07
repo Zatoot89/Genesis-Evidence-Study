@@ -1,0 +1,104 @@
+{
+  "scope": "Five proposed new task contracts, calibrated against sacrificial synthetic machine-check samples; not full technical acceptance and not model trials.",
+  "date": "2026-12-07",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "trimesh": "4.11.1",
+    "pillow": "12.3.0",
+    "chromium_available": false
+  },
+  "cases": [
+    {
+      "task": "branched-animal",
+      "machine_positive": {
+        "expected": true,
+        "observed": true
+      },
+      "injected_fault": {
+        "expected": false,
+        "observed": false
+      },
+      "missing_source": {
+        "expected": false,
+        "observed": false
+      }
+    },
+    {
+      "task": "quadruped-walk",
+      "machine_positive": {
+        "expected": true,
+        "observed": true
+      },
+      "injected_fault": {
+        "expected": false,
+        "observed": false
+      },
+      "missing_source": {
+        "expected": false,
+        "observed": false
+      }
+    },
+    {
+      "task": "seeded-layout",
+      "machine_positive": {
+        "expected": true,
+        "observed": true
+      },
+      "injected_fault": {
+        "expected": false,
+        "observed": false
+      },
+      "missing_source": {
+        "expected": false,
+        "observed": false
+      }
+    },
+    {
+      "task": "interactive-lesson",
+      "machine_positive": {
+        "expected": true,
+        "observed": true
+      },
+      "injected_fault": {
+        "expected": false,
+        "observed": false
+      },
+      "missing_source": {
+        "expected": false,
+        "observed": false
+      }
+    },
+    {
+      "task": "architecture-pool-light",
+      "machine_positive": {
+        "expected": true,
+        "observed": true
+      },
+      "injected_fault": {
+        "expected": false,
+        "observed": false
+      },
+      "missing_source": {
+        "expected": false,
+        "observed": false
+      }
+    }
+  ],
+  "passed": 15,
+  "total": 15,
+  "full_technical_passes": 0,
+  "actual_model_trials": 0,
+  "planned_model_trials": 60,
+  "operator_pack": {
+    "sha256": "ebb357200ca049f4147cb8ae282d18d893eb0aea5a1f312f07180749270338b7",
+    "manifested_files": 14,
+    "zip_crc_verified": true,
+    "fresh_unpack_calibration_passed": true,
+    "distribution": "Private operator copy only; not committed"
+  },
+  "agent_cards": {
+    "sha256": "0b0b78d015b7a8c937c9baaee12be56b062c633a47f272bcd9ce485945cf5ecb",
+    "distribution": "Separate private input bundle; provide only assigned card and listed reference."
+  }
+}

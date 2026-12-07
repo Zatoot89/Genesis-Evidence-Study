@@ -25,6 +25,10 @@ Read the [academic report](docs/study.md), the [Turtle case study](docs/turtle.m
 
 [Phase 2 calibration report](results/phase2-calibration.md) · [60-run protocol](protocol/benchmark-v2.md). The archived pool was accepted and all nine deliberate mesh defects were rejected; the scheduling/scoring harness passed 14/14 synthetic checks. **0/60 actual model trials executed.**
 
+### Phase 3 — fixture preparation
+
+Five new task cards and private machine gates are prepared. **15/15 synthetic artifact calibration cases passed**; exact tasks and keys remain in a private operator pack. Full runtime and visual checks, verified model configurations and independent live trials remain pending. [Public methodology](protocol/phase3-private-fixtures.md) · [Calibration evidence](results/phase3-fixture-calibration.json).
+
 ## Architecture research recovered
 
 ![Pool geometry, water optics and AZUR day/night preview](figures/architecture-preview.webp)
