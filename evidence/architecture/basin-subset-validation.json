@@ -1,0 +1,57 @@
+{
+  "source_glb_sha256": "ae4c066dbb127bdbe57d2b1000e01762e1b30f4c610d9ccee4956702cb9ca616",
+  "method": "Recovered GLB read with trimesh, applied node transforms, merged coincident positions per component, removed normals/materials and rounded coordinates to five decimals; edge incidence and signed volume recomputed for OBJ data",
+  "solids": [
+    {
+      "name": "pool_basin_floor",
+      "vertices": 8,
+      "triangles": 12,
+      "closed_edge_incidence": true,
+      "signed_volume_m3": 17.256799999999988
+    },
+    {
+      "name": "pool_basin_wall",
+      "vertices": 16,
+      "triangles": 32,
+      "closed_edge_incidence": true,
+      "signed_volume_m3": 14.852111999999977
+    },
+    {
+      "name": "pool_entry_step_0",
+      "vertices": 8,
+      "triangles": 12,
+      "closed_edge_incidence": true,
+      "signed_volume_m3": 1.3496399999999973
+    },
+    {
+      "name": "pool_entry_step_1",
+      "vertices": 8,
+      "triangles": 12,
+      "closed_edge_incidence": true,
+      "signed_volume_m3": 1.0797119999999971
+    },
+    {
+      "name": "pool_entry_step_2",
+      "vertices": 8,
+      "triangles": 12,
+      "closed_edge_incidence": true,
+      "signed_volume_m3": 0.8097839999999938
+    },
+    {
+      "name": "pool_entry_step_3",
+      "vertices": 8,
+      "triangles": 12,
+      "closed_edge_incidence": true,
+      "signed_volume_m3": 0.539855999999995
+    },
+    {
+      "name": "pool_entry_step_4",
+      "vertices": 8,
+      "triangles": 12,
+      "closed_edge_incidence": true,
+      "signed_volume_m3": 0.26992800000000006
+    }
+  ],
+  "total_vertices": 64,
+  "total_triangles": 104
+}

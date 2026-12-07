@@ -30,6 +30,8 @@ The Leonardo SDK RC1 building benchmark recorded **9 passing SDK tests** and det
 
 ![Pool optical regression and refinement](../figures/architecture-pool-luminance.svg)
 
+[Inspect the pool OBJ](../models/architecture/r02b-basin-subset.obj) · [Download the original AZUR interactive day/night HTML](../examples/architecture/azur/AZUR_Interactive_Real_Estate.html).
+
 See the [complete architecture case study](architecture.md) and [recovery manifest](../evidence/architecture/recovery.md). The montage is a reduced preview of original project exhibits, not generated replacement imagery. Five exact GLB files and twenty full-resolution figures have been recovered separately.
 
 ## Educational publishing

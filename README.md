@@ -23,7 +23,7 @@ Read the [academic report](docs/study.md), the [Turtle case study](docs/turtle.m
 
 ![Pool geometry, water optics and AZUR day/night preview](figures/architecture-preview.webp)
 
-Read the [architecture case study](docs/architecture.md), [results](results/architecture.md) and [asset recovery record](evidence/architecture/recovery.md). R01–R07, Experiment 66, AZUR and practical validation P01 are now represented; full-size renders and five native GLBs are recovered in a separate supplement, not yet committed.
+Read the [architecture case study](docs/architecture.md), [results](results/architecture.md) and [asset recovery record](evidence/architecture/recovery.md). Inspect the [original pool basin geometry subset](models/architecture/r02b-basin-subset.obj) and download the [interactive AZUR day/night example](examples/architecture/azur/AZUR_Interactive_Real_Estate.html). R01–R07, Experiment 66, AZUR and practical validation P01 are now represented; full-size renders and five native GLBs are recovered in a separate supplement, not yet committed.
 
 ## Explore the significant work
 

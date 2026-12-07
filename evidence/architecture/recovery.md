@@ -26,3 +26,9 @@ All five GLB headers and lengths verified. The supplement contains 64 selected a
 Full-resolution source paths in R07: `results/r02b/pool-inspection.png`, `results/r05/comparison-terrace.jpg`, `results/r05/comparison-interior.jpg`, `results/r06/study-pool.jpg`, `results/r06/final-pool.jpg`, `results/r06/final-terrace.jpg` (under `Genesis_Architecture_Study_R07/`). AZUR original screenshots: `azure-estate/review/day-hero.png` and `azure-estate/review/night-hero.png`.
 
 No personal records or unreviewed complete archive dumps are included.
+
+## Directly inspectable assets added
+
+- [Pool basin OBJ](../../models/architecture/r02b-basin-subset.obj), derived from the original R02-B GLB, not an invented replacement. [Subset validation](basin-subset-validation.json).
+- [AZUR offline day/night HTML](../../examples/architecture/azur/AZUR_Interactive_Real_Estate.html), recovered source text.
+- Original source excerpts: [construction](original/construction_r02b.py), [lighting](original/lighting_r05.py), [environment](original/environment_r06.py). These are component modules, not a complete standalone research runtime; use the original anchors for full builds.
