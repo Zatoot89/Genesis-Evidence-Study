@@ -1,0 +1,90 @@
+{
+  "settings": {
+    "width": 520,
+    "height": 315,
+    "samples": 8,
+    "aa": 1,
+    "lighting": "R05 refined sky and bounce settings",
+    "geometry_triangles": 103736,
+    "components": 433
+  },
+  "variants": {
+    "control": {
+      "glb_sha256": "6f90b78f6905ba127b90bf86c0f0cefa0def43c68aa24ce21ae5d8c8e29ccff5",
+      "views": {
+        "terrace": {
+          "seconds": 13.7,
+          "median_luminance": 0.12232659164741633,
+          "mean_luminance": 0.15764520748171734
+        },
+        "interior": {
+          "seconds": 9.24,
+          "median_luminance": 0.0627145592968911,
+          "mean_luminance": 0.13557134982922908
+        },
+        "pool": {
+          "seconds": 4.72,
+          "median_luminance": 0.1895744767770171,
+          "mean_luminance": 0.203171050265462
+        }
+      },
+      "pool_roi_median_luminance": 0.12313223850280045
+    },
+    "candidate": {
+      "glb_sha256": "6f90b78f6905ba127b90bf86c0f0cefa0def43c68aa24ce21ae5d8c8e29ccff5",
+      "views": {
+        "terrace": {
+          "seconds": 7.0,
+          "median_luminance": 0.11036621888652444,
+          "mean_luminance": 0.15514666570371746
+        },
+        "interior": {
+          "seconds": 9.25,
+          "median_luminance": 0.06485038066282868,
+          "mean_luminance": 0.136096807588321
+        },
+        "pool": {
+          "seconds": 5.54,
+          "median_luminance": 0.18162345469743013,
+          "mean_luminance": 0.18043917915456525
+        }
+      },
+      "pool_roi_median_luminance": 0.04022105362247676
+    },
+    "refined": {
+      "glb_sha256": "6f90b78f6905ba127b90bf86c0f0cefa0def43c68aa24ce21ae5d8c8e29ccff5",
+      "views": {
+        "terrace": {
+          "seconds": 7.3,
+          "median_luminance": 0.11865022523701191,
+          "mean_luminance": 0.15789722196035233
+        },
+        "interior": {
+          "seconds": 9.34,
+          "median_luminance": 0.06485038066282868,
+          "mean_luminance": 0.13689482765011773
+        },
+        "pool": {
+          "seconds": 5.34,
+          "median_luminance": 0.18858961414396763,
+          "mean_luminance": 0.20394095458827177
+        }
+      },
+      "pool_roi_median_luminance": 0.14681391459498555
+    }
+  },
+  "checks": {
+    "control GLB unchanged": true,
+    "control terrace finite nonnegative": true,
+    "control interior finite nonnegative": true,
+    "control pool finite nonnegative": true,
+    "candidate GLB unchanged": true,
+    "candidate terrace finite nonnegative": true,
+    "candidate interior finite nonnegative": true,
+    "candidate pool finite nonnegative": true,
+    "refined GLB unchanged": true,
+    "refined terrace finite nonnegative": true,
+    "refined interior finite nonnegative": true,
+    "refined pool finite nonnegative": true
+  }
+}

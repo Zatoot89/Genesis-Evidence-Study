@@ -24,6 +24,14 @@ The static [wolf prototype](../skills/genesis-engine/references/wolf-validation.
 
 The Leonardo SDK RC1 building benchmark recorded **9 passing SDK tests** and deterministic export checks for the building presets. The default benchmark records **1,056 triangles** and **80 windows**. Q67's rover records **11,352 triangles** and **21 material maps** across seven materials, with geometry held exact for its appearance comparison. The industrial bore benchmark passed six geometric checks, including analytical volume agreement with approximately **0.072% relative error**. These results cover the stated fixtures and checks. [SDK RC1 validation](../evidence/sdk-rc1-validation.json) · [Q67 metrics](../evidence/q67-materials.json) · [Bore metrics](../skills/genesis-engine/references/bore-evidence.md)
 
+### AUREON pool, building lighting and AZUR
+
+![Recovered pool geometry, water comparison, and AZUR day/night renders](../figures/architecture-preview.webp)
+
+![Pool optical regression and refinement](../figures/architecture-pool-luminance.svg)
+
+See the [complete architecture case study](architecture.md) and [recovery manifest](../evidence/architecture/recovery.md). The montage is a reduced preview of original project exhibits, not generated replacement imagery. Five exact GLB files and twenty full-resolution figures have been recovered separately.
+
 ## Educational publishing
 
 ![EduGenesis instructional figure with two balanced horizontal forces](../figures/edugenesis-balanced-forces.webp)

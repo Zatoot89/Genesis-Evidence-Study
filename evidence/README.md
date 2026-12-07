@@ -36,3 +36,7 @@ The two project figures in [the Turtle case study](../docs/turtle.md) are byte-f
 The new visual exhibits come from the Genesis dragon V15 and V20 research packages, the Q67 expedition, the SDK RC1 building example, the EduGenesis R75 balanced-forces fixture, and the elephant and zebra modeling experiments. WebP exhibits were re-encoded from the project visuals with file metadata dropped. The dragon GLB is reconstructed byte-for-byte and verified against its source digest.
 
 This public selection uses project-created scenes, synthetic fixtures, and summarized measurements. Transcripts, account-specific source URLs, school records and unreviewed archive dumps fall outside the evidence set.
+
+## Architecture recovery
+
+[R01 original study](architecture/original/STUDY.md) · [R02-B original report](architecture/original/R02B_REPORT.md) · [R05 original report](architecture/original/R05_REPORT.md) · [R06 original report](architecture/original/R06_REPORT.md) · [R06 raw metrics](architecture/original/r06-render_metrics.json) · [Archive hashes and native model inventory](architecture/recovery.md). The source archive member checks verified 753 historical records. Original full-size figures and native models are recovered in a separate supplement, not yet in this Git tree.

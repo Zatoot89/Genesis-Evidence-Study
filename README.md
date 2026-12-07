@@ -13,9 +13,17 @@ A retrospective study of how measured feedback, procedural tools, and reusable w
 | Turtle portrait | **24.2% lower full-image error** and SSIM **0.7479 → 0.8031** | One AI-generated portrait proxy. |
 | Editable Turtle illustration | On one character, the gradient renderer used **32.8% fewer rectangles** with **15.2% lower masked image error**. | The hard-edged shield showed no improvement. |
 | Turtle-to-3D | A contour edit widened MICA's exported head **0.76 → 0.88 m**. MICA and KION both passed their recorded Godot import and clip probes. | Two annotated designs with dedicated builders. |
+| Architecture and pool construction | **13/13** geometry checks; 1.38 m recessed basin, five steps | R02-B; no structural certification. |
+| Architecture optics | Pool ROI median luminance **0.12313 → 0.04022 → 0.14681** | Fixed-geometry R06; regression and refinement, not a quality score. |
 | Educational software | **1,935 tutor and draft domain checks** passed | Local rules and mocked provider behavior. |
 
 Read the [academic report](docs/study.md), the [Turtle case study](docs/turtle.md), and the [results table](results/summary.md). The [evidence catalog](evidence/README.md) maps each claim to its source. The [model evaluation protocol](protocol/README.md) specifies a 48-run exploratory comparison of Astra and Terra with and without Genesis.
+
+## Architecture research recovered
+
+![Pool geometry, water optics and AZUR day/night preview](figures/architecture-preview.webp)
+
+Read the [architecture case study](docs/architecture.md), [results](results/architecture.md) and [asset recovery record](evidence/architecture/recovery.md). R01–R07, Experiment 66, AZUR and practical validation P01 are now represented; full-size renders and five native GLBs are recovered in a separate supplement, not yet committed.
 
 ## Explore the significant work
 
