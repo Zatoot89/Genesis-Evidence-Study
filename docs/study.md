@@ -47,3 +47,7 @@ The planned crossed design was expanded from four to five tasks (60 planned runs
 ## Phase 3 fixture calibration
 
 Five proposed fresh task contracts and preliminary artifact gates were prepared separately from the public study. Each was calibrated against a machine-positive synthetic sample, an injected fault and missing source: 15/15 classifications matched expectations. Actual model trials and full technical acceptance remain zero. The private pack is not published to avoid exposing evaluation details; its digest and limitations are recorded in the [Phase 3 methodology](../protocol/phase3-private-fixtures.md) and [calibration record](../results/phase3-fixture-calibration.json).
+
+## Phase 4 runtime rehearsal
+
+A new execution of the historical AZUR browser test passed at desktop and mobile viewports using the software renderer. Five original architecture GLBs loaded as finite geometry via trimesh; the default headless WebGL2 probe failed. Eight synthetic evidence-capture tests passed. These observations support execution readiness, not model-performance inference or independent visual acceptance. No live trials have started. [Rehearsal report](../protocol/phase4-execution-readiness.md).

@@ -68,3 +68,7 @@ The original 48-run plan remains preserved in the previous Git revision. No pros
 ## Phase 3 preparation update
 
 Five proposed fresh task cards and private preliminary machine evaluators are prepared. See [Phase 3 methodology](phase3-private-fixtures.md). Synthetic calibration passed 15/15; operator freeze, independent runtime and visual checks, and all 60 live trials remain pending.
+
+## Phase 4 preparation update
+
+Historical runtime and snapshot collection rehearsal completed; private draft allocation prepared. See [execution readiness](phase4-execution-readiness.md). Exact model identity, private isolation, operator freeze and reviewers remain unconfirmed; 0/60 independent trials started.

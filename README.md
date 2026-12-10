@@ -29,6 +29,10 @@ Read the [academic report](docs/study.md), the [Turtle case study](docs/turtle.m
 
 Five new task cards and private machine gates are prepared. **15/15 synthetic artifact calibration cases passed**; exact tasks and keys remain in a private operator pack. Full runtime and visual checks, verified model configurations and independent live trials remain pending. [Public methodology](protocol/phase3-private-fixtures.md) · [Calibration evidence](results/phase3-fixture-calibration.json).
 
+### Phase 4 — runtime and evidence-capture rehearsal
+
+Historical AZUR desktop/mobile browser checks passed in Chromium (software renderer), all five recovered architecture GLBs loaded with finite geometry, and 8/8 evidence-capture self-tests passed. WebGL2 is unavailable in the default headless context. The private 60-entry rehearsal schedule is prepared; **0/60 independent live trials have started**. [Execution readiness](protocol/phase4-execution-readiness.md) · [Runtime observations](results/phase4-runtime-rehearsal.json).
+
 ## Architecture research recovered
 
 ![Pool geometry, water optics and AZUR day/night preview](figures/architecture-preview.webp)

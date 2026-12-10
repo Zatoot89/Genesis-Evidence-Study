@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-10",
+  "scope": "Historical runtime rehearsal and synthetic artifact capture validation, not independent model trials",
+  "environment": {
+    "chromium": "144.0.7559.96",
+    "node": "22.16.0",
+    "browser_renderer": "SOFTWARE 3D",
+    "default_webgl2": false,
+    "openai_api_credential_available": false
+  },
+  "azur": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "objects": 2049,
+      "overflow": false,
+      "day_night": true,
+      "level_selection": true,
+      "plan_dialog": true,
+      "camera": true,
+      "zoom": true,
+      "drag": true,
+      "keyboard": true,
+      "reset": true,
+      "collection": true,
+      "enquiry_demo": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "objects": 2049,
+      "overflow": false,
+      "day_night": true,
+      "level_selection": true,
+      "plan_dialog": true,
+      "camera": true,
+      "zoom": true,
+      "drag": true,
+      "keyboard": true,
+      "reset": true,
+      "collection": true,
+      "enquiry_demo": true,
+      "errors": []
+    }
+  ],
+  "glb_imports": [
+    {
+      "file": "experiment66-villa.glb",
+      "nodes": 17,
+      "triangles": 53316,
+      "sha256": "1058e7d7b292750bde917a67ee8aae9ea5d32b0961ca34998783368bf19ab942",
+      "finite": true,
+      "consumer": "trimesh scene import"
+    },
+    {
+      "file": "p01-meridian.glb",
+      "nodes": 433,
+      "triangles": 103736,
+      "sha256": "185311f06fa2e754a3855de4e70b55fcb8117fdaede1fd5d11586fb327e65391",
+      "finite": true,
+      "consumer": "trimesh scene import"
+    },
+    {
+      "file": "r02b-meridian.glb",
+      "nodes": 433,
+      "triangles": 92504,
+      "sha256": "ae4c066dbb127bdbe57d2b1000e01762e1b30f4c610d9ccee4956702cb9ca616",
+      "finite": true,
+      "consumer": "trimesh scene import"
+    },
+    {
+      "file": "r06-meridian.glb",
+      "nodes": 433,
+      "triangles": 103736,
+      "sha256": "6f90b78f6905ba127b90bf86c0f0cefa0def43c68aa24ce21ae5d8c8e29ccff5",
+      "finite": true,
+      "consumer": "trimesh scene import"
+    },
+    {
+      "file": "r07-meridian.glb",
+      "nodes": 509,
+      "triangles": 276468,
+      "sha256": "8c8a0f42b7c4b576fbb84c6fb24a93367bcf044e6f05ae6b4b30b16bf048ee80",
+      "finite": true,
+      "consumer": "trimesh scene import"
+    }
+  ],
+  "capture_checks": {
+    "first_and_final_distinct": true,
+    "first_retained": true,
+    "verify_both": true,
+    "reject_overwrite": true,
+    "reject_traversal_id": true,
+    "reject_nested_vault": true,
+    "reject_symlink": true,
+    "detect_tampering": true
+  },
+  "capture_passed": 8,
+  "capture_total": 8,
+  "rehearsal_schedule": {
+    "planned": 60,
+    "blocks": 15,
+    "runs_per_arm": 15,
+    "status": "draft; no real allocation locked"
+  },
+  "operator_pack": {
+    "sha256": "5ba4474551fef1a7612db16d8c5097d497d234f179fc7d4548a09639d64e3156",
+    "zip_entries": 29,
+    "bytes": 1089469,
+    "crc_and_manifest_verified": true,
+    "distribution": "private; no keys or allocation published"
+  },
+  "actual_model_trials": 0,
+  "planned_model_trials": 60,
+  "model_effect_estimate": null
+}
