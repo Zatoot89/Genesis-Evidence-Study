@@ -1,0 +1,6 @@
+---
+name: genesis-civilization-p16
+description: Generate and validate procedural civilization upgrade assets using the Genesis component contract, Japanese SENGOKU style pack, and preserved Egyptian AKHET baseline.
+---
+# Genesis civilization intelligence
+Use Python-generated geometry only. Keep the previous release immutable. Separate style-specific geometry from shared construction, material, rendering, and export services. Use stable component IDs, birth/death levels, and explicit support dependencies. Reject invalid lifetimes, missing parents, cycles, degenerate geometry, or non-finite transforms. Remove obsolete dependents before parents and assemble parents before children. Preserve retained transforms. Validate all ten completed states, export and reimport GLBs, render matched cameras, decode animation files, and record actual metrics. Never infer photorealism or FPS from triangle counts. For Egyptian assets, retain P15 and its P14 construction until the bridge achieves full migration parity. For a new civilization, author a separate style pack; do not alter the core scheduler to fit one design. Read README.md for known gaps and run commands. Preserve P10 texture, P12 organic, P13 rendering, P14 animation, and P15 LOD capabilities in the baseline; test their reuse explicitly before claiming universal support.
