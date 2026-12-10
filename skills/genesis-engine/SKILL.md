@@ -45,3 +45,7 @@ For product cameras use the Q67 expedition approach: compare candidate azimuths 
 - For physical motion, check actual deformed vertices, clip boundaries, stance leakage and peak/RMS acceleration on independent denser samples. Preserve the accepted baseline if a candidate fails any mandatory gate. RC32–RC35 quadruped corrections remain rejected despite individual metric gains.
 - For single-view character reconstruction, read [Turtle R6](references/turtle-r6.md). Keep R4 as the reference-quality baseline. Assess held-out views and attachment occlusion before accepting semantic component replacements. Synthetic isolated-mask improvements did not establish a better reconstruction of the original character.
 - For a detailed static quadruped, start from the RC35 geometry and export checks used by the [wolf prototype](references/wolf-validation.json). Check the closed anatomy components apart from open hair cards, and budget geometry for the target runtime. This adapter has static evidence. Rigging and animation require new acceptance tests.
+
+## Recovered geometry and construction routes
+
+Consult [the recovered engineering route map](references/recovered-engineering.md) for implicit unions, mesh simplification, feature normals, multi-view depth, architecture optics and civilization component scheduling. Use the full historical package when required; the source excerpts alone do not supply a universal runtime. Keep the original accepted artifacts and separate numerical and artistic acceptance.

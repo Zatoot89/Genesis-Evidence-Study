@@ -34,6 +34,18 @@ The Leonardo SDK RC1 building benchmark recorded **9 passing SDK tests** and det
 
 See the [complete architecture case study](architecture.md) and [recovery manifest](../evidence/architecture/recovery.md). The montage is a reduced preview of original project exhibits, not generated replacement imagery. Five exact GLB files and twenty full-resolution figures have been recovered separately.
 
+## Mesh engineering, reconstruction and civilization
+
+![Mesh simplification comparison](../figures/recovered-simplification.svg)
+
+![Fixed-budget radial profile comparison](../figures/recovered-nozzle.svg)
+
+![Synthetic view gains and original-reference regressions](../figures/recovered-turtle.svg)
+
+These are quantitative figures derived from original project records, not replacement renders. Read the [recovered research case study](recovered-research.md) for the original reports and code. AKHET P07 construction and P15/P16 algorithm sources are catalogued there. Native AKHET models and animations remain unrecovered for publication.
+
+The original full-resolution pool and building lighting figures are in the separate verified supplement. [Import full architecture assets](architecture-asset-import.md).
+
 ## Educational publishing
 
 ![EduGenesis instructional figure with two balanced horizontal forces](../figures/edugenesis-balanced-forces.webp)

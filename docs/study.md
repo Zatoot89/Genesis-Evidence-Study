@@ -51,3 +51,10 @@ Five proposed fresh task contracts and preliminary artifact gates were prepared 
 ## Phase 4 runtime rehearsal
 
 A new execution of the historical AZUR browser test passed at desktop and mobile viewports using the software renderer. Five original architecture GLBs loaded as finite geometry via trimesh; the default headless WebGL2 probe failed. Eight synthetic evidence-capture tests passed. These observations support execution readiness, not model-performance inference or independent visual acceptance. No live trials have started. [Rehearsal report](../protocol/phase4-execution-readiness.md).
+
+
+## Expanded retrospective: geometry and civilization research
+
+The recovered [geometry and civilization studies](recovered-research.md) extend the engineering record without changing the causal status of the prospective AI experiment. Nine simplification candidates passed their recorded geometry gates, including roughly 90% reductions for a vase, wrench and elephant body; relative volume errors were 0.116%, 0.142% and 0.171%. At 3,584 triangles, R14 radial profile maximum error decreased 75.8% while fifth-percentile triangle quality deteriorated, and artistic acceptance failed. R8 feature normals reduced angular deviation without changing triangle positions. In R5/R6, large synthetic-view IoU gains did not transfer to the original front-reference MAE; attachment-aware assembly remained necessary. AKHET provides historical evidence of technique reuse for a new fictional architectural style, not general civilization-engine parity.
+
+**Conclusion.** The evidence supports reusable, bounded engineering techniques and a disciplined baseline/comparison/validation workflow, rather than a demonstrated universal asset generator or an estimated causal model effect. The retrospective is suitable for dissemination as a scoped technical report once its publication and asset-rights review is complete; the independent AI-agent comparison remains future work. See [archive and publication status](archive-status.md) for missing native assets, recovery anchors, and coverage limitations.

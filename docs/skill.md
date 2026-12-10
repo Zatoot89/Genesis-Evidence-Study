@@ -11,3 +11,7 @@ node skills/genesis-engine/assets/runner/test.cjs
 ```
 
 For runtime integration, follow the [SDK reference](../skills/genesis-engine/references/sdk-rc37.md) and select the actual release independently. The Leonardo Q40 and EduGenesis V12.1 routes depend on those external source packages. The hardware browser tests additionally require Qt WebEngine, and the stance analysis requires NumPy and SciPy.
+
+## Additional historical routes
+
+[Recovered engineering route map](../skills/genesis-engine/references/recovered-engineering.md) integrates the new recovered research. External dependencies and unavailable full native assets are listed in [archive status](archive-status.md).

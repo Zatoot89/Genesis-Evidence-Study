@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-10",
+  "scope": "Inventory of recovered history packages, not restored or independently rerun releases",
+  "release_records": 42,
+  "hash_named_payloads_checked": 315,
+  "packages": [
+    {
+      "archive": "Genesis_RC21_RC31_Historical_Research.zip",
+      "release_records": 7,
+      "sha256": "502326e5080c026661ee88868fbe3459089240052620a7f7a912e163028b2a73",
+      "anchors": "RC32 + RC35",
+      "hash_named_payloads_checked": 0,
+      "zip_crc_pass": true
+    },
+    {
+      "archive": "Leonardo_Genesis_Architecture_R01_R05_Historical_Research.zip",
+      "release_records": 6,
+      "sha256": "36ca388a1bb797aa42e6da8f2272f96e220fc100ed3637d09465c26b341d5895",
+      "anchors": "R06 + R07",
+      "hash_named_payloads_checked": 7,
+      "zip_crc_pass": true
+    },
+    {
+      "archive": "Leonardo_Genesis_Early_Master_Historical_Research.zip",
+      "release_records": 3,
+      "sha256": "e58d8927df2ecf93d4b47108da391a473f0569dbab20fbf2df9a7374aaf5c149",
+      "anchors": "Q40 master + Q36 R7",
+      "hash_named_payloads_checked": 8,
+      "zip_crc_pass": true
+    },
+    {
+      "archive": "Leonardo_Genesis_Q34_Historical_Research.zip",
+      "release_records": 6,
+      "sha256": "959722dc2961df95d4e0af0d1a00d1c33b0942ff11e7a6f0c640382921739527",
+      "anchors": "Q40 master + Q36 R7",
+      "hash_named_payloads_checked": 30,
+      "zip_crc_pass": true
+    },
+    {
+      "archive": "Leonardo_Genesis_Q35_Q36_Historical_Research.zip",
+      "release_records": 6,
+      "sha256": "76c7a850d868e1d09cf16856226354f8a4251478999beefc9761b7c3b060499d",
+      "anchors": "Q40 master + Q36 R7",
+      "hash_named_payloads_checked": 52,
+      "zip_crc_pass": true
+    },
+    {
+      "archive": "Leonardo_Genesis_Q37_Q40_Historical_Research.zip",
+      "release_records": 6,
+      "sha256": "74191d1d7c6f2cc00982d2a96b629f5b67a385f18f5542c292e88bc6074cee4c",
+      "anchors": "Q44 + Q36 R7 + Q40 master",
+      "hash_named_payloads_checked": 100,
+      "zip_crc_pass": true
+    },
+    {
+      "archive": "Leonardo_Genesis_Q43_V3_Q40_Historical_Recovery.zip",
+      "release_records": 2,
+      "sha256": "55b85d83d2ef2bee39d0e9a46e935ab91bc42d95d78c89f0df83ae385303df8e",
+      "anchors": "Q44 + Q36 R7 + Q40 master",
+      "hash_named_payloads_checked": 111,
+      "zip_crc_pass": true
+    },
+    {
+      "archive": "Leonardo_Genesis_V2_8_Historical_Research.zip",
+      "release_records": 6,
+      "sha256": "93210939ae49d7570b00fc4c58c9523281e2e27d44d0660fda3da3767c73ce29",
+      "anchors": "Q40 master + Q36 R7",
+      "hash_named_payloads_checked": 7,
+      "zip_crc_pass": true
+    }
+  ],
+  "notes": "CRC checked for all 8 packages; all 315 hash-named payloads match their filenames. Non-hash-named RC21–31 unique payloads were not verified against the member manifest in this pass. Except for architecture's earlier verified 753 entries, full restoration requires original anchors and was not attempted here."
+}

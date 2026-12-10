@@ -2,7 +2,7 @@
 
 A retrospective study of how measured feedback, procedural tools, and reusable workflows changed outputs across Genesis. The cases span 3D geometry, animation, procedural game layouts, Turtle graphics and educational software.
 
-**Status:** Retrospective technical report with archived measurements and a calibrated evaluation harness and an unexecuted live AI-agent protocol.
+**Status:** Expanded retrospective engineering study; partial public asset archive. Independent AI-model evaluation is optional future work.
 
 | Finding | Recorded result | Scope |
 |---|---|---|
@@ -32,6 +32,20 @@ Five new task cards and private machine gates are prepared. **15/15 synthetic ar
 ### Phase 4 — runtime and evidence-capture rehearsal
 
 Historical AZUR desktop/mobile browser checks passed in Chromium (software renderer), all five recovered architecture GLBs loaded with finite geometry, and 8/8 evidence-capture self-tests passed. WebGL2 is unavailable in the default headless context. The private 60-entry rehearsal schedule is prepared; **0/60 independent live trials have started**. [Execution readiness](protocol/phase4-execution-readiness.md) · [Runtime observations](results/phase4-runtime-rehearsal.json).
+
+## Recovered historical studies — December 2026
+
+[Geometry, multi-view reconstruction and civilization research](docs/recovered-research.md) adds original reports, source modules and figures, including:
+
+- Nine recorded simplification candidates passed their local geometry gates; three reached about 90% triangle reduction.
+- R14 fixed-budget radial interpolation error fell 75.8%, but triangle shape quality worsened and artistic acceptance failed.
+- R5 and R6 improved synthetic-view reconstruction yet degraded the real front-reference comparison. R4 remained the accepted baseline.
+- Feature normals improved the bushing and housing's recorded angular deviation without changing triangle coordinates.
+- AKHET P07, P15 LOD source and P16 component contract are preserved with explicit recovery limits.
+
+![Fixed-budget radial profile comparison](figures/recovered-nozzle.svg)
+
+[Historical inventory and publication status](docs/archive-status.md) indexes 42 release records across eight recovered packages. [Architecture asset import](docs/architecture-asset-import.md) provides a verified non-overwriting route for the five full native models and 20 original render figures still outside Git.
 
 ## Architecture research recovered
 

@@ -40,3 +40,19 @@ This public selection uses project-created scenes, synthetic fixtures, and summa
 ## Architecture recovery
 
 [R01 original study](architecture/original/STUDY.md) · [R02-B original report](architecture/original/R02B_REPORT.md) · [R05 original report](architecture/original/R05_REPORT.md) · [R06 original report](architecture/original/R06_REPORT.md) · [R06 raw metrics](architecture/original/r06-render_metrics.json) · [Archive hashes and native model inventory](architecture/recovery.md). The source archive member checks verified 753 historical records. Original full-size figures and native models are recovered in a separate supplement, not yet in this Git tree.
+
+
+## Expanded historical research
+
+| Case | Original reports and metrics |
+|---|---|
+| R5 synthetic multi-view and rigid animation | [R5 report](recovered/turtle-r5.md), [source](recovered/source/turtle-r5.py) |
+| R6 semantic hull and attachment constraints | [R6 report](recovered/turtle-r6.md), [source](recovered/source/turtle-r6.py) |
+| Implicit organic blending | [Original metrics](recovered/implicit-surfaces-metrics.json) |
+| Mesh simplification sweep | [Original metrics](recovered/mesh-simplification-metrics.json) |
+| R8 feature-aware normals | [Report](recovered/r8-surface-normals.md), [metrics](recovered/r8-normals-metrics.json) |
+| R14 reference mesh intelligence | [Original report](recovered/r14-reference-mesh.md) |
+| AKHET and civilization research | [P07 report](recovered/akhet-p07.md), [P15 LOD source](recovered/source/akhet-p15-lod.py), [P16 skill](recovered/source/civilization-p16-SKILL.md) |
+| Historical recovery inventory | [Archive hashes and counts](recovered/archive-lineage.json) |
+
+Source records retrieved from the user's research library and reviewed for inclusion; text formatting may differ from original archive bytes. JSON metrics reserialized without changing numeric values. These sources document historical observations, not fresh independent render runs.
