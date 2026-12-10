@@ -1,0 +1,148 @@
+{
+  "archive": {
+    "entries": 1467,
+    "rc40_frames": 333,
+    "rc40_gates": 1998,
+    "rc40_overall_accepted": false
+  },
+  "housing": {
+    "baseline_smooth": {
+      "force_mesh_normal_max_abs_error": 0.16232705576765266,
+      "vertices": 29212,
+      "faces": 58420,
+      "checks": {
+        "welded_topology_matches": true,
+        "triangle_coordinates_unchanged": true,
+        "finite_normals": true,
+        "unit_normals": true,
+        "glb_geometry_and_normals_roundtrip": true
+      },
+      "axis_aligned_faces": 41372,
+      "axis_corner_p95_deg": 8.537736462515939e-7,
+      "axis_corner_mean_deg": 0.382373192022799,
+      "all_corner_p95_deg": 18.172527801662262,
+      "all_corner_max_deg": 57.58119326448144
+    },
+    "baseline_feature": {
+      "force_mesh_normal_max_abs_error": 0.18137223207500092,
+      "vertices": 31067,
+      "faces": 58420,
+      "checks": {
+        "welded_topology_matches": true,
+        "triangle_coordinates_unchanged": true,
+        "finite_normals": true,
+        "unit_normals": true,
+        "glb_geometry_and_normals_roundtrip": true
+      },
+      "axis_aligned_faces": 41372,
+      "axis_corner_p95_deg": 8.537736462515939e-7,
+      "axis_corner_mean_deg": 0.052865071600962724,
+      "all_corner_p95_deg": 4.526024331790698,
+      "all_corner_max_deg": 36.98863090511521
+    },
+    "candidate_smooth": {
+      "force_mesh_normal_max_abs_error": 0.29405482305024366,
+      "vertices": 21909,
+      "faces": 43814,
+      "checks": {
+        "welded_topology_matches": true,
+        "triangle_coordinates_unchanged": true,
+        "finite_normals": true,
+        "unit_normals": true,
+        "glb_geometry_and_normals_roundtrip": true
+      },
+      "axis_aligned_faces": 27880,
+      "axis_corner_p95_deg": 0.11439169426219692,
+      "axis_corner_mean_deg": 0.3135839511857362,
+      "all_corner_p95_deg": 15.072064741092024,
+      "all_corner_max_deg": 57.58119326448144
+    },
+    "candidate_feature": {
+      "force_mesh_normal_max_abs_error": 0.18137223207500092,
+      "vertices": 23019,
+      "faces": 43814,
+      "checks": {
+        "welded_topology_matches": true,
+        "triangle_coordinates_unchanged": true,
+        "finite_normals": true,
+        "unit_normals": true,
+        "glb_geometry_and_normals_roundtrip": true
+      },
+      "axis_aligned_faces": 27880,
+      "axis_corner_p95_deg": 8.537736462515939e-7,
+      "axis_corner_mean_deg": 0.07203893603029016,
+      "all_corner_p95_deg": 5.175355733136232,
+      "all_corner_max_deg": 36.98863090511521
+    }
+  },
+  "bushing": {
+    "baseline_smooth": {
+      "force_mesh_normal_max_abs_error": 0.00802124769571122,
+      "vertices": 1024,
+      "faces": 2048,
+      "checks": {
+        "welded_topology_matches": true,
+        "triangle_coordinates_unchanged": true,
+        "finite_normals": true,
+        "unit_normals": true,
+        "glb_geometry_and_normals_roundtrip": true
+      },
+      "axis_aligned_faces": 1024,
+      "axis_corner_p95_deg": 44.99233577677046,
+      "axis_corner_mean_deg": 44.99233539940173,
+      "all_corner_p95_deg": 45.038339639231815,
+      "all_corner_max_deg": 45.0383448087599
+    },
+    "baseline_feature": {
+      "force_mesh_normal_max_abs_error": 0.008182935416698569,
+      "vertices": 2048,
+      "faces": 2048,
+      "checks": {
+        "welded_topology_matches": true,
+        "triangle_coordinates_unchanged": true,
+        "finite_normals": true,
+        "unit_normals": true,
+        "glb_geometry_and_normals_roundtrip": true
+      },
+      "axis_aligned_faces": 1024,
+      "axis_corner_p95_deg": 8.537736462515939e-7,
+      "axis_corner_mean_deg": 1.0672170578144923e-7,
+      "all_corner_p95_deg": 1.8752103553006088,
+      "all_corner_max_deg": 1.8753029301583337
+    },
+    "candidate_smooth": {
+      "force_mesh_normal_max_abs_error": 0.24127722317280986,
+      "vertices": 512,
+      "faces": 1024,
+      "checks": {
+        "welded_topology_matches": true,
+        "triangle_coordinates_unchanged": true,
+        "finite_normals": true,
+        "unit_normals": true,
+        "glb_geometry_and_normals_roundtrip": true
+      },
+      "axis_aligned_faces": 523,
+      "axis_corner_p95_deg": 56.281599036745,
+      "axis_corner_mean_deg": 44.34193612555305,
+      "all_corner_p95_deg": 56.281599036745,
+      "all_corner_max_deg": 63.624717843471394
+    },
+    "candidate_feature": {
+      "force_mesh_normal_max_abs_error": 0.028912230980137926,
+      "vertices": 1024,
+      "faces": 1024,
+      "checks": {
+        "welded_topology_matches": true,
+        "triangle_coordinates_unchanged": true,
+        "finite_normals": true,
+        "unit_normals": true,
+        "glb_geometry_and_normals_roundtrip": true
+      },
+      "axis_aligned_faces": 523,
+      "axis_corner_p95_deg": 8.537736462515939e-7,
+      "axis_corner_mean_deg": 0.04680806398708848,
+      "all_corner_p95_deg": 3.750716596235367,
+      "all_corner_max_deg": 5.6273047664092735
+    }
+  }
+}

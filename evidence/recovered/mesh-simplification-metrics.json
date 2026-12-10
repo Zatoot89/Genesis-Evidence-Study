@@ -1,0 +1,367 @@
+{
+  "parent_entries": 1389,
+  "rc40_archived_frames": 333,
+  "rc40_archived_gates": 1998,
+  "rc40_overall_accepted": false,
+  "experiments": {
+    "vase": [
+      {
+        "baseline": {
+          "faces": 59504,
+          "vertices": 29754,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 2.0098966877957736,
+          "degenerate": 0,
+          "finite": true
+        },
+        "candidate": {
+          "faces": 29752,
+          "vertices": 14878,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 2.0097371402518216,
+          "degenerate": 0,
+          "finite": true
+        },
+        "volume_relative_error": 0.00007938096764914526,
+        "sampled_max_relative": 0.00010203879509689985,
+        "sampled_p95_relative": 0.00003558033209550146,
+        "checks": {
+          "topology": true,
+          "valid": true,
+          "volume": true,
+          "sampled_error": true,
+          "p95": true,
+          "reduction": true
+        },
+        "pass_all": true,
+        "target_reduction": 0.5
+      },
+      {
+        "baseline": {
+          "faces": 59504,
+          "vertices": 29754,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 2.0098966877957736,
+          "degenerate": 0,
+          "finite": true
+        },
+        "candidate": {
+          "faces": 14876,
+          "vertices": 7440,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 2.0092302023328994,
+          "degenerate": 0,
+          "finite": true
+        },
+        "volume_relative_error": 0.00033160185143898957,
+        "sampled_max_relative": 0.00020860337943172188,
+        "sampled_p95_relative": 0.000118848470298551,
+        "checks": {
+          "topology": true,
+          "valid": true,
+          "volume": true,
+          "sampled_error": true,
+          "p95": true,
+          "reduction": true
+        },
+        "pass_all": true,
+        "target_reduction": 0.75
+      },
+      {
+        "baseline": {
+          "faces": 59504,
+          "vertices": 29754,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 2.0098966877957736,
+          "degenerate": 0,
+          "finite": true
+        },
+        "candidate": {
+          "faces": 5950,
+          "vertices": 2977,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 2.0075747566833173,
+          "degenerate": 0,
+          "finite": true
+        },
+        "volume_relative_error": 0.0011552489869529614,
+        "sampled_max_relative": 0.0010776231674146301,
+        "sampled_p95_relative": 0.0003517422985240158,
+        "checks": {
+          "topology": true,
+          "valid": true,
+          "volume": true,
+          "sampled_error": true,
+          "p95": true,
+          "reduction": true
+        },
+        "pass_all": true,
+        "target_reduction": 0.9
+      }
+    ],
+    "wrench": [
+      {
+        "baseline": {
+          "faces": 19060,
+          "vertices": 9530,
+          "watertight": true,
+          "winding": true,
+          "euler": 0,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 0.8158827073356196,
+          "degenerate": 0,
+          "finite": true
+        },
+        "candidate": {
+          "faces": 9530,
+          "vertices": 4765,
+          "watertight": true,
+          "winding": true,
+          "euler": 0,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 0.8158765939875364,
+          "degenerate": 0,
+          "finite": true
+        },
+        "volume_relative_error": 0.0000074929251817623665,
+        "sampled_max_relative": 0.00003921080879204076,
+        "sampled_p95_relative": 0.000008637834380303152,
+        "checks": {
+          "topology": true,
+          "valid": true,
+          "volume": true,
+          "sampled_error": true,
+          "p95": true,
+          "reduction": true
+        },
+        "pass_all": true,
+        "target_reduction": 0.5
+      },
+      {
+        "baseline": {
+          "faces": 19060,
+          "vertices": 9530,
+          "watertight": true,
+          "winding": true,
+          "euler": 0,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 0.8158827073356196,
+          "degenerate": 0,
+          "finite": true
+        },
+        "candidate": {
+          "faces": 4764,
+          "vertices": 2382,
+          "watertight": true,
+          "winding": true,
+          "euler": 0,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 0.8156990546142575,
+          "degenerate": 0,
+          "finite": true
+        },
+        "volume_relative_error": 0.0002250969651775847,
+        "sampled_max_relative": 0.000171697384589689,
+        "sampled_p95_relative": 0.00006292321967063591,
+        "checks": {
+          "topology": true,
+          "valid": true,
+          "volume": true,
+          "sampled_error": true,
+          "p95": true,
+          "reduction": true
+        },
+        "pass_all": true,
+        "target_reduction": 0.75
+      },
+      {
+        "baseline": {
+          "faces": 19060,
+          "vertices": 9530,
+          "watertight": true,
+          "winding": true,
+          "euler": 0,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 0.8158827073356196,
+          "degenerate": 0,
+          "finite": true
+        },
+        "candidate": {
+          "faces": 1906,
+          "vertices": 953,
+          "watertight": true,
+          "winding": true,
+          "euler": 0,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 0.8147207574415011,
+          "degenerate": 0,
+          "finite": true
+        },
+        "volume_relative_error": 0.0014241629141927836,
+        "sampled_max_relative": 0.0008370035569822743,
+        "sampled_p95_relative": 0.0002636528161098859,
+        "checks": {
+          "topology": true,
+          "valid": true,
+          "volume": true,
+          "sampled_error": true,
+          "p95": true,
+          "reduction": true
+        },
+        "pass_all": true,
+        "target_reduction": 0.9
+      }
+    ],
+    "elephant_body": [
+      {
+        "baseline": {
+          "faces": 68120,
+          "vertices": 34062,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 7.3072514430118405,
+          "degenerate": 0,
+          "finite": true
+        },
+        "candidate": {
+          "faces": 34060,
+          "vertices": 17032,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 7.306831242999091,
+          "degenerate": 0,
+          "finite": true
+        },
+        "volume_relative_error": 0.000057504523558127296,
+        "sampled_max_relative": 0.00008051977686901511,
+        "sampled_p95_relative": 0.00002722127287943495,
+        "checks": {
+          "topology": true,
+          "valid": true,
+          "volume": true,
+          "sampled_error": true,
+          "p95": true,
+          "reduction": true
+        },
+        "pass_all": true,
+        "target_reduction": 0.5
+      },
+      {
+        "baseline": {
+          "faces": 68120,
+          "vertices": 34062,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 7.3072514430118405,
+          "degenerate": 0,
+          "finite": true
+        },
+        "candidate": {
+          "faces": 17030,
+          "vertices": 8517,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 7.3042000790822,
+          "degenerate": 0,
+          "finite": true
+        },
+        "volume_relative_error": 0.00041758025619309525,
+        "sampled_max_relative": 0.00026419156122049075,
+        "sampled_p95_relative": 0.00011248686647874254,
+        "checks": {
+          "topology": true,
+          "valid": true,
+          "volume": true,
+          "sampled_error": true,
+          "p95": true,
+          "reduction": true
+        },
+        "pass_all": true,
+        "target_reduction": 0.75
+      },
+      {
+        "baseline": {
+          "faces": 68120,
+          "vertices": 34062,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 7.3072514430118405,
+          "degenerate": 0,
+          "finite": true
+        },
+        "candidate": {
+          "faces": 6812,
+          "vertices": 3408,
+          "watertight": true,
+          "winding": true,
+          "euler": 2,
+          "components": 1,
+          "bad_edges": 0,
+          "volume": 7.294757639383249,
+          "degenerate": 0,
+          "finite": true
+        },
+        "volume_relative_error": 0.0017097815404367722,
+        "sampled_max_relative": 0.0007279585964178287,
+        "sampled_p95_relative": 0.00033023578904962963,
+        "checks": {
+          "topology": true,
+          "valid": true,
+          "volume": true,
+          "sampled_error": true,
+          "p95": true,
+          "reduction": true
+        },
+        "pass_all": true,
+        "target_reduction": 0.9
+      }
+    ]
+  },
+  "sampled_points_per_direction": 4000,
+  "limits": "static geometry only; no UV, skinning or material preservation; sampled not certified error"
+}
