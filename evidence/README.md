@@ -56,3 +56,7 @@ This public selection uses project-created scenes, synthetic fixtures, and summa
 | Historical recovery inventory | [Archive hashes and counts](recovered/archive-lineage.json) |
 
 Source records retrieved from the user's research library and reviewed for inclusion; text formatting may differ from original archive bytes. JSON metrics reserialized without changing numeric values. These sources document historical observations, not fresh independent render runs.
+
+## Additional source recovery — 2026-12-11
+
+[Architecture visual inventory](architecture/visual-inventory.json) records all twenty full-size original images and five GLBs held in the verified supplement. [R02](architecture/original/R02_REPORT.md), [R03](architecture/original/R03_REPORT.md), [R04](architecture/original/R04_REPORT.md), [R07](architecture/original/R07_REPORT.md), [P01 validation](architecture/original/p01-VALIDATION.md) and [Experiment 66](architecture/original/experiment66-README.md) original reports are included. [Quadruped v0.6 original QA](recovered/quadrupeds-v06-qa.md) and [AKHET architectural](recovered/source/akhet-architecture.py), [organic](recovered/source/akhet-organic.py) and [texture](recovered/source/akhet-texture-engine.py) modules are recovered text; runtime parent dependencies are not fully bundled.

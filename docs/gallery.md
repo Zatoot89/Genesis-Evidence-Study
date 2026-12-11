@@ -34,6 +34,24 @@ The Leonardo SDK RC1 building benchmark recorded **9 passing SDK tests** and det
 
 See the [complete architecture case study](architecture.md) and [recovery manifest](../evidence/architecture/recovery.md). The montage is a reduced preview of original project exhibits, not generated replacement imagery. Five exact GLB files and twenty full-resolution figures have been recovered separately.
 
+## Recovered original pool and building exhibits
+
+![Pool basin inspection](../figures/architecture-previews/pool-inspection.webp)
+
+![Pool optics comparison](../figures/architecture-previews/pool-optics.webp)
+
+| AZUR day | AZUR night |
+|---|---|
+| ![Original day preview](../figures/architecture-previews/azur-day.webp) | ![Original night preview](../figures/architecture-previews/azur-night.webp) |
+
+The [visual atlas](visual-atlas.md) lists all twenty original high-resolution exhibits and their provenance; these four are reduced previews derived from the exact archived source.
+
+## Quadruped LOD research
+
+![Quadruped level-of-detail benchmark](../figures/quadruped-lod.svg)
+
+See [v0.6 quadruped evidence](quadruped-lod.md), including the negative direct-light PBR observation.
+
 ## Mesh engineering, reconstruction and civilization
 
 ![Mesh simplification comparison](../figures/recovered-simplification.svg)

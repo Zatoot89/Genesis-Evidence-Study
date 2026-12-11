@@ -65,3 +65,7 @@ R06 compares three newly rendered variants using the same 520 × 315 resolution,
 [Original R01 study](../evidence/architecture/original/STUDY.md) · [R02-B](../evidence/architecture/original/R02B_REPORT.md) · [R05](../evidence/architecture/original/R05_REPORT.md) · [R06](../evidence/architecture/original/R06_REPORT.md) · [R06 raw measurements](../evidence/architecture/original/r06-render_metrics.json) · [Descriptive table](../results/architecture.md) · [Recovery and provenance](../evidence/architecture/recovery.md).
 
 Archive checks verify historical bytes, not new rendering or independent reproduction. The study excludes personal information and real school data.
+
+## Full historical report and visual sources
+
+[R02 construction](../evidence/architecture/original/R02_REPORT.md) · [R03 adaptive surfaces](../evidence/architecture/original/R03_REPORT.md) · [R04 materials](../evidence/architecture/original/R04_REPORT.md) · [R07 organic and interiors](../evidence/architecture/original/R07_REPORT.md) · [P01 validation](../evidence/architecture/original/p01-VALIDATION.md) · [Experiment 66](../evidence/architecture/original/experiment66-README.md). See the [visual atlas](visual-atlas.md) for separate original-derived figures and full-size file identities. Full binary assets are still distributed separately.

@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-11",
+  "supplement_sha256": "888a1d40d8bede99e624a56b730eef090392135bcde2d2b9304ae959f4e285ea",
+  "verification": {
+    "zip_crc_pass": true,
+    "indexed_members_verified": 64,
+    "figure_decoder_verify": 20,
+    "glb_header_json_parse": 5,
+    "atlas_embedded_image_hashes_verified": 20,
+    "atlas_sha256": "4e0a617d5606212b1d933e67d990fe7e3008dd762a675d938583720617db6261"
+  },
+  "publication": "Original full-size figures and GLBs are in the separate supplement, not committed. Four re-encoded previews in Git.",
+  "figures": [
+    {
+      "path": "figures/architecture/r02b-pool-inspection.png",
+      "width": 1560,
+      "height": 715,
+      "bytes": 97734,
+      "sha256": "8e2ece577d6e11f0aa46fa96d7bdd4fa89aa081e749c7fc7b4850ab61af5e0e0"
+    },
+    {
+      "path": "figures/architecture/r02b-comparison-terrace.jpg",
+      "width": 1300,
+      "height": 431,
+      "bytes": 197175,
+      "sha256": "85be0ac4830ba4340371e5ee3d66dc013d946736bb3e1db25ee18b9c9327be15"
+    },
+    {
+      "path": "figures/architecture/r02b-comparison-interior.jpg",
+      "width": 1300,
+      "height": 431,
+      "bytes": 153997,
+      "sha256": "0a21ae959f8fa2d1b705acefa6630129cb154504e59f20afb0c078f050b55ead"
+    },
+    {
+      "path": "figures/architecture/r02b-stair_detail.webp",
+      "width": 650,
+      "height": 393,
+      "bytes": 38198,
+      "sha256": "1a38c92904f06b9f93866d0e8d3f90aec195cd4937bd47f4916eb16e8cc4caea"
+    },
+    {
+      "path": "figures/architecture/r03-comparison-terrace.jpg",
+      "width": 1324,
+      "height": 455,
+      "bytes": 206547,
+      "sha256": "de6050f1896414ad2074ed5dedbd121e56c859067f6f43450081dcf67ff823a2"
+    },
+    {
+      "path": "figures/architecture/r04-comparison-terrace.jpg",
+      "width": 1300,
+      "height": 428,
+      "bytes": 206344,
+      "sha256": "47e28eda8940bf39ff83111d59432193439c856518968bfb06c55b4c7889b384"
+    },
+    {
+      "path": "figures/architecture/r05-comparison-terrace.jpg",
+      "width": 1950,
+      "height": 450,
+      "bytes": 380540,
+      "sha256": "4205efd6b4b3a151c512151c3c9330346f85eda309da99f1d6d4b607cddfb4ea"
+    },
+    {
+      "path": "figures/architecture/r05-comparison-interior.jpg",
+      "width": 1950,
+      "height": 450,
+      "bytes": 309462,
+      "sha256": "369502653821e8674e57477d65600a7177c907e7b4c4afcdf86558a8d6b5035a"
+    },
+    {
+      "path": "figures/architecture/r06-study-pool.jpg",
+      "width": 1584,
+      "height": 357,
+      "bytes": 231439,
+      "sha256": "ce7f51b1a60b43bde61d321dbc2a6d1e9b8101632f24726101ea1db362f982c4"
+    },
+    {
+      "path": "figures/architecture/r06-final-pool.jpg",
+      "width": 1052,
+      "height": 357,
+      "bytes": 149049,
+      "sha256": "aec79aa189bb56d69e1e130052d0647033c00faa3480d56c4bbfdaa095f832e2"
+    },
+    {
+      "path": "figures/architecture/r06-final-terrace.jpg",
+      "width": 1052,
+      "height": 357,
+      "bytes": 167717,
+      "sha256": "6c7ffa6fba6384cfb87c744410e1afacef70baad14ae7c3879822b2b20e05d47"
+    },
+    {
+      "path": "figures/architecture/r06-final-interior.jpg",
+      "width": 1052,
+      "height": 357,
+      "bytes": 137645,
+      "sha256": "2747a25fe805684866d3b32417653e64abfb0ea283601c647b21cd74ade0d6f8"
+    },
+    {
+      "path": "figures/architecture/r07-comparison-terrace.jpg",
+      "width": 1052,
+      "height": 353,
+      "bytes": 154926,
+      "sha256": "f540fe650d3733bfc0048e6b4ab5783213405ea7cda437fb670f0905cae6252a"
+    },
+    {
+      "path": "figures/architecture/p01-software-night.png",
+      "width": 999,
+      "height": 685,
+      "bytes": 143905,
+      "sha256": "f02741f9fc9f63823383c699888707326021841ba638407b8ff0513200fc90b4"
+    },
+    {
+      "path": "figures/architecture/p01-software-hero.png",
+      "width": 999,
+      "height": 685,
+      "bytes": 142460,
+      "sha256": "39e5fc9f458db43f7813e25fcdfb68ce50f373e3029fc0eb7991c261ca7ab356"
+    },
+    {
+      "path": "figures/architecture/azur-day-hero.png",
+      "width": 1440,
+      "height": 875,
+      "bytes": 279920,
+      "sha256": "043473540edfc14601c63861eb2b650dcd9d1c2867c7eab84cc97ed99a857715"
+    },
+    {
+      "path": "figures/architecture/azur-night-hero.png",
+      "width": 1440,
+      "height": 875,
+      "bytes": 273324,
+      "sha256": "a27c4dc0337837d4f9cdd3f3680c812350ab07faf5e5f0b19dc3002e43955cbc"
+    },
+    {
+      "path": "figures/architecture/experiment66-comparison.png",
+      "width": 1504,
+      "height": 574,
+      "bytes": 455093,
+      "sha256": "d773c5b8f3643dfd80cd67c2776b869075b2f285a4947452bc96aea012a92ba3"
+    },
+    {
+      "path": "figures/architecture/experiment66-refinement.png",
+      "width": 1320,
+      "height": 736,
+      "bytes": 553187,
+      "sha256": "ac353a44081ce609a2ac53d656f54a0c5f575de671c8e6122104276430a815d2"
+    },
+    {
+      "path": "figures/architecture/experiment66-hero_studio.png",
+      "width": 768,
+      "height": 768,
+      "bytes": 367346,
+      "sha256": "218117c4cdeb73df0740d4e93dc656fc9fc3c677ced02d584b3a8a8efb792c74"
+    }
+  ],
+  "models": [
+    {
+      "path": "models/architecture/r02b-meridian.glb",
+      "bytes": 1397228,
+      "sha256": "ae4c066dbb127bdbe57d2b1000e01762e1b30f4c610d9ccee4956702cb9ca616",
+      "meshes": 433,
+      "nodes": 434,
+      "images": 0,
+      "animations": 0
+    },
+    {
+      "path": "models/architecture/r06-meridian.glb",
+      "bytes": 12375656,
+      "sha256": "6f90b78f6905ba127b90bf86c0f0cefa0def43c68aa24ce21ae5d8c8e29ccff5",
+      "meshes": 433,
+      "nodes": 434,
+      "images": 24,
+      "animations": 0
+    },
+    {
+      "path": "models/architecture/r07-meridian.glb",
+      "bytes": 20292868,
+      "sha256": "8c8a0f42b7c4b576fbb84c6fb24a93367bcf044e6f05ae6b4b30b16bf048ee80",
+      "meshes": 509,
+      "nodes": 510,
+      "images": 27,
+      "animations": 0
+    },
+    {
+      "path": "models/architecture/p01-meridian.glb",
+      "bytes": 12375080,
+      "sha256": "185311f06fa2e754a3855de4e70b55fcb8117fdaede1fd5d11586fb327e65391",
+      "meshes": 433,
+      "nodes": 434,
+      "images": 24,
+      "animations": 0
+    },
+    {
+      "path": "models/architecture/experiment66-villa.glb",
+      "bytes": 7613652,
+      "sha256": "1058e7d7b292750bde917a67ee8aae9ea5d32b0961ca34998783368bf19ab942",
+      "meshes": 17,
+      "nodes": 18,
+      "images": 51,
+      "animations": 0
+    }
+  ],
+  "previews": [
+    {
+      "path": "figures/architecture-previews/pool-inspection.webp",
+      "source": "r02b-pool-inspection.png",
+      "width": 320,
+      "height": 147,
+      "git_blob_sha": "78029a90319a4d250a4cc8901f910c574be3585a",
+      "sha256": "6cab71c60bb2fd10d94a49044eb3ba37a95607162f60fb74d658e7410760222d"
+    },
+    {
+      "path": "figures/architecture-previews/pool-optics.webp",
+      "source": "r06-study-pool.jpg",
+      "width": 320,
+      "height": 72,
+      "git_blob_sha": "f23d3ef226155b56caf970c403c21ebf48d5e013",
+      "sha256": "c5152edff210c20a2422a807794c1987d2e145a55adfeab204aa25c31636efae"
+    },
+    {
+      "path": "figures/architecture-previews/azur-day.webp",
+      "source": "azur-day-hero.png",
+      "width": 200,
+      "height": 122,
+      "git_blob_sha": "043668ed51769b4936107f6094b03e44e578ad9a",
+      "sha256": "8efb9538b95b97aaf1aba00580130e3ff8bf1799c68964ef770f31f8acd87aae"
+    },
+    {
+      "path": "figures/architecture-previews/azur-night.webp",
+      "source": "azur-night-hero.png",
+      "width": 200,
+      "height": 122,
+      "git_blob_sha": "4f450f7e15b9d81b8a81fe529f1093a281f990e9",
+      "sha256": "602a046d3f5da5e3ecf6ddb3ee01c6b525a741b238b6a2f3e9f622dc2efc15db"
+    }
+  ]
+}

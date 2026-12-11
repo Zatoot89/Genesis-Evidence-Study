@@ -47,6 +47,10 @@ Historical AZUR desktop/mobile browser checks passed in Chromium (software rende
 
 [Historical inventory and publication status](docs/archive-status.md) indexes 42 release records across eight recovered packages. [Architecture asset import](docs/architecture-asset-import.md) provides a verified non-overwriting route for the five full native models and 20 original render figures still outside Git.
 
+## Original architectural figures
+
+[Visual atlas and native asset inventory](docs/visual-atlas.md) includes separate original-derived pool and AZUR day/night previews, all 20 full-resolution figure identities, and five verified GLB identities. The full-size atlas and original models remain in the separately delivered supplement. [Quadruped LOD study](docs/quadruped-lod.md) adds historical lion/tiger/wolf quality evidence.
+
 ## Architecture research recovered
 
 ![Pool geometry, water optics and AZUR day/night preview](figures/architecture-preview.webp)

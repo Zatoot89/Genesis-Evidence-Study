@@ -15,3 +15,5 @@ This is a research guide, not a claim that all historical runtime dependencies s
 | Construction animation | Component identities, lifetimes and support dependencies | Preserve original states and timelines; verify every transition, not camera orbit alone |
 
 Source examples are in [recovered source](../../../evidence/recovered/source/) and [architecture source](../../../evidence/architecture/original/). AKHET P15/P16 dependencies are not fully bundled. Keep failures and fallbacks. Do not interpret an import PASS as visual quality, FPS, physically accurate lighting or independent model superiority.
+
+Additional source references: [AKHET P11 assembly](../../../evidence/recovered/source/akhet-architecture.py), [organic sculpture](../../../evidence/recovered/source/akhet-organic.py), [periodic sandstone maps](../../../evidence/recovered/source/akhet-texture-engine.py). [Quadruped LOD study](../../../docs/quadruped-lod.md) documents a geometry/image trade-off, not runtime FPS. These historical source modules require their original dependencies; do not treat them as a new integrated engine.
